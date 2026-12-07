@@ -152,8 +152,6 @@ CRF retraining. The saved CRF file could not reproduce its reported validation s
 
 Comprehend. We used the general-purpose entity detection service, not a custom model, and it has no product wording tuned to our labels.
 
-AnalyzeExpense (Textract's invoice API) was not run on invoices, because it requires AWS access that was not available. The comparison with GLiNER on invoices is therefore not included. Ablation (training on less data and fewer templates) and OCR error classification were planned but not completed.
-
 7\. Summary
 
 
