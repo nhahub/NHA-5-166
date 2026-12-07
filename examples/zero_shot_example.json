@@ -1,0 +1,211 @@
+[
+  {
+    "id": "gold_invoice_001",
+    "doc_type": "invoice",
+    "entities": [
+      {
+        "text": "Nile Delta Packaging LLC",
+        "label": "ORG",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Plot 14, Tenth of Ramadan City",
+        "label": "LOC",
+        "source": "zero_shot"
+      },
+      {
+        "text": "SI/24/00917",
+        "label": "REF",
+        "source": "zero_shot"
+      },
+      {
+        "text": "3 Nov 2025",
+        "label": "DATE",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Al Amal Medical Supplies",
+        "label": "ORG",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Rania Gaber",
+        "label": "PER",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Brother HL-L2350DW",
+        "label": "PRODUCT",
+        "source": "zero_shot"
+      },
+      {
+        "text": "3 December 2025",
+        "label": "DATE",
+        "source": "zero_shot"
+      }
+    ]
+  },
+  {
+    "id": "gold_purchase_order_001",
+    "doc_type": "purchase_order",
+    "entities": [
+      {
+        "text": "11/12/2025",
+        "label": "DATE",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Sinai Cement Trading",
+        "label": "ORG",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Supplier",
+        "label": "ORG",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Gulf Pumps LLC",
+        "label": "ORG",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Suez plant",
+        "label": "LOC",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Ibrahim Nassar",
+        "label": "PER",
+        "source": "zero_shot"
+      }
+    ]
+  },
+  {
+    "id": "gold_email_001",
+    "doc_type": "email",
+    "entities": [
+      {
+        "text": "Hesham Barakat",
+        "label": "PER",
+        "source": "zero_shot"
+      },
+      {
+        "text": "hesham",
+        "label": "PER",
+        "source": "zero_shot"
+      },
+      {
+        "text": "deltaglass",
+        "label": "ORG",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Mona Zaki",
+        "label": "PER",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Mona Zaki",
+        "label": "PER",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Alexandria branch",
+        "label": "LOC",
+        "source": "zero_shot"
+      },
+      {
+        "text": "customs",
+        "label": "ORG",
+        "source": "zero_shot"
+      },
+      {
+        "text": "14 December 2025",
+        "label": "DATE",
+        "source": "zero_shot"
+      },
+      {
+        "text": "10 December 2025",
+        "label": "DATE",
+        "source": "zero_shot"
+      },
+      {
+        "text": "+20 100 555 0142",
+        "label": "REF",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Hesham Barakat",
+        "label": "PER",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Delta Glass",
+        "label": "ORG",
+        "source": "zero_shot"
+      }
+    ]
+  },
+  {
+    "id": "gold_cv_001",
+    "doc_type": "cv",
+    "entities": [
+      {
+        "text": "Karim Abdelhamid",
+        "label": "PER",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Backend developer",
+        "label": "ORG",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Maadi",
+        "label": "LOC",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Cairo\n\nExperience",
+        "label": "LOC",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Pyramid Soft",
+        "label": "ORG",
+        "source": "zero_shot"
+      },
+      {
+        "text": "2021",
+        "label": "DATE",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Nile Pay",
+        "label": "ORG",
+        "source": "zero_shot"
+      },
+      {
+        "text": "2018",
+        "label": "DATE",
+        "source": "zero_shot"
+      },
+      {
+        "text": "2021",
+        "label": "DATE",
+        "source": "zero_shot"
+      },
+      {
+        "text": "Alexandria University",
+        "label": "ORG",
+        "source": "zero_shot"
+      },
+      {
+        "text": "2018",
+        "label": "DATE",
+        "source": "zero_shot"
+      }
+    ]
+  }
+]

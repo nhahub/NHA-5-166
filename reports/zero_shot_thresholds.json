@@ -1,0 +1,32 @@
+{
+  "ORG": {
+    "candidate": "organization",
+    "threshold": 0.2,
+    "val_f1": 0.8923
+  },
+  "PER": {
+    "candidate": "person name",
+    "threshold": 0.2,
+    "val_f1": 0.9246
+  },
+  "LOC": {
+    "candidate": "location",
+    "threshold": 0.4,
+    "val_f1": 0.934
+  },
+  "DATE": {
+    "candidate": "date",
+    "threshold": 0.2,
+    "val_f1": 0.9899
+  },
+  "PRODUCT": {
+    "candidate": "product name",
+    "threshold": 0.2,
+    "val_f1": 0.8657
+  },
+  "REF": {
+    "candidate": "invoice number",
+    "threshold": 0.4,
+    "val_f1": 0.6462
+  }
+}
