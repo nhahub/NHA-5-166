@@ -1,0 +1,20 @@
+{
+  "totals": {
+    "other": 31,
+    "split_word": 1
+  },
+  "by_doc_type": {
+    "invoice": {
+      "other": 10
+    },
+    "purchase_order": {
+      "other": 15
+    },
+    "email": {
+      "split_word": 1
+    },
+    "cv": {
+      "other": 6
+    }
+  }
+}
