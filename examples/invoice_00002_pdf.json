@@ -1,0 +1,72 @@
+{
+  "file": "invoice_00002.pdf",
+  "input": "pdf_text_layer",
+  "mode": "hybrid",
+  "doc_type": "invoice",
+  "entities": [
+    {
+      "text": "Jeffrey Burke",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 5,
+      "end": 18,
+      "conflict": false
+    },
+    {
+      "text": "INV-2022-9786",
+      "label": "REF",
+      "source": "distilbert_aug_v2",
+      "start": 40,
+      "end": 53,
+      "conflict": false
+    },
+    {
+      "text": "April 3rd, 2025",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 60,
+      "end": 75,
+      "conflict": false
+    },
+    {
+      "text": "Logitech MX Master 3",
+      "label": "PRODUCT",
+      "source": "distilbert_aug_v2",
+      "start": 83,
+      "end": 103,
+      "conflict": true
+    },
+    {
+      "text": "Garcia Logistics",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 181,
+      "end": 197,
+      "conflict": false
+    },
+    {
+      "text": "June 2nd, 2025",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 201,
+      "end": 215,
+      "conflict": false
+    },
+    {
+      "text": "Garcia Logistics",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 226,
+      "end": 242,
+      "conflict": false
+    },
+    {
+      "text": "Cairo",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 253,
+      "end": 258,
+      "conflict": false
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "file": "email_00001.pdf",
+  "input": "pdf_text_layer",
+  "mode": "hybrid",
+  "doc_type": "email",
+  "entities": [
+    {
+      "text": "Susan Baker",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 6,
+      "end": 17,
+      "conflict": false
+    },
+    {
+      "text": "susan.baker@sanchezllc.com",
+      "label": "EMAIL_ADDRESS",
+      "source": "regex",
+      "start": 19,
+      "end": 45,
+      "conflict": false
+    },
+    {
+      "text": "Khaled Ali",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 51,
+      "end": 61,
+      "conflict": false
+    },
+    {
+      "text": "khaled@perezltd.com",
+      "label": "EMAIL_ADDRESS",
+      "source": "regex",
+      "start": 63,
+      "end": 82,
+      "conflict": false
+    },
+    {
+      "text": "Mar 1, 2025",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 90,
+      "end": 101,
+      "conflict": false
+    },
+    {
+      "text": "Samsung Galaxy Tab A8",
+      "label": "PRODUCT",
+      "source": "distilbert_aug_v2",
+      "start": 133,
+      "end": 154,
+      "conflict": false
+    },
+    {
+      "text": "Khaled Ali",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 164,
+      "end": 174,
+      "conflict": false
+    },
+    {
+      "text": "Samsung Galaxy Tab A8",
+      "label": "PRODUCT",
+      "source": "distilbert_aug_v2",
+      "start": 220,
+      "end": 241,
+      "conflict": false
+    },
+    {
+      "text": "Perez Ltd",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 246,
+      "end": 255,
+      "conflict": false
+    },
+    {
+      "text": "Luxor",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 280,
+      "end": 285,
+      "conflict": false
+    },
+    {
+      "text": "15 March 2025",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 289,
+      "end": 302,
+      "conflict": false
+    },
+    {
+      "text": "CASE#5801",
+      "label": "REF",
+      "source": "distilbert_aug_v2",
+      "start": 321,
+      "end": 330,
+      "conflict": false
+    },
+    {
+      "text": "01587597876",
+      "label": "PHONE",
+      "source": "regex",
+      "start": 361,
+      "end": 372,
+      "conflict": false
+    },
+    {
+      "text": "Susan Baker",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 388,
+      "end": 399,
+      "conflict": true
+    },
+    {
+      "text": "Sanchez LLC",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 400,
+      "end": 411,
+      "conflict": false
+    }
+  ]
+}

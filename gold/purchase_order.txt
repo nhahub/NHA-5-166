@@ -1,0 +1,132 @@
+@@ gold_purchase_order_001
+Purchase Order [[PO-2025-3317::REF]]
+Date: [[11/12/2025::DATE]]
+Buyer: [[Sinai Cement Trading::ORG]]
+Supplier: [[Gulf Pumps LLC::ORG]]
+Item: 4 x [[Grundfos CR 10-5::PRODUCT]] booster pump
+Deliver to: [[Suez::LOC]] plant, attention [[Ibrahim Nassar::PER]]
+
+@@ gold_purchase_order_002 extras
+PURCHASE ORDER [[PO-88123::REF]]
+Date: [[4 January 2026::DATE]]
+Buyer: {{[[Orchid Hotels Group::ORG]]::BUYER}}
+Supplier: {{[[Kitchenware Direct::ORG]]::SUPPLIER}}
+Order: {{20::QUANTITY}} x [[Electrolux EOB3400::PRODUCT]] oven at {{14,500 EGP::UNIT_PRICE}}
+Total: {{290,000 EGP::TOTAL}}
+Deliver to: {{Corniche Road, [[Aswan::LOC]]::DELIVERY_ADDRESS}} by {{[[1 February 2026::DATE]]::DELIVERY_DATE}}
+
+@@ gold_purchase_order_003
+We are ordering 10 [[Asus Zenbook 14::PRODUCT]] laptops under reference [[ORD-2026-014::REF]] from [[Tech Bridge Trading::ORG]]. Please ship to [[Smart Village::LOC]] and confirm with [[Nagwa Hamdy::PER]].
+
+@@ gold_purchase_order_004 extras
+From the desk of [[Sherif Maher::PER]], procurement manager at {{[[Pharos Engineering::ORG]]::BUYER}}
+
+Order [[P/2026/055::REF]] placed on [[10 February 2026::DATE]] with {{[[Alpha Steel Works::ORG]]::SUPPLIER}}: {{8::QUANTITY}} x [[Schneider Altivar 320::PRODUCT]] drives at {{26,000 EGP::UNIT_PRICE}}. Total {{208,000 EGP::TOTAL}}. Delivery to {{Industrial Zone 3, [[Sadat City::LOC]]::DELIVERY_ADDRESS}} no later than {{[[20 March 2026::DATE]]::DELIVERY_DATE}}.
+
+@@ gold_purchase_order_005
+PO [[00921-B::REF]] | [[Delta Pharma::ORG]] | [[12 February 2026::DATE]]
+Item: [[Thermo Fisher Heratherm OGS60::PRODUCT]] incubator
+Ship to [[Tanta::LOC]]
+Buyer rep: [[Dina Lotfy::PER]]
+
+@@ gold_purchase_order_006 extras
+PURCHASE ORDER
+Order number: [[AB-7731::REF]]
+Order date: [[1 March 2026::DATE]]
+Buyer: {{[[Blue Nile Telecom Services::ORG]]::BUYER}}
+Supplier: {{[[Prime Networks Egypt::ORG]]::SUPPLIER}}
+Quantity: {{30::QUANTITY}}
+Product: [[Ubiquiti UniFi U6 Pro::PRODUCT]]
+Unit price: {{4,200 EGP::UNIT_PRICE}}
+Total: {{126,000 EGP::TOTAL}}
+Delivery address: {{15 Nasr Road, [[Port Said::LOC]]::DELIVERY_ADDRESS}}
+Delivery date: {{[[25 March 2026::DATE]]::DELIVERY_DATE}}
+
+@@ gold_purchase_order_007
+Hello [[Karim Sabry::PER]], this confirms our order [[RF-3320::REF]] of [[Bosch Professional GSR 18V-60::PRODUCT]] drills for the [[Marsa Matrouh::LOC]] site. We expect delivery before [[18 March 2026::DATE]]. [[Coastal Builders::ORG]]
+
+@@ gold_purchase_order_008 extras
+PO [[2026-0099::REF]]
+Issued by {{[[Oasis Dates Export::ORG]]::BUYER}} on [[2 April 2026::DATE]]
+Vendor: {{[[Packwell Industries::ORG]]::SUPPLIER}}
+{{4::QUANTITY}} x [[Videojet 1280::PRODUCT]] coders at {{95,000 EGP::UNIT_PRICE}}
+Total {{380,000 EGP::TOTAL}}
+Deliver: {{Industrial Zone 2, [[Fayoum::LOC]]::DELIVERY_ADDRESS}}, {{[[30 April 2026::DATE]]::DELIVERY_DATE}}
+
+@@ gold_purchase_order_009
+Order [[AL-5512::REF]] from [[Al Rawda Furniture::ORG]]: 25 x [[Herman Miller Aeron::PRODUCT]] chairs, delivered to the [[Cairo::LOC]] office of [[Nile Consulting::ORG]]. Requested by [[Lamiaa Tawfik::PER]] on [[9 April 2026::DATE]].
+
+@@ gold_purchase_order_010 extras
+PURCHASE ORDER [[SE-10442::REF]]
+Buyer: {{[[Summit Energy::ORG]]::BUYER}}
+Supplier: {{[[Gearbox Parts Company::ORG]]::SUPPLIER}}
+Date: [[6 May 2026::DATE]]
+Item: {{6::QUANTITY}} x [[SKF 6310-2RS1::PRODUCT]] bearings at {{1,150 EGP::UNIT_PRICE}}
+Total: {{6,900 EGP::TOTAL}}
+Ship to: {{Plot 7, [[Ain Sokhna::LOC]]::DELIVERY_ADDRESS}} by {{[[20 May 2026::DATE]]::DELIVERY_DATE}}
+Contact: [[Fady Samir::PER]]
+
+@@ gold_purchase_order_011
+Dear [[Priya Nair::PER]],
+
+Please process purchase order [[CS-2290::REF]] for the [[Lenovo ThinkBook 15::PRODUCT]] units requested by the [[Sharm El Sheikh::LOC]] branch of [[Coral Bay Resorts::ORG]]. Date of order: [[14 May 2026::DATE]].
+
+@@ gold_purchase_order_012 extras
+PO No: [[7-4471-C::REF]]
+Raised on: [[1 June 2026::DATE]]
+Buyer: {{[[Eastern Tobacco Packaging::ORG]]::BUYER}}
+Supplier: {{[[Mohawk Machinery::ORG]]::SUPPLIER}}
+Goods: {{1::QUANTITY}} x [[Bobst Expertfold 110::PRODUCT]] folder gluer at {{4,800,000 EGP::UNIT_PRICE}}
+Order value: {{4,800,000 EGP::TOTAL}}
+Delivery: {{Industrial Area, [[Giza::LOC]]::DELIVERY_ADDRESS}} on {{[[1 September 2026::DATE]]::DELIVERY_DATE}}
+Approver: [[Magdy Sabry::PER]]
+
+@@ gold_purchase_order_013
+Order confirmation [[PO-30551::REF]]. [[Greenline Landscaping::ORG]] has ordered a [[John Deere 5075E::PRODUCT]] tractor from [[Heliopolis Agri Machinery::ORG]]. Delivery to [[Minya::LOC]] on [[5 June 2026::DATE]].
+
+@@ gold_purchase_order_014 extras
+Subject: new order [[RQ-8081::REF]]
+Buyer {{[[Zenith Pharmacies::ORG]]::BUYER}} orders from {{[[MedLine Distribution::ORG]]::SUPPLIER}} on [[17 June 2026::DATE]]:
+{{50::QUANTITY}} x [[Omron M3 Comfort::PRODUCT]] blood pressure monitors at {{1,300 EGP::UNIT_PRICE}}, total {{65,000 EGP::TOTAL}}.
+Deliver to {{9 Ramses Street, [[Zagazig::LOC]]::DELIVERY_ADDRESS}} by {{[[30 June 2026::DATE]]::DELIVERY_DATE}}.
+Contact [[Noha Mostafa::PER]].
+
+@@ gold_purchase_order_015
+Buyer: [[Rapid Courier Services::ORG]]
+PO: [[RC-2026-77::REF]]
+Placed: [[3 July 2026::DATE]]
+Vehicles: 4 x [[Toyota Hiace::PRODUCT]]
+Location: [[Hurghada::LOC]] depot, contact [[Basem Fawzy::PER]]
+
+@@ gold_purchase_order_016 extras
+PURCHASE ORDER [[PO-61230::REF]]
+Buyer: {{[[Atlas Hospitality::ORG]]::BUYER}}
+Supplier: {{[[Linen World::ORG]]::SUPPLIER}}
+Date: [[10 July 2026::DATE]]
+{{200::QUANTITY}} x [[Dunlopillo Royal Queen::PRODUCT]] mattresses at {{3,900 EGP::UNIT_PRICE}}
+Total {{780,000 EGP::TOTAL}}
+Deliver to {{12 Salah Salem Road, [[Safaga::LOC]]::DELIVERY_ADDRESS}} before {{[[1 August 2026::DATE]]::DELIVERY_DATE}}
+
+@@ gold_purchase_order_017
+Hi [[Hanan Kamel::PER]], we need to reorder [[Epson WorkForce Pro WF-C5790::PRODUCT]] printers (ref [[REO-0412::REF]]) for the [[Assiut::LOC]] branch of [[Delta Insurance::ORG]] by [[15 August 2026::DATE]].
+
+@@ gold_purchase_order_018 extras
+Order [[M-3304::REF]] / [[1 September 2026::DATE]]
+{{[[Mega Mart Egypt::ORG]]::BUYER}} -> {{[[Cold Chain Solutions::ORG]]::SUPPLIER}}
+{{3::QUANTITY}} x [[Carrier Transicold Vector 8500::PRODUCT]] refrigeration units at {{540,000 EGP::UNIT_PRICE}}
+Total {{1,620,000 EGP::TOTAL}}
+Delivery to {{Ring Road, [[Cairo::LOC]]::DELIVERY_ADDRESS}} on {{[[1 November 2026::DATE]]::DELIVERY_DATE}}
+Approved by [[Reem Alaa::PER]]
+
+@@ gold_purchase_order_019
+Procurement request [[PR-2026-18::REF]] by [[Cairo Metro Operations::ORG]] for [[Hikvision DS-2CD2143::PRODUCT]] cameras at the [[Giza::LOC]] station. Requested on [[8 September 2026::DATE]] by [[Yasser Gad::PER]].
+
+@@ gold_purchase_order_020 extras
+PO [[2026/FIN/090::REF]]
+Date: [[20 September 2026::DATE]]
+Buyer: {{[[Nubia Bank::ORG]]::BUYER}}
+Supplier: {{[[Datacore Systems::ORG]]::SUPPLIER}}
+{{2::QUANTITY}} x [[Dell PowerEdge R750::PRODUCT]] servers at {{410,000 EGP::UNIT_PRICE}}
+Total: {{820,000 EGP::TOTAL}}
+Deliver to {{Smart Village Building B14, [[Giza::LOC]]::DELIVERY_ADDRESS}} by {{[[20 October 2026::DATE]]::DELIVERY_DATE}}
+Contact: [[Rasha Dawood::PER]]

@@ -1,0 +1,88 @@
+{
+  "file": "purchase_order_00001.pdf",
+  "input": "pdf_text_layer",
+  "mode": "hybrid",
+  "doc_type": "purchase_order",
+  "entities": [
+    {
+      "text": "Telecom Egypt",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 0,
+      "end": 13,
+      "conflict": false
+    },
+    {
+      "text": "ORD511614",
+      "label": "REF",
+      "source": "distilbert_aug_v2",
+      "start": 31,
+      "end": 40,
+      "conflict": false
+    },
+    {
+      "text": "2024-06-06",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 47,
+      "end": 57,
+      "conflict": false
+    },
+    {
+      "text": "Siemens",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 62,
+      "end": 69,
+      "conflict": false
+    },
+    {
+      "text": "Riyadh",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 71,
+      "end": 77,
+      "conflict": false
+    },
+    {
+      "text": "Lenovo ThinkCentre M70",
+      "label": "PRODUCT",
+      "source": "distilbert_aug_v2",
+      "start": 81,
+      "end": 103,
+      "conflict": false
+    },
+    {
+      "text": "Cisco Meraki MR36",
+      "label": "PRODUCT",
+      "source": "distilbert_aug_v2",
+      "start": 121,
+      "end": 138,
+      "conflict": false
+    },
+    {
+      "text": "173 Industrial Zone 3",
+      "label": "LOC",
+      "source": "zero_shot",
+      "start": 194,
+      "end": 215,
+      "conflict": false
+    },
+    {
+      "text": "Dubai",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 217,
+      "end": 222,
+      "conflict": false
+    },
+    {
+      "text": "13 June 2024",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 242,
+      "end": 254,
+      "conflict": false
+    }
+  ]
+}

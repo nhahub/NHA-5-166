@@ -1,0 +1,80 @@
+{
+  "file": "invoice_00001.pdf",
+  "input": "pdf_text_layer",
+  "mode": "hybrid",
+  "doc_type": "invoice",
+  "entities": [
+    {
+      "text": "Heath Trading",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 0,
+      "end": 13,
+      "conflict": false
+    },
+    {
+      "text": "INV-62268",
+      "label": "REF",
+      "source": "distilbert_aug_v2",
+      "start": 29,
+      "end": 38,
+      "conflict": false
+    },
+    {
+      "text": "August 12th, 2024",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 47,
+      "end": 64,
+      "conflict": false
+    },
+    {
+      "text": "11/10/2024",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 72,
+      "end": 82,
+      "conflict": false
+    },
+    {
+      "text": "Customer",
+      "label": "PER",
+      "source": "zero_shot",
+      "start": 83,
+      "end": 91,
+      "conflict": false
+    },
+    {
+      "text": "Talaat Moustafa Group",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 93,
+      "end": 114,
+      "conflict": false
+    },
+    {
+      "text": "Riyadh",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 116,
+      "end": 122,
+      "conflict": false
+    },
+    {
+      "text": "Logitech MX Keys",
+      "label": "PRODUCT",
+      "source": "distilbert_aug_v2",
+      "start": 126,
+      "end": 142,
+      "conflict": false
+    },
+    {
+      "text": "Lenovo IdeaPad 5",
+      "label": "PRODUCT",
+      "source": "distilbert_aug_v2",
+      "start": 162,
+      "end": 178,
+      "conflict": false
+    }
+  ]
+}

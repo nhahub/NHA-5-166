@@ -1,0 +1,73 @@
+{
+  "rules_test": {
+    "overall": {
+      "precision": 0.4756,
+      "recall": 0.14,
+      "f1": 0.2164,
+      "tp": 78,
+      "fp": 86,
+      "fn": 479
+    },
+    "per_entity": {
+      "DATE": {
+        "precision": 0.4575,
+        "recall": 0.4698,
+        "f1": 0.4636,
+        "tp": 70,
+        "fp": 83,
+        "fn": 79
+      },
+      "LOC": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 84
+      },
+      "ORG": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 130
+      },
+      "PER": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 90
+      },
+      "PRODUCT": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 45
+      },
+      "REF": {
+        "precision": 0.7273,
+        "recall": 0.1356,
+        "f1": 0.2286,
+        "tp": 8,
+        "fp": 3,
+        "fn": 51
+      }
+    },
+    "precision": 0.4756,
+    "recall": 0.14,
+    "f1": 0.2164
+  },
+  "crf_test": {
+    "precision": 0.6636,
+    "recall": 0.6373,
+    "f1": 0.6502,
+    "tp": 355,
+    "fp": 180,
+    "fn": 202
+  }
+}

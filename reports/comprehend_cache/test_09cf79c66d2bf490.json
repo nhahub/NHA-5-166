@@ -1,0 +1,6303 @@
+[
+  {
+    "row_index": 0,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 72,
+        "text": "Nile Delta Packaging LLC Plot 14 , Tenth of Ramadan City TAX INVOICE Invoice no : SI/24/00917 Date : 3 Nov 2025 Sold to : Al Amal Medical Supplies Attention : Rania Gaber 1 x Brother HL - L2350DW laser printer - 2,350.00 EGP 3 x Epson EcoTank L3250 ink tank printer - 4,100.00 EGP VAT 14 % : 2,051.00 EGP Total payable : 16,701.00 EGP Please settle by 3 December 2025 .",
+        "entities": [
+          {
+            "Score": 0.983823835849762,
+            "Type": "ORGANIZATION",
+            "Text": "Nile Delta Packaging LLC",
+            "BeginOffset": 0,
+            "EndOffset": 24
+          },
+          {
+            "Score": 0.7105374932289124,
+            "Type": "LOCATION",
+            "Text": "Plot 14 , Tenth of Ramadan City",
+            "BeginOffset": 25,
+            "EndOffset": 56
+          },
+          {
+            "Score": 0.994468092918396,
+            "Type": "OTHER",
+            "Text": "SI/24/00917",
+            "BeginOffset": 82,
+            "EndOffset": 93
+          },
+          {
+            "Score": 0.9991259574890137,
+            "Type": "DATE",
+            "Text": "3 Nov 2025",
+            "BeginOffset": 101,
+            "EndOffset": 111
+          },
+          {
+            "Score": 0.8719617128372192,
+            "Type": "ORGANIZATION",
+            "Text": "Al Amal Medical Supplies",
+            "BeginOffset": 122,
+            "EndOffset": 146
+          },
+          {
+            "Score": 0.9995341897010803,
+            "Type": "PERSON",
+            "Text": "Rania Gaber",
+            "BeginOffset": 159,
+            "EndOffset": 170
+          },
+          {
+            "Score": 0.6883570551872253,
+            "Type": "QUANTITY",
+            "Text": "1",
+            "BeginOffset": 171,
+            "EndOffset": 172
+          },
+          {
+            "Score": 0.8911612033843994,
+            "Type": "ORGANIZATION",
+            "Text": "Brother",
+            "BeginOffset": 175,
+            "EndOffset": 182
+          },
+          {
+            "Score": 0.629656195640564,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "HL - L2350DW",
+            "BeginOffset": 183,
+            "EndOffset": 195
+          },
+          {
+            "Score": 0.6892889142036438,
+            "Type": "QUANTITY",
+            "Text": "2,350.00 EGP",
+            "BeginOffset": 212,
+            "EndOffset": 224
+          },
+          {
+            "Score": 0.9568902254104614,
+            "Type": "QUANTITY",
+            "Text": "3",
+            "BeginOffset": 225,
+            "EndOffset": 226
+          },
+          {
+            "Score": 0.9773253202438354,
+            "Type": "ORGANIZATION",
+            "Text": "Epson",
+            "BeginOffset": 229,
+            "EndOffset": 234
+          },
+          {
+            "Score": 0.7694653272628784,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "EcoTank",
+            "BeginOffset": 235,
+            "EndOffset": 242
+          },
+          {
+            "Score": 0.5737466216087341,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "L3250 ink",
+            "BeginOffset": 243,
+            "EndOffset": 252
+          },
+          {
+            "Score": 0.6975165605545044,
+            "Type": "QUANTITY",
+            "Text": "4,100.00 EGP",
+            "BeginOffset": 268,
+            "EndOffset": 280
+          },
+          {
+            "Score": 0.9339858293533325,
+            "Type": "QUANTITY",
+            "Text": "14 %",
+            "BeginOffset": 285,
+            "EndOffset": 289
+          },
+          {
+            "Score": 0.8205289840698242,
+            "Type": "QUANTITY",
+            "Text": "2,051.00 EGP",
+            "BeginOffset": 292,
+            "EndOffset": 304
+          },
+          {
+            "Score": 0.8536131381988525,
+            "Type": "QUANTITY",
+            "Text": "16,701.00 EGP",
+            "BeginOffset": 321,
+            "EndOffset": 334
+          },
+          {
+            "Score": 0.9993095397949219,
+            "Type": "DATE",
+            "Text": "3 December 2025",
+            "BeginOffset": 352,
+            "EndOffset": 367
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 1,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 32,
+        "text": "Invoice INV-20417 issued 14 January 2026 From : Sahara Office Solutions , Fayoum To : Horus Dental Clinic 2 x Xerox B230 printers , total 9,800 EGP , payable within 30 days .",
+        "entities": [
+          {
+            "Score": 0.9446125626564026,
+            "Type": "OTHER",
+            "Text": "INV-20417",
+            "BeginOffset": 8,
+            "EndOffset": 17
+          },
+          {
+            "Score": 0.9993966221809387,
+            "Type": "DATE",
+            "Text": "14 January 2026",
+            "BeginOffset": 25,
+            "EndOffset": 40
+          },
+          {
+            "Score": 0.9953886866569519,
+            "Type": "ORGANIZATION",
+            "Text": "Sahara Office Solutions",
+            "BeginOffset": 48,
+            "EndOffset": 71
+          },
+          {
+            "Score": 0.5850772857666016,
+            "Type": "PERSON",
+            "Text": "Fayoum",
+            "BeginOffset": 74,
+            "EndOffset": 80
+          },
+          {
+            "Score": 0.9842450022697449,
+            "Type": "ORGANIZATION",
+            "Text": "Horus Dental Clinic",
+            "BeginOffset": 86,
+            "EndOffset": 105
+          },
+          {
+            "Score": 0.9670825004577637,
+            "Type": "QUANTITY",
+            "Text": "2",
+            "BeginOffset": 106,
+            "EndOffset": 107
+          },
+          {
+            "Score": 0.8637995719909668,
+            "Type": "ORGANIZATION",
+            "Text": "Xerox",
+            "BeginOffset": 110,
+            "EndOffset": 115
+          },
+          {
+            "Score": 0.7360752820968628,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "B230",
+            "BeginOffset": 116,
+            "EndOffset": 120
+          },
+          {
+            "Score": 0.7643933296203613,
+            "Type": "QUANTITY",
+            "Text": "9,800 EGP",
+            "BeginOffset": 138,
+            "EndOffset": 147
+          },
+          {
+            "Score": 0.9283462166786194,
+            "Type": "QUANTITY",
+            "Text": "30 days",
+            "BeginOffset": 165,
+            "EndOffset": 172
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 2,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 35,
+        "text": "Dear Walid Shehata , Attached is our invoice 2026/0113 for the Zebra ZT411 label printer delivered to your Beni Suef warehouse on 2 February 2026 . Kind regards , Marwa Nabil Accounts , Delta Barcode Systems",
+        "entities": [
+          {
+            "Score": 0.9981855750083923,
+            "Type": "PERSON",
+            "Text": "Walid Shehata",
+            "BeginOffset": 5,
+            "EndOffset": 18
+          },
+          {
+            "Score": 0.9900169968605042,
+            "Type": "OTHER",
+            "Text": "2026/0113",
+            "BeginOffset": 45,
+            "EndOffset": 54
+          },
+          {
+            "Score": 0.9715139269828796,
+            "Type": "ORGANIZATION",
+            "Text": "Zebra",
+            "BeginOffset": 63,
+            "EndOffset": 68
+          },
+          {
+            "Score": 0.825525164604187,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "ZT411",
+            "BeginOffset": 69,
+            "EndOffset": 74
+          },
+          {
+            "Score": 0.5917246341705322,
+            "Type": "ORGANIZATION",
+            "Text": "Beni Suef",
+            "BeginOffset": 107,
+            "EndOffset": 116
+          },
+          {
+            "Score": 0.999438464641571,
+            "Type": "DATE",
+            "Text": "2 February 2026",
+            "BeginOffset": 130,
+            "EndOffset": 145
+          },
+          {
+            "Score": 0.6199342608451843,
+            "Type": "PERSON",
+            "Text": "Marwa Nabil",
+            "BeginOffset": 163,
+            "EndOffset": 174
+          },
+          {
+            "Score": 0.9947128295898438,
+            "Type": "ORGANIZATION",
+            "Text": "Delta Barcode Systems",
+            "BeginOffset": 186,
+            "EndOffset": 207
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 3,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 61,
+        "text": "COMMERCIAL INVOICE Ref : CI-5530 - B Date : 2026 - 02 - 09 Seller : Red Sea Marine Parts , Hurghada Buyer : Aqua Blue Diving Centre Contact : Tamer Wahba Item : 12 x Bosch GBH 2 - 26 rotary hammer at 3,450.00 EGP Tax : 5,796.00 EGP Grand total : 47,196.00 EGP Due on 2026 - 03 - 11",
+        "entities": [
+          {
+            "Score": 0.9900060892105103,
+            "Type": "OTHER",
+            "Text": "CI-5530 - B",
+            "BeginOffset": 25,
+            "EndOffset": 36
+          },
+          {
+            "Score": 0.9965365529060364,
+            "Type": "DATE",
+            "Text": "2026 - 02 - 09",
+            "BeginOffset": 44,
+            "EndOffset": 58
+          },
+          {
+            "Score": 0.9612986445426941,
+            "Type": "ORGANIZATION",
+            "Text": "Red Sea Marine Parts",
+            "BeginOffset": 68,
+            "EndOffset": 88
+          },
+          {
+            "Score": 0.9805777072906494,
+            "Type": "LOCATION",
+            "Text": "Hurghada",
+            "BeginOffset": 91,
+            "EndOffset": 99
+          },
+          {
+            "Score": 0.9523984789848328,
+            "Type": "ORGANIZATION",
+            "Text": "Aqua Blue Diving Centre",
+            "BeginOffset": 108,
+            "EndOffset": 131
+          },
+          {
+            "Score": 0.9924167990684509,
+            "Type": "PERSON",
+            "Text": "Tamer Wahba",
+            "BeginOffset": 142,
+            "EndOffset": 153
+          },
+          {
+            "Score": 0.983124852180481,
+            "Type": "QUANTITY",
+            "Text": "12",
+            "BeginOffset": 161,
+            "EndOffset": 163
+          },
+          {
+            "Score": 0.9838024377822876,
+            "Type": "ORGANIZATION",
+            "Text": "Bosch",
+            "BeginOffset": 166,
+            "EndOffset": 171
+          },
+          {
+            "Score": 0.8255012631416321,
+            "Type": "OTHER",
+            "Text": "GBH 2 - 26",
+            "BeginOffset": 172,
+            "EndOffset": 182
+          },
+          {
+            "Score": 0.9932083487510681,
+            "Type": "QUANTITY",
+            "Text": "3,450.00",
+            "BeginOffset": 200,
+            "EndOffset": 208
+          },
+          {
+            "Score": 0.9966773986816406,
+            "Type": "QUANTITY",
+            "Text": "5,796.00",
+            "BeginOffset": 219,
+            "EndOffset": 227
+          },
+          {
+            "Score": 0.9979320764541626,
+            "Type": "QUANTITY",
+            "Text": "47,196.00",
+            "BeginOffset": 246,
+            "EndOffset": 255
+          },
+          {
+            "Score": 0.9743907451629639,
+            "Type": "DATE",
+            "Text": "2026 - 03 - 11",
+            "BeginOffset": 267,
+            "EndOffset": 281
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 4,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 23,
+        "text": "Tanta Textile Mills bills Cotton Line Garments under invoice TX-90112 dated 5 March 2026 . Goods were collected in Tanta by Hala Kamel .",
+        "entities": [
+          {
+            "Score": 0.9892829656600952,
+            "Type": "ORGANIZATION",
+            "Text": "Tanta Textile Mills",
+            "BeginOffset": 0,
+            "EndOffset": 19
+          },
+          {
+            "Score": 0.9427294135093689,
+            "Type": "OTHER",
+            "Text": "TX-90112",
+            "BeginOffset": 61,
+            "EndOffset": 69
+          },
+          {
+            "Score": 0.9993166923522949,
+            "Type": "DATE",
+            "Text": "5 March 2026",
+            "BeginOffset": 76,
+            "EndOffset": 88
+          },
+          {
+            "Score": 0.7654971480369568,
+            "Type": "ORGANIZATION",
+            "Text": "Tanta",
+            "BeginOffset": 115,
+            "EndOffset": 120
+          },
+          {
+            "Score": 0.9961845874786377,
+            "Type": "PERSON",
+            "Text": "Hala Kamel",
+            "BeginOffset": 124,
+            "EndOffset": 134
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 5,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 50,
+        "text": "Invoice no . A-2026 - 0457 Issue date : 17 March 2026 Supplier : Alpine Cooling Systems Customer : Beni Hassan Hospital , Minya Description : 2 x Carrier 42QHC air conditioner Unit price : 18,900 EGP VAT : 5,292 EGP Total : 43,092 EGP Payment deadline : 16 April 2026",
+        "entities": [
+          {
+            "Score": 0.9795079827308655,
+            "Type": "OTHER",
+            "Text": "A-2026 - 0457",
+            "BeginOffset": 13,
+            "EndOffset": 26
+          },
+          {
+            "Score": 0.9995806813240051,
+            "Type": "DATE",
+            "Text": "17 March 2026",
+            "BeginOffset": 40,
+            "EndOffset": 53
+          },
+          {
+            "Score": 0.9965741038322449,
+            "Type": "ORGANIZATION",
+            "Text": "Alpine Cooling Systems",
+            "BeginOffset": 65,
+            "EndOffset": 87
+          },
+          {
+            "Score": 0.9862928986549377,
+            "Type": "ORGANIZATION",
+            "Text": "Beni Hassan Hospital",
+            "BeginOffset": 99,
+            "EndOffset": 119
+          },
+          {
+            "Score": 0.5115878582000732,
+            "Type": "LOCATION",
+            "Text": "Minya",
+            "BeginOffset": 122,
+            "EndOffset": 127
+          },
+          {
+            "Score": 0.8299208283424377,
+            "Type": "QUANTITY",
+            "Text": "2",
+            "BeginOffset": 142,
+            "EndOffset": 143
+          },
+          {
+            "Score": 0.6968038082122803,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "42QHC",
+            "BeginOffset": 154,
+            "EndOffset": 159
+          },
+          {
+            "Score": 0.6917682886123657,
+            "Type": "QUANTITY",
+            "Text": "18,900 EGP",
+            "BeginOffset": 189,
+            "EndOffset": 199
+          },
+          {
+            "Score": 0.9984717965126038,
+            "Type": "QUANTITY",
+            "Text": "5,292",
+            "BeginOffset": 206,
+            "EndOffset": 211
+          },
+          {
+            "Score": 0.9153230786323547,
+            "Type": "QUANTITY",
+            "Text": "43,092 EGP",
+            "BeginOffset": 224,
+            "EndOffset": 234
+          },
+          {
+            "Score": 0.999586284160614,
+            "Type": "DATE",
+            "Text": "16 April 2026",
+            "BeginOffset": 254,
+            "EndOffset": 267
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 6,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 36,
+        "text": "Please find invoice INV/26/3381 attached . The order of Dahua IPC - HFW2431 cameras was installed at your Sheikh Zayed City showroom on 1 April 2026 by Samir Atef . Thank you , Guardian Security Egypt .",
+        "entities": [
+          {
+            "Score": 0.7669845223426819,
+            "Type": "OTHER",
+            "Text": "INV/26/3381",
+            "BeginOffset": 20,
+            "EndOffset": 31
+          },
+          {
+            "Score": 0.9801428914070129,
+            "Type": "ORGANIZATION",
+            "Text": "Dahua",
+            "BeginOffset": 56,
+            "EndOffset": 61
+          },
+          {
+            "Score": 0.8663419485092163,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "IPC - HFW2431",
+            "BeginOffset": 62,
+            "EndOffset": 75
+          },
+          {
+            "Score": 0.9144284725189209,
+            "Type": "LOCATION",
+            "Text": "Sheikh Zayed City",
+            "BeginOffset": 106,
+            "EndOffset": 123
+          },
+          {
+            "Score": 0.9994000792503357,
+            "Type": "DATE",
+            "Text": "1 April 2026",
+            "BeginOffset": 136,
+            "EndOffset": 148
+          },
+          {
+            "Score": 0.9990598559379578,
+            "Type": "PERSON",
+            "Text": "Samir Atef",
+            "BeginOffset": 152,
+            "EndOffset": 162
+          },
+          {
+            "Score": 0.8759198188781738,
+            "Type": "ORGANIZATION",
+            "Text": "Guardian Security Egypt",
+            "BeginOffset": 177,
+            "EndOffset": 200
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 7,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Hi Nermine Habib , Your invoice PL-7782 from Pearl Logistics is ready : 40 pallets handled in Port Said , total 62,000 EGP . Please pay by 30 April 2026 .",
+        "entities": [
+          {
+            "Score": 0.9994871020317078,
+            "Type": "PERSON",
+            "Text": "Nermine Habib",
+            "BeginOffset": 3,
+            "EndOffset": 16
+          },
+          {
+            "Score": 0.990989625453949,
+            "Type": "OTHER",
+            "Text": "PL-7782",
+            "BeginOffset": 32,
+            "EndOffset": 39
+          },
+          {
+            "Score": 0.9846303462982178,
+            "Type": "ORGANIZATION",
+            "Text": "Pearl Logistics",
+            "BeginOffset": 45,
+            "EndOffset": 60
+          },
+          {
+            "Score": 0.998598575592041,
+            "Type": "QUANTITY",
+            "Text": "40 pallets",
+            "BeginOffset": 72,
+            "EndOffset": 82
+          },
+          {
+            "Score": 0.997617781162262,
+            "Type": "LOCATION",
+            "Text": "Port Said",
+            "BeginOffset": 94,
+            "EndOffset": 103
+          },
+          {
+            "Score": 0.8518864512443542,
+            "Type": "QUANTITY",
+            "Text": "62,000 EGP",
+            "BeginOffset": 112,
+            "EndOffset": 122
+          },
+          {
+            "Score": 0.9990543127059937,
+            "Type": "DATE",
+            "Text": "30 April 2026",
+            "BeginOffset": 139,
+            "EndOffset": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 8,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "SERVICE INVOICE Cedar Software House Amman Invoice number : CSH-1204 Billed to : Nadia Sharaf of Levant Retail Group Period : 1 May 2026 to 31 May 2026 Fee : 7,500 USD",
+        "entities": [
+          {
+            "Score": 0.8524245619773865,
+            "Type": "ORGANIZATION",
+            "Text": "Cedar Software House",
+            "BeginOffset": 16,
+            "EndOffset": 36
+          },
+          {
+            "Score": 0.9946907162666321,
+            "Type": "PERSON",
+            "Text": "Amman",
+            "BeginOffset": 37,
+            "EndOffset": 42
+          },
+          {
+            "Score": 0.9979652166366577,
+            "Type": "OTHER",
+            "Text": "CSH-1204",
+            "BeginOffset": 60,
+            "EndOffset": 68
+          },
+          {
+            "Score": 0.9988412261009216,
+            "Type": "PERSON",
+            "Text": "Nadia Sharaf",
+            "BeginOffset": 81,
+            "EndOffset": 93
+          },
+          {
+            "Score": 0.9950326681137085,
+            "Type": "ORGANIZATION",
+            "Text": "Levant Retail Group",
+            "BeginOffset": 97,
+            "EndOffset": 116
+          },
+          {
+            "Score": 0.998024582862854,
+            "Type": "DATE",
+            "Text": "1 May 2026",
+            "BeginOffset": 126,
+            "EndOffset": 136
+          },
+          {
+            "Score": 0.9976534247398376,
+            "Type": "DATE",
+            "Text": "31 May 2026",
+            "BeginOffset": 140,
+            "EndOffset": 151
+          },
+          {
+            "Score": 0.9850062131881714,
+            "Type": "QUANTITY",
+            "Text": "7,500 USD",
+            "BeginOffset": 158,
+            "EndOffset": 167
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 9,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "Mediterranean Fresh Foods - Damietta Invoice MF-3340 / 12 June 2026 Client : Seaside Hotels 150 cartons at 320 EGP each Total 48,000 EGP incl . tax 5,900 EGP Pay before 12 July 2026",
+        "entities": [
+          {
+            "Score": 0.7474015951156616,
+            "Type": "ORGANIZATION",
+            "Text": "Mediterranean Fresh Foods",
+            "BeginOffset": 0,
+            "EndOffset": 25
+          },
+          {
+            "Score": 0.620020866394043,
+            "Type": "ORGANIZATION",
+            "Text": "Damietta",
+            "BeginOffset": 28,
+            "EndOffset": 36
+          },
+          {
+            "Score": 0.6350249648094177,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Invoice",
+            "BeginOffset": 37,
+            "EndOffset": 44
+          },
+          {
+            "Score": 0.5601302981376648,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "MF-",
+            "BeginOffset": 45,
+            "EndOffset": 48
+          },
+          {
+            "Score": 0.7912222743034363,
+            "Type": "OTHER",
+            "Text": "3340",
+            "BeginOffset": 48,
+            "EndOffset": 52
+          },
+          {
+            "Score": 0.9966296553611755,
+            "Type": "DATE",
+            "Text": "12 June 2026",
+            "BeginOffset": 55,
+            "EndOffset": 67
+          },
+          {
+            "Score": 0.9904330968856812,
+            "Type": "ORGANIZATION",
+            "Text": "Seaside Hotels",
+            "BeginOffset": 77,
+            "EndOffset": 91
+          },
+          {
+            "Score": 0.9960758090019226,
+            "Type": "QUANTITY",
+            "Text": "150 cartons",
+            "BeginOffset": 92,
+            "EndOffset": 103
+          },
+          {
+            "Score": 0.7244064211845398,
+            "Type": "QUANTITY",
+            "Text": "320 EGP each",
+            "BeginOffset": 107,
+            "EndOffset": 119
+          },
+          {
+            "Score": 0.9663498401641846,
+            "Type": "QUANTITY",
+            "Text": "48,000 EGP",
+            "BeginOffset": 126,
+            "EndOffset": 136
+          },
+          {
+            "Score": 0.9182900786399841,
+            "Type": "QUANTITY",
+            "Text": "5,900 EGP",
+            "BeginOffset": 148,
+            "EndOffset": 157
+          },
+          {
+            "Score": 0.5450617074966431,
+            "Type": "DATE",
+            "Text": "before",
+            "BeginOffset": 162,
+            "EndOffset": 168
+          },
+          {
+            "Score": 0.8833132982254028,
+            "Type": "DATE",
+            "Text": "12 July 2026",
+            "BeginOffset": 169,
+            "EndOffset": 181
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 10,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 27,
+        "text": "Re : invoice INV-77120 We invoiced Greenfield Agro on 20 June 2026 for the Kubota L3408 tractor serviced in Zagazig . Contact on site : Adel Moussa .",
+        "entities": [
+          {
+            "Score": 0.9784597754478455,
+            "Type": "OTHER",
+            "Text": "INV-77120",
+            "BeginOffset": 13,
+            "EndOffset": 22
+          },
+          {
+            "Score": 0.9985125660896301,
+            "Type": "ORGANIZATION",
+            "Text": "Greenfield Agro",
+            "BeginOffset": 35,
+            "EndOffset": 50
+          },
+          {
+            "Score": 0.9994325041770935,
+            "Type": "DATE",
+            "Text": "20 June 2026",
+            "BeginOffset": 54,
+            "EndOffset": 66
+          },
+          {
+            "Score": 0.5795053243637085,
+            "Type": "ORGANIZATION",
+            "Text": "Kubota",
+            "BeginOffset": 75,
+            "EndOffset": 81
+          },
+          {
+            "Score": 0.6904024481773376,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "L3408",
+            "BeginOffset": 82,
+            "EndOffset": 87
+          },
+          {
+            "Score": 0.9974361062049866,
+            "Type": "LOCATION",
+            "Text": "Zagazig",
+            "BeginOffset": 108,
+            "EndOffset": 115
+          },
+          {
+            "Score": 0.9980956315994263,
+            "Type": "PERSON",
+            "Text": "Adel Moussa",
+            "BeginOffset": 136,
+            "EndOffset": 147
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 11,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 58,
+        "text": "INVOICE B-5521 Date : 3 July 2026 Bill from : Anchor Marine Services , Alexandria Bill to : Delta Shipping Agency Attn : Emily Carter Line 1 : 1 x Garmin GPSMAP 923 - 21,400 EGP Line 2 : 2 x Icom IC - M330 - 9,750 EGP Total due : 40,900 EGP Due date : 2 August 2026",
+        "entities": [
+          {
+            "Score": 0.912680983543396,
+            "Type": "OTHER",
+            "Text": "5521",
+            "BeginOffset": 10,
+            "EndOffset": 14
+          },
+          {
+            "Score": 0.9992814660072327,
+            "Type": "DATE",
+            "Text": "3 July 2026",
+            "BeginOffset": 22,
+            "EndOffset": 33
+          },
+          {
+            "Score": 0.9984145760536194,
+            "Type": "ORGANIZATION",
+            "Text": "Anchor Marine Services",
+            "BeginOffset": 46,
+            "EndOffset": 68
+          },
+          {
+            "Score": 0.9200892448425293,
+            "Type": "LOCATION",
+            "Text": "Alexandria",
+            "BeginOffset": 71,
+            "EndOffset": 81
+          },
+          {
+            "Score": 0.9969618916511536,
+            "Type": "ORGANIZATION",
+            "Text": "Delta Shipping Agency",
+            "BeginOffset": 92,
+            "EndOffset": 113
+          },
+          {
+            "Score": 0.9976685643196106,
+            "Type": "PERSON",
+            "Text": "Emily Carter",
+            "BeginOffset": 121,
+            "EndOffset": 133
+          },
+          {
+            "Score": 0.6919971108436584,
+            "Type": "QUANTITY",
+            "Text": "1",
+            "BeginOffset": 143,
+            "EndOffset": 144
+          },
+          {
+            "Score": 0.9050187468528748,
+            "Type": "ORGANIZATION",
+            "Text": "Garmin",
+            "BeginOffset": 147,
+            "EndOffset": 153
+          },
+          {
+            "Score": 0.7180174589157104,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "GPSMAP",
+            "BeginOffset": 154,
+            "EndOffset": 160
+          },
+          {
+            "Score": 0.7501252889633179,
+            "Type": "OTHER",
+            "Text": "923 - 21,400",
+            "BeginOffset": 161,
+            "EndOffset": 173
+          },
+          {
+            "Score": 0.4269234240055084,
+            "Type": "OTHER",
+            "Text": "2",
+            "BeginOffset": 183,
+            "EndOffset": 184
+          },
+          {
+            "Score": 0.8071723580360413,
+            "Type": "QUANTITY",
+            "Text": "2",
+            "BeginOffset": 187,
+            "EndOffset": 188
+          },
+          {
+            "Score": 0.7352690100669861,
+            "Type": "ORGANIZATION",
+            "Text": "Icom",
+            "BeginOffset": 191,
+            "EndOffset": 195
+          },
+          {
+            "Score": 0.5713274478912354,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "IC",
+            "BeginOffset": 196,
+            "EndOffset": 198
+          },
+          {
+            "Score": 0.8625118732452393,
+            "Type": "OTHER",
+            "Text": "- M330 - 9,750",
+            "BeginOffset": 199,
+            "EndOffset": 213
+          },
+          {
+            "Score": 0.9089524745941162,
+            "Type": "QUANTITY",
+            "Text": "40,900 EGP",
+            "BeginOffset": 230,
+            "EndOffset": 240
+          },
+          {
+            "Score": 0.9993907809257507,
+            "Type": "DATE",
+            "Text": "2 August 2026",
+            "BeginOffset": 252,
+            "EndOffset": 265
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 12,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Lotus Print House invoice LPH/0988 Date 8 July 2026 Customer : Al Noor Publishing , Heliopolis Job : 5,000 brochures printed on a Heidelberg SM 74 press",
+        "entities": [
+          {
+            "Score": 0.9903184175491333,
+            "Type": "ORGANIZATION",
+            "Text": "Lotus Print House",
+            "BeginOffset": 0,
+            "EndOffset": 17
+          },
+          {
+            "Score": 0.978628396987915,
+            "Type": "OTHER",
+            "Text": "LPH/0988",
+            "BeginOffset": 26,
+            "EndOffset": 34
+          },
+          {
+            "Score": 0.9975742101669312,
+            "Type": "DATE",
+            "Text": "8 July 2026",
+            "BeginOffset": 40,
+            "EndOffset": 51
+          },
+          {
+            "Score": 0.9944852590560913,
+            "Type": "ORGANIZATION",
+            "Text": "Al Noor Publishing",
+            "BeginOffset": 63,
+            "EndOffset": 81
+          },
+          {
+            "Score": 0.4523492753505707,
+            "Type": "LOCATION",
+            "Text": "Heliopolis",
+            "BeginOffset": 84,
+            "EndOffset": 94
+          },
+          {
+            "Score": 0.9984357357025146,
+            "Type": "QUANTITY",
+            "Text": "5,000 brochures",
+            "BeginOffset": 101,
+            "EndOffset": 116
+          },
+          {
+            "Score": 0.457628071308136,
+            "Type": "LOCATION",
+            "Text": "Heidelberg",
+            "BeginOffset": 130,
+            "EndOffset": 140
+          },
+          {
+            "Score": 0.8088733553886414,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "SM 74 press",
+            "BeginOffset": 141,
+            "EndOffset": 152
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 13,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 32,
+        "text": "Dear Yara Fouad , Invoice SO-1432 for 6 x Apple MacBook Air M2 . Total 384,000 EGP , tax included 47,000 EGP , is due 15 August 2026 . Regards Cairo Mac Store",
+        "entities": [
+          {
+            "Score": 0.9982820749282837,
+            "Type": "PERSON",
+            "Text": "Yara Fouad",
+            "BeginOffset": 5,
+            "EndOffset": 15
+          },
+          {
+            "Score": 0.9628764986991882,
+            "Type": "OTHER",
+            "Text": "SO-1432",
+            "BeginOffset": 26,
+            "EndOffset": 33
+          },
+          {
+            "Score": 0.7463812232017517,
+            "Type": "QUANTITY",
+            "Text": "6",
+            "BeginOffset": 38,
+            "EndOffset": 39
+          },
+          {
+            "Score": 0.5221880674362183,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "x",
+            "BeginOffset": 40,
+            "EndOffset": 41
+          },
+          {
+            "Score": 0.8062273263931274,
+            "Type": "ORGANIZATION",
+            "Text": "Apple",
+            "BeginOffset": 42,
+            "EndOffset": 47
+          },
+          {
+            "Score": 0.937015175819397,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "MacBook Air M2",
+            "BeginOffset": 48,
+            "EndOffset": 62
+          },
+          {
+            "Score": 0.986523449420929,
+            "Type": "QUANTITY",
+            "Text": "384,000 EGP",
+            "BeginOffset": 71,
+            "EndOffset": 82
+          },
+          {
+            "Score": 0.9918957352638245,
+            "Type": "QUANTITY",
+            "Text": "47,000 EGP",
+            "BeginOffset": 98,
+            "EndOffset": 108
+          },
+          {
+            "Score": 0.999417245388031,
+            "Type": "DATE",
+            "Text": "15 August 2026",
+            "BeginOffset": 118,
+            "EndOffset": 132
+          },
+          {
+            "Score": 0.9891481995582581,
+            "Type": "ORGANIZATION",
+            "Text": "Cairo Mac Store",
+            "BeginOffset": 143,
+            "EndOffset": 158
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 14,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 23,
+        "text": "INV 26 - 0771 Vendor : Karnak Stationery Date : 22 August 2026 Deliver to : Luxor Items : 300 notebooks , 120 staplers",
+        "entities": [
+          {
+            "Score": 0.888670027256012,
+            "Type": "OTHER",
+            "Text": "INV 26 - 0771",
+            "BeginOffset": 0,
+            "EndOffset": 13
+          },
+          {
+            "Score": 0.9310463070869446,
+            "Type": "ORGANIZATION",
+            "Text": "Karnak",
+            "BeginOffset": 23,
+            "EndOffset": 29
+          },
+          {
+            "Score": 0.9992437362670898,
+            "Type": "DATE",
+            "Text": "22 August 2026",
+            "BeginOffset": 48,
+            "EndOffset": 62
+          },
+          {
+            "Score": 0.5756404995918274,
+            "Type": "ORGANIZATION",
+            "Text": "Luxor",
+            "BeginOffset": 76,
+            "EndOffset": 81
+          },
+          {
+            "Score": 0.9919537901878357,
+            "Type": "QUANTITY",
+            "Text": "300 notebooks",
+            "BeginOffset": 90,
+            "EndOffset": 103
+          },
+          {
+            "Score": 0.9917758107185364,
+            "Type": "QUANTITY",
+            "Text": "120 staplers",
+            "BeginOffset": 106,
+            "EndOffset": 118
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 15,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 41,
+        "text": "Tax invoice Number : KH-41007 Date : 1 September 2026 From Khalil Hardware and Tools To Bright Future Schools , Mansoura 8 x Makita DHP453 drill at 2,600 EGP Total : 20,800 EGP Payment due 1 October 2026 Contact : Ramy Galal",
+        "entities": [
+          {
+            "Score": 0.9959425330162048,
+            "Type": "OTHER",
+            "Text": "KH-41007",
+            "BeginOffset": 21,
+            "EndOffset": 29
+          },
+          {
+            "Score": 0.9993993043899536,
+            "Type": "DATE",
+            "Text": "1 September 2026",
+            "BeginOffset": 37,
+            "EndOffset": 53
+          },
+          {
+            "Score": 0.9598592519760132,
+            "Type": "ORGANIZATION",
+            "Text": "Khalil Hardware and Tools",
+            "BeginOffset": 59,
+            "EndOffset": 84
+          },
+          {
+            "Score": 0.868719756603241,
+            "Type": "ORGANIZATION",
+            "Text": "Bright Future Schools",
+            "BeginOffset": 88,
+            "EndOffset": 109
+          },
+          {
+            "Score": 0.5973062515258789,
+            "Type": "LOCATION",
+            "Text": "Mansoura",
+            "BeginOffset": 112,
+            "EndOffset": 120
+          },
+          {
+            "Score": 0.36982181668281555,
+            "Type": "QUANTITY",
+            "Text": "8",
+            "BeginOffset": 121,
+            "EndOffset": 122
+          },
+          {
+            "Score": 0.6112241148948669,
+            "Type": "PERSON",
+            "Text": "Makita",
+            "BeginOffset": 125,
+            "EndOffset": 131
+          },
+          {
+            "Score": 0.2934533953666687,
+            "Type": "OTHER",
+            "Text": "DHP453",
+            "BeginOffset": 132,
+            "EndOffset": 138
+          },
+          {
+            "Score": 0.8286027908325195,
+            "Type": "QUANTITY",
+            "Text": "2,600",
+            "BeginOffset": 148,
+            "EndOffset": 153
+          },
+          {
+            "Score": 0.9530417323112488,
+            "Type": "QUANTITY",
+            "Text": "20,800 EGP",
+            "BeginOffset": 166,
+            "EndOffset": 176
+          },
+          {
+            "Score": 0.9991644620895386,
+            "Type": "DATE",
+            "Text": "1 October 2026",
+            "BeginOffset": 189,
+            "EndOffset": 203
+          },
+          {
+            "Score": 0.9987125992774963,
+            "Type": "PERSON",
+            "Text": "Ramy Galal",
+            "BeginOffset": 214,
+            "EndOffset": 224
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 16,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Subject line : invoice 2026 - INV-0098 . Skyline Aviation Services charged Gulf Charter Co on 14 September 2026 for ground handling at Doha airport .",
+        "entities": [
+          {
+            "Score": 0.9793462157249451,
+            "Type": "OTHER",
+            "Text": "2026 - INV-0098",
+            "BeginOffset": 23,
+            "EndOffset": 38
+          },
+          {
+            "Score": 0.998840868473053,
+            "Type": "ORGANIZATION",
+            "Text": "Skyline Aviation Services",
+            "BeginOffset": 41,
+            "EndOffset": 66
+          },
+          {
+            "Score": 0.9970605969429016,
+            "Type": "ORGANIZATION",
+            "Text": "Gulf Charter Co",
+            "BeginOffset": 75,
+            "EndOffset": 90
+          },
+          {
+            "Score": 0.9992719888687134,
+            "Type": "DATE",
+            "Text": "14 September 2026",
+            "BeginOffset": 94,
+            "EndOffset": 111
+          },
+          {
+            "Score": 0.955747127532959,
+            "Type": "LOCATION",
+            "Text": "Doha airport",
+            "BeginOffset": 135,
+            "EndOffset": 147
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 17,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 38,
+        "text": "Sunrise Solar Energy INVOICE SS-2290 28 September 2026 Customer : Dalia Ezzat , New Cairo 12 panels Jinko Tiger Neo 570W at 6,400 EGP Installation fee 15,000 EGP VAT 12,000 EGP Amount due 103,800 EGP by 28 October 2026",
+        "entities": [
+          {
+            "Score": 0.9610509276390076,
+            "Type": "ORGANIZATION",
+            "Text": "Sunrise Solar Energy",
+            "BeginOffset": 0,
+            "EndOffset": 20
+          },
+          {
+            "Score": 0.959779679775238,
+            "Type": "OTHER",
+            "Text": "SS-2290",
+            "BeginOffset": 29,
+            "EndOffset": 36
+          },
+          {
+            "Score": 0.9964264035224915,
+            "Type": "DATE",
+            "Text": "28 September 2026",
+            "BeginOffset": 37,
+            "EndOffset": 54
+          },
+          {
+            "Score": 0.9971761107444763,
+            "Type": "PERSON",
+            "Text": "Dalia Ezzat",
+            "BeginOffset": 66,
+            "EndOffset": 77
+          },
+          {
+            "Score": 0.7051790952682495,
+            "Type": "LOCATION",
+            "Text": "New Cairo",
+            "BeginOffset": 80,
+            "EndOffset": 89
+          },
+          {
+            "Score": 0.9861080050468445,
+            "Type": "QUANTITY",
+            "Text": "12 panels",
+            "BeginOffset": 90,
+            "EndOffset": 99
+          },
+          {
+            "Score": 0.5499003529548645,
+            "Type": "ORGANIZATION",
+            "Text": "Jinko",
+            "BeginOffset": 100,
+            "EndOffset": 105
+          },
+          {
+            "Score": 0.7214921116828918,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Tiger Neo 570W",
+            "BeginOffset": 106,
+            "EndOffset": 120
+          },
+          {
+            "Score": 0.9770581126213074,
+            "Type": "QUANTITY",
+            "Text": "6,400 EGP",
+            "BeginOffset": 124,
+            "EndOffset": 133
+          },
+          {
+            "Score": 0.911866307258606,
+            "Type": "QUANTITY",
+            "Text": "15,000 EGP",
+            "BeginOffset": 151,
+            "EndOffset": 161
+          },
+          {
+            "Score": 0.8845833539962769,
+            "Type": "QUANTITY",
+            "Text": "12,000 EGP",
+            "BeginOffset": 166,
+            "EndOffset": 176
+          },
+          {
+            "Score": 0.9774227142333984,
+            "Type": "QUANTITY",
+            "Text": "103,800 EGP",
+            "BeginOffset": 188,
+            "EndOffset": 199
+          },
+          {
+            "Score": 0.9975935816764832,
+            "Type": "DATE",
+            "Text": "28 October 2026",
+            "BeginOffset": 203,
+            "EndOffset": 218
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 18,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Dear customer , this is a reminder about invoice RC-3071 from Rosetta Cables dated 3 October 2026 for Siemens S7 - 1200 controllers shipped to Jeddah . Questions : Osama Rashed .",
+        "entities": [
+          {
+            "Score": 0.6642943620681763,
+            "Type": "OTHER",
+            "Text": "RC-3071",
+            "BeginOffset": 49,
+            "EndOffset": 56
+          },
+          {
+            "Score": 0.9964132905006409,
+            "Type": "ORGANIZATION",
+            "Text": "Rosetta Cables",
+            "BeginOffset": 62,
+            "EndOffset": 76
+          },
+          {
+            "Score": 0.9986690878868103,
+            "Type": "DATE",
+            "Text": "3 October 2026",
+            "BeginOffset": 83,
+            "EndOffset": 97
+          },
+          {
+            "Score": 0.9825260639190674,
+            "Type": "ORGANIZATION",
+            "Text": "Siemens",
+            "BeginOffset": 102,
+            "EndOffset": 109
+          },
+          {
+            "Score": 0.9871857166290283,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "S7 - 1200",
+            "BeginOffset": 110,
+            "EndOffset": 119
+          },
+          {
+            "Score": 0.998054027557373,
+            "Type": "LOCATION",
+            "Text": "Jeddah",
+            "BeginOffset": 143,
+            "EndOffset": 149
+          },
+          {
+            "Score": 0.999480664730072,
+            "Type": "PERSON",
+            "Text": "Osama Rashed",
+            "BeginOffset": 164,
+            "EndOffset": 176
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 19,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 35,
+        "text": "Invoice HM-0415 , 11 October 2026 Horizon Medical Imports to Al Salam Clinic ( Kuwait City ) 3 x Mindray DC-30 ultrasound at 210,000 EGP Total 630,000 EGP , due 10 November 2026 Contact Hany Zaher",
+        "entities": [
+          {
+            "Score": 0.9893220067024231,
+            "Type": "OTHER",
+            "Text": "HM-0415",
+            "BeginOffset": 8,
+            "EndOffset": 15
+          },
+          {
+            "Score": 0.9990949034690857,
+            "Type": "DATE",
+            "Text": "11 October 2026",
+            "BeginOffset": 18,
+            "EndOffset": 33
+          },
+          {
+            "Score": 0.9148163795471191,
+            "Type": "ORGANIZATION",
+            "Text": "Al Salam Clinic",
+            "BeginOffset": 61,
+            "EndOffset": 76
+          },
+          {
+            "Score": 0.9503011107444763,
+            "Type": "LOCATION",
+            "Text": "Kuwait City",
+            "BeginOffset": 79,
+            "EndOffset": 90
+          },
+          {
+            "Score": 0.9684840440750122,
+            "Type": "QUANTITY",
+            "Text": "3",
+            "BeginOffset": 93,
+            "EndOffset": 94
+          },
+          {
+            "Score": 0.6401649117469788,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Mindray DC-30",
+            "BeginOffset": 97,
+            "EndOffset": 110
+          },
+          {
+            "Score": 0.9772507548332214,
+            "Type": "QUANTITY",
+            "Text": "210,000 EGP",
+            "BeginOffset": 125,
+            "EndOffset": 136
+          },
+          {
+            "Score": 0.988974392414093,
+            "Type": "QUANTITY",
+            "Text": "630,000 EGP",
+            "BeginOffset": 143,
+            "EndOffset": 154
+          },
+          {
+            "Score": 0.9987726807594299,
+            "Type": "DATE",
+            "Text": "10 November 2026",
+            "BeginOffset": 161,
+            "EndOffset": 177
+          },
+          {
+            "Score": 0.9975436925888062,
+            "Type": "PERSON",
+            "Text": "Hany Zaher",
+            "BeginOffset": 186,
+            "EndOffset": 196
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 20,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 37,
+        "text": "Purchase Order PO-2025 - 3317 Date : 11/12/2025 Buyer : Sinai Cement Trading Supplier : Gulf Pumps LLC Item : 4 x Grundfos CR 10 - 5 booster pump Deliver to : Suez plant , attention Ibrahim Nassar",
+        "entities": [
+          {
+            "Score": 0.9648312926292419,
+            "Type": "OTHER",
+            "Text": "PO-2025 - 3317",
+            "BeginOffset": 15,
+            "EndOffset": 29
+          },
+          {
+            "Score": 0.9965255856513977,
+            "Type": "DATE",
+            "Text": "11/12/2025",
+            "BeginOffset": 37,
+            "EndOffset": 47
+          },
+          {
+            "Score": 0.849578320980072,
+            "Type": "ORGANIZATION",
+            "Text": "Sinai Cement Trading",
+            "BeginOffset": 56,
+            "EndOffset": 76
+          },
+          {
+            "Score": 0.9934173822402954,
+            "Type": "ORGANIZATION",
+            "Text": "Gulf Pumps LLC",
+            "BeginOffset": 88,
+            "EndOffset": 102
+          },
+          {
+            "Score": 0.9795320630073547,
+            "Type": "QUANTITY",
+            "Text": "4",
+            "BeginOffset": 110,
+            "EndOffset": 111
+          },
+          {
+            "Score": 0.8830666542053223,
+            "Type": "ORGANIZATION",
+            "Text": "Grundfos",
+            "BeginOffset": 114,
+            "EndOffset": 122
+          },
+          {
+            "Score": 0.7998183965682983,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "CR 10 - 5",
+            "BeginOffset": 123,
+            "EndOffset": 132
+          },
+          {
+            "Score": 0.9987400770187378,
+            "Type": "PERSON",
+            "Text": "Ibrahim Nassar",
+            "BeginOffset": 182,
+            "EndOffset": 196
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 21,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 41,
+        "text": "PURCHASE ORDER PO-88123 Date : 4 January 2026 Buyer : Orchid Hotels Group Supplier : Kitchenware Direct Order : 20 x Electrolux EOB3400 oven at 14,500 EGP Total : 290,000 EGP Deliver to : Corniche Road , Aswan by 1 February 2026",
+        "entities": [
+          {
+            "Score": 0.8945376873016357,
+            "Type": "OTHER",
+            "Text": "PO-88123",
+            "BeginOffset": 15,
+            "EndOffset": 23
+          },
+          {
+            "Score": 0.9994384050369263,
+            "Type": "DATE",
+            "Text": "4 January 2026",
+            "BeginOffset": 31,
+            "EndOffset": 45
+          },
+          {
+            "Score": 0.9978689551353455,
+            "Type": "ORGANIZATION",
+            "Text": "Orchid Hotels Group",
+            "BeginOffset": 54,
+            "EndOffset": 73
+          },
+          {
+            "Score": 0.7225391268730164,
+            "Type": "ORGANIZATION",
+            "Text": "Kitchenware Direct",
+            "BeginOffset": 85,
+            "EndOffset": 103
+          },
+          {
+            "Score": 0.9895296692848206,
+            "Type": "QUANTITY",
+            "Text": "20",
+            "BeginOffset": 112,
+            "EndOffset": 114
+          },
+          {
+            "Score": 0.9499565958976746,
+            "Type": "ORGANIZATION",
+            "Text": "Electrolux",
+            "BeginOffset": 117,
+            "EndOffset": 127
+          },
+          {
+            "Score": 0.9393967390060425,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "EOB3400",
+            "BeginOffset": 128,
+            "EndOffset": 135
+          },
+          {
+            "Score": 0.8423240184783936,
+            "Type": "QUANTITY",
+            "Text": "14,500 EGP",
+            "BeginOffset": 144,
+            "EndOffset": 154
+          },
+          {
+            "Score": 0.97616046667099,
+            "Type": "QUANTITY",
+            "Text": "290,000 EGP",
+            "BeginOffset": 163,
+            "EndOffset": 174
+          },
+          {
+            "Score": 0.9849562644958496,
+            "Type": "LOCATION",
+            "Text": "Corniche Road , Aswan",
+            "BeginOffset": 188,
+            "EndOffset": 209
+          },
+          {
+            "Score": 0.999451756477356,
+            "Type": "DATE",
+            "Text": "1 February 2026",
+            "BeginOffset": 213,
+            "EndOffset": 228
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 22,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "We are ordering 10 Asus Zenbook 14 laptops under reference ORD-2026 - 014 from Tech Bridge Trading . Please ship to Smart Village and confirm with Nagwa Hamdy .",
+        "entities": [
+          {
+            "Score": 0.9916563034057617,
+            "Type": "QUANTITY",
+            "Text": "10",
+            "BeginOffset": 16,
+            "EndOffset": 18
+          },
+          {
+            "Score": 0.9934942126274109,
+            "Type": "ORGANIZATION",
+            "Text": "Asus",
+            "BeginOffset": 19,
+            "EndOffset": 23
+          },
+          {
+            "Score": 0.9371084570884705,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Zenbook 14",
+            "BeginOffset": 24,
+            "EndOffset": 34
+          },
+          {
+            "Score": 0.9880819320678711,
+            "Type": "OTHER",
+            "Text": "ORD-2026 - 014",
+            "BeginOffset": 59,
+            "EndOffset": 73
+          },
+          {
+            "Score": 0.9881709218025208,
+            "Type": "ORGANIZATION",
+            "Text": "Tech Bridge Trading",
+            "BeginOffset": 79,
+            "EndOffset": 98
+          },
+          {
+            "Score": 0.8954693675041199,
+            "Type": "LOCATION",
+            "Text": "Smart Village",
+            "BeginOffset": 116,
+            "EndOffset": 129
+          },
+          {
+            "Score": 0.9946759343147278,
+            "Type": "PERSON",
+            "Text": "Nagwa Hamdy",
+            "BeginOffset": 147,
+            "EndOffset": 158
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 23,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 52,
+        "text": "From the desk of Sherif Maher , procurement manager at Pharos Engineering Order P/2026/055 placed on 10 February 2026 with Alpha Steel Works : 8 x Schneider Altivar 320 drives at 26,000 EGP . Total 208,000 EGP . Delivery to Industrial Zone 3 , Sadat City no later than 20 March 2026 .",
+        "entities": [
+          {
+            "Score": 0.9996524453163147,
+            "Type": "PERSON",
+            "Text": "Sherif Maher",
+            "BeginOffset": 17,
+            "EndOffset": 29
+          },
+          {
+            "Score": 0.8419211506843567,
+            "Type": "ORGANIZATION",
+            "Text": "Pharos Engineering",
+            "BeginOffset": 55,
+            "EndOffset": 73
+          },
+          {
+            "Score": 0.9635578989982605,
+            "Type": "OTHER",
+            "Text": "P/2026/055",
+            "BeginOffset": 80,
+            "EndOffset": 90
+          },
+          {
+            "Score": 0.9995049834251404,
+            "Type": "DATE",
+            "Text": "10 February 2026",
+            "BeginOffset": 101,
+            "EndOffset": 117
+          },
+          {
+            "Score": 0.8903287053108215,
+            "Type": "ORGANIZATION",
+            "Text": "Alpha Steel",
+            "BeginOffset": 123,
+            "EndOffset": 134
+          },
+          {
+            "Score": 0.9553588628768921,
+            "Type": "QUANTITY",
+            "Text": "8",
+            "BeginOffset": 143,
+            "EndOffset": 144
+          },
+          {
+            "Score": 0.7568798065185547,
+            "Type": "ORGANIZATION",
+            "Text": "Schneider",
+            "BeginOffset": 147,
+            "EndOffset": 156
+          },
+          {
+            "Score": 0.7299504280090332,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Altivar",
+            "BeginOffset": 157,
+            "EndOffset": 164
+          },
+          {
+            "Score": 0.8386083245277405,
+            "Type": "QUANTITY",
+            "Text": "320",
+            "BeginOffset": 165,
+            "EndOffset": 168
+          },
+          {
+            "Score": 0.9893650412559509,
+            "Type": "QUANTITY",
+            "Text": "26,000 EGP",
+            "BeginOffset": 179,
+            "EndOffset": 189
+          },
+          {
+            "Score": 0.9945951700210571,
+            "Type": "QUANTITY",
+            "Text": "208,000 EGP",
+            "BeginOffset": 198,
+            "EndOffset": 209
+          },
+          {
+            "Score": 0.9116895794868469,
+            "Type": "LOCATION",
+            "Text": "Industrial Zone 3 , Sadat City",
+            "BeginOffset": 224,
+            "EndOffset": 254
+          },
+          {
+            "Score": 0.9902528524398804,
+            "Type": "DATE",
+            "Text": "20 March 2026",
+            "BeginOffset": 269,
+            "EndOffset": 282
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 24,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "PO 00921 - B | Delta Pharma | 12 February 2026 Item : Thermo Fisher Heratherm OGS60 incubator Ship to Tanta Buyer rep : Dina Lotfy",
+        "entities": [
+          {
+            "Score": 0.9343112707138062,
+            "Type": "OTHER",
+            "Text": "PO 00921 - B",
+            "BeginOffset": 0,
+            "EndOffset": 12
+          },
+          {
+            "Score": 0.9967484474182129,
+            "Type": "ORGANIZATION",
+            "Text": "Delta Pharma",
+            "BeginOffset": 15,
+            "EndOffset": 27
+          },
+          {
+            "Score": 0.9995610117912292,
+            "Type": "DATE",
+            "Text": "12 February 2026",
+            "BeginOffset": 30,
+            "EndOffset": 46
+          },
+          {
+            "Score": 0.8905349373817444,
+            "Type": "ORGANIZATION",
+            "Text": "Thermo Fisher",
+            "BeginOffset": 54,
+            "EndOffset": 67
+          },
+          {
+            "Score": 0.577545702457428,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Heratherm OGS60",
+            "BeginOffset": 68,
+            "EndOffset": 83
+          },
+          {
+            "Score": 0.9953694939613342,
+            "Type": "PERSON",
+            "Text": "Dina Lotfy",
+            "BeginOffset": 120,
+            "EndOffset": 130
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 25,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 55,
+        "text": "PURCHASE ORDER Order number : AB-7731 Order date : 1 March 2026 Buyer : Blue Nile Telecom Services Supplier : Prime Networks Egypt Quantity : 30 Product : Ubiquiti UniFi U6 Pro Unit price : 4,200 EGP Total : 126,000 EGP Delivery address : 15 Nasr Road , Port Said Delivery date : 25 March 2026",
+        "entities": [
+          {
+            "Score": 0.9651607871055603,
+            "Type": "OTHER",
+            "Text": "AB-7731",
+            "BeginOffset": 30,
+            "EndOffset": 37
+          },
+          {
+            "Score": 0.9988923668861389,
+            "Type": "DATE",
+            "Text": "1 March 2026",
+            "BeginOffset": 51,
+            "EndOffset": 63
+          },
+          {
+            "Score": 0.9833163619041443,
+            "Type": "ORGANIZATION",
+            "Text": "Blue Nile Telecom Services",
+            "BeginOffset": 72,
+            "EndOffset": 98
+          },
+          {
+            "Score": 0.8651213645935059,
+            "Type": "ORGANIZATION",
+            "Text": "Prime Networks Egypt",
+            "BeginOffset": 110,
+            "EndOffset": 130
+          },
+          {
+            "Score": 0.9220698475837708,
+            "Type": "QUANTITY",
+            "Text": "30",
+            "BeginOffset": 142,
+            "EndOffset": 144
+          },
+          {
+            "Score": 0.5679384469985962,
+            "Type": "ORGANIZATION",
+            "Text": "Ubiquiti",
+            "BeginOffset": 155,
+            "EndOffset": 163
+          },
+          {
+            "Score": 0.8760257959365845,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "UniFi U6 Pro",
+            "BeginOffset": 164,
+            "EndOffset": 176
+          },
+          {
+            "Score": 0.7515255808830261,
+            "Type": "QUANTITY",
+            "Text": "4,200 EGP",
+            "BeginOffset": 190,
+            "EndOffset": 199
+          },
+          {
+            "Score": 0.6672458648681641,
+            "Type": "QUANTITY",
+            "Text": "126,000 EGP",
+            "BeginOffset": 208,
+            "EndOffset": 219
+          },
+          {
+            "Score": 0.9918233752250671,
+            "Type": "LOCATION",
+            "Text": "15 Nasr Road , Port Said",
+            "BeginOffset": 239,
+            "EndOffset": 263
+          },
+          {
+            "Score": 0.9994199275970459,
+            "Type": "DATE",
+            "Text": "25 March 2026",
+            "BeginOffset": 280,
+            "EndOffset": 293
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 26,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Hello Karim Sabry , this confirms our order RF-3320 of Bosch Professional GSR 18V-60 drills for the Marsa Matrouh site . We expect delivery before 18 March 2026 . Coastal Builders",
+        "entities": [
+          {
+            "Score": 0.9993602633476257,
+            "Type": "PERSON",
+            "Text": "Karim Sabry",
+            "BeginOffset": 6,
+            "EndOffset": 17
+          },
+          {
+            "Score": 0.9213279485702515,
+            "Type": "OTHER",
+            "Text": "RF-3320",
+            "BeginOffset": 44,
+            "EndOffset": 51
+          },
+          {
+            "Score": 0.9447993636131287,
+            "Type": "ORGANIZATION",
+            "Text": "Bosch",
+            "BeginOffset": 55,
+            "EndOffset": 60
+          },
+          {
+            "Score": 0.7265849113464355,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Professional GSR 18V-60",
+            "BeginOffset": 61,
+            "EndOffset": 84
+          },
+          {
+            "Score": 0.9799826145172119,
+            "Type": "LOCATION",
+            "Text": "Marsa Matrouh",
+            "BeginOffset": 100,
+            "EndOffset": 113
+          },
+          {
+            "Score": 0.9792873859405518,
+            "Type": "DATE",
+            "Text": "18 March 2026",
+            "BeginOffset": 147,
+            "EndOffset": 160
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 27,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 38,
+        "text": "PO 2026 - 0099 Issued by Oasis Dates Export on 2 April 2026 Vendor : Packwell Industries 4 x Videojet 1280 coders at 95,000 EGP Total 380,000 EGP Deliver : Industrial Zone 2 , Fayoum , 30 April 2026",
+        "entities": [
+          {
+            "Score": 0.8964671492576599,
+            "Type": "OTHER",
+            "Text": "PO 2026 - 0099",
+            "BeginOffset": 0,
+            "EndOffset": 14
+          },
+          {
+            "Score": 0.943530797958374,
+            "Type": "ORGANIZATION",
+            "Text": "Oasis",
+            "BeginOffset": 25,
+            "EndOffset": 30
+          },
+          {
+            "Score": 0.9991536140441895,
+            "Type": "DATE",
+            "Text": "2 April 2026",
+            "BeginOffset": 47,
+            "EndOffset": 59
+          },
+          {
+            "Score": 0.9931573867797852,
+            "Type": "ORGANIZATION",
+            "Text": "Packwell Industries",
+            "BeginOffset": 69,
+            "EndOffset": 88
+          },
+          {
+            "Score": 0.9783534407615662,
+            "Type": "QUANTITY",
+            "Text": "4",
+            "BeginOffset": 89,
+            "EndOffset": 90
+          },
+          {
+            "Score": 0.9487991333007812,
+            "Type": "QUANTITY",
+            "Text": "1280 coders",
+            "BeginOffset": 102,
+            "EndOffset": 113
+          },
+          {
+            "Score": 0.9589521288871765,
+            "Type": "QUANTITY",
+            "Text": "95,000 EGP",
+            "BeginOffset": 117,
+            "EndOffset": 127
+          },
+          {
+            "Score": 0.9776006937026978,
+            "Type": "QUANTITY",
+            "Text": "380,000 EGP",
+            "BeginOffset": 134,
+            "EndOffset": 145
+          },
+          {
+            "Score": 0.8034906983375549,
+            "Type": "LOCATION",
+            "Text": "Industrial Zone 2 , Fayoum",
+            "BeginOffset": 156,
+            "EndOffset": 182
+          },
+          {
+            "Score": 0.9987064599990845,
+            "Type": "DATE",
+            "Text": "30 April 2026",
+            "BeginOffset": 185,
+            "EndOffset": 198
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 28,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Order AL-5512 from Al Rawda Furniture : 25 x Herman Miller Aeron chairs , delivered to the Cairo office of Nile Consulting . Requested by Lamiaa Tawfik on 9 April 2026 .",
+        "entities": [
+          {
+            "Score": 0.9686869978904724,
+            "Type": "OTHER",
+            "Text": "AL-5512",
+            "BeginOffset": 6,
+            "EndOffset": 13
+          },
+          {
+            "Score": 0.8644449710845947,
+            "Type": "ORGANIZATION",
+            "Text": "Al Rawda Furniture",
+            "BeginOffset": 19,
+            "EndOffset": 37
+          },
+          {
+            "Score": 0.9940610527992249,
+            "Type": "QUANTITY",
+            "Text": "25",
+            "BeginOffset": 40,
+            "EndOffset": 42
+          },
+          {
+            "Score": 0.9621450304985046,
+            "Type": "ORGANIZATION",
+            "Text": "Herman Miller Aeron",
+            "BeginOffset": 45,
+            "EndOffset": 64
+          },
+          {
+            "Score": 0.9958842396736145,
+            "Type": "LOCATION",
+            "Text": "Cairo",
+            "BeginOffset": 91,
+            "EndOffset": 96
+          },
+          {
+            "Score": 0.9946821331977844,
+            "Type": "ORGANIZATION",
+            "Text": "Nile Consulting",
+            "BeginOffset": 107,
+            "EndOffset": 122
+          },
+          {
+            "Score": 0.9995317459106445,
+            "Type": "PERSON",
+            "Text": "Lamiaa Tawfik",
+            "BeginOffset": 138,
+            "EndOffset": 151
+          },
+          {
+            "Score": 0.9995311498641968,
+            "Type": "DATE",
+            "Text": "9 April 2026",
+            "BeginOffset": 155,
+            "EndOffset": 167
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 29,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 48,
+        "text": "PURCHASE ORDER SE-10442 Buyer : Summit Energy Supplier : Gearbox Parts Company Date : 6 May 2026 Item : 6 x SKF 6310 - 2RS1 bearings at 1,150 EGP Total : 6,900 EGP Ship to : Plot 7 , Ain Sokhna by 20 May 2026 Contact : Fady Samir",
+        "entities": [
+          {
+            "Score": 0.8374010324478149,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "SE-",
+            "BeginOffset": 15,
+            "EndOffset": 18
+          },
+          {
+            "Score": 0.8421080708503723,
+            "Type": "OTHER",
+            "Text": "10442",
+            "BeginOffset": 18,
+            "EndOffset": 23
+          },
+          {
+            "Score": 0.9523568749427795,
+            "Type": "ORGANIZATION",
+            "Text": "Summit Energy Supplier",
+            "BeginOffset": 32,
+            "EndOffset": 54
+          },
+          {
+            "Score": 0.9924753308296204,
+            "Type": "ORGANIZATION",
+            "Text": "Gearbox Parts Company",
+            "BeginOffset": 57,
+            "EndOffset": 78
+          },
+          {
+            "Score": 0.9991561770439148,
+            "Type": "DATE",
+            "Text": "6 May 2026",
+            "BeginOffset": 86,
+            "EndOffset": 96
+          },
+          {
+            "Score": 0.7167531251907349,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "SKF",
+            "BeginOffset": 108,
+            "EndOffset": 111
+          },
+          {
+            "Score": 0.6458674669265747,
+            "Type": "OTHER",
+            "Text": "6310 - 2RS1",
+            "BeginOffset": 112,
+            "EndOffset": 123
+          },
+          {
+            "Score": 0.7974972724914551,
+            "Type": "QUANTITY",
+            "Text": "1,150 EGP",
+            "BeginOffset": 136,
+            "EndOffset": 145
+          },
+          {
+            "Score": 0.9624083042144775,
+            "Type": "QUANTITY",
+            "Text": "6,900 EGP",
+            "BeginOffset": 154,
+            "EndOffset": 163
+          },
+          {
+            "Score": 0.749308168888092,
+            "Type": "OTHER",
+            "Text": "Plot 7",
+            "BeginOffset": 174,
+            "EndOffset": 180
+          },
+          {
+            "Score": 0.9270443320274353,
+            "Type": "PERSON",
+            "Text": "Ain Sokhna",
+            "BeginOffset": 183,
+            "EndOffset": 193
+          },
+          {
+            "Score": 0.9992441534996033,
+            "Type": "DATE",
+            "Text": "20 May 2026",
+            "BeginOffset": 197,
+            "EndOffset": 208
+          },
+          {
+            "Score": 0.9909738302230835,
+            "Type": "PERSON",
+            "Text": "Fady Samir",
+            "BeginOffset": 219,
+            "EndOffset": 229
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 30,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 34,
+        "text": "Dear Priya Nair , Please process purchase order CS-2290 for the Lenovo ThinkBook 15 units requested by the Sharm El Sheikh branch of Coral Bay Resorts . Date of order : 14 May 2026 .",
+        "entities": [
+          {
+            "Score": 0.9985129833221436,
+            "Type": "PERSON",
+            "Text": "Priya Nair",
+            "BeginOffset": 5,
+            "EndOffset": 15
+          },
+          {
+            "Score": 0.9854877591133118,
+            "Type": "OTHER",
+            "Text": "CS-2290",
+            "BeginOffset": 48,
+            "EndOffset": 55
+          },
+          {
+            "Score": 0.9834731221199036,
+            "Type": "ORGANIZATION",
+            "Text": "Lenovo",
+            "BeginOffset": 64,
+            "EndOffset": 70
+          },
+          {
+            "Score": 0.9722540378570557,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "ThinkBook",
+            "BeginOffset": 71,
+            "EndOffset": 80
+          },
+          {
+            "Score": 0.8709098100662231,
+            "Type": "QUANTITY",
+            "Text": "15 units",
+            "BeginOffset": 81,
+            "EndOffset": 89
+          },
+          {
+            "Score": 0.967584490776062,
+            "Type": "LOCATION",
+            "Text": "Sharm El Sheikh",
+            "BeginOffset": 107,
+            "EndOffset": 122
+          },
+          {
+            "Score": 0.505436360836029,
+            "Type": "LOCATION",
+            "Text": "Coral Bay",
+            "BeginOffset": 133,
+            "EndOffset": 142
+          },
+          {
+            "Score": 0.8205394148826599,
+            "Type": "ORGANIZATION",
+            "Text": "Resorts",
+            "BeginOffset": 143,
+            "EndOffset": 150
+          },
+          {
+            "Score": 0.999550998210907,
+            "Type": "DATE",
+            "Text": "14 May 2026",
+            "BeginOffset": 169,
+            "EndOffset": 180
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 31,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 53,
+        "text": "PO No : 7 - 4471 - C Raised on : 1 June 2026 Buyer : Eastern Tobacco Packaging Supplier : Mohawk Machinery Goods : 1 x Bobst Expertfold 110 folder gluer at 4,800,000 EGP Order value : 4,800,000 EGP Delivery : Industrial Area , Giza on 1 September 2026 Approver : Magdy Sabry",
+        "entities": [
+          {
+            "Score": 0.998227059841156,
+            "Type": "OTHER",
+            "Text": "7 - 4471 - C",
+            "BeginOffset": 8,
+            "EndOffset": 20
+          },
+          {
+            "Score": 0.9995229840278625,
+            "Type": "DATE",
+            "Text": "1 June 2026",
+            "BeginOffset": 33,
+            "EndOffset": 44
+          },
+          {
+            "Score": 0.8253241777420044,
+            "Type": "ORGANIZATION",
+            "Text": "Mohawk",
+            "BeginOffset": 90,
+            "EndOffset": 96
+          },
+          {
+            "Score": 0.984429121017456,
+            "Type": "QUANTITY",
+            "Text": "1",
+            "BeginOffset": 115,
+            "EndOffset": 116
+          },
+          {
+            "Score": 0.5926247239112854,
+            "Type": "ORGANIZATION",
+            "Text": "Bobst",
+            "BeginOffset": 119,
+            "EndOffset": 124
+          },
+          {
+            "Score": 0.4326452910900116,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Expertfold",
+            "BeginOffset": 125,
+            "EndOffset": 135
+          },
+          {
+            "Score": 0.5265622138977051,
+            "Type": "QUANTITY",
+            "Text": "110",
+            "BeginOffset": 136,
+            "EndOffset": 139
+          },
+          {
+            "Score": 0.997081458568573,
+            "Type": "QUANTITY",
+            "Text": "4,800,000",
+            "BeginOffset": 156,
+            "EndOffset": 165
+          },
+          {
+            "Score": 0.9988442659378052,
+            "Type": "QUANTITY",
+            "Text": "4,800,000",
+            "BeginOffset": 184,
+            "EndOffset": 193
+          },
+          {
+            "Score": 0.534095823764801,
+            "Type": "LOCATION",
+            "Text": "Giza",
+            "BeginOffset": 227,
+            "EndOffset": 231
+          },
+          {
+            "Score": 0.9990830421447754,
+            "Type": "DATE",
+            "Text": "1 September 2026",
+            "BeginOffset": 235,
+            "EndOffset": 251
+          },
+          {
+            "Score": 0.9849481582641602,
+            "Type": "PERSON",
+            "Text": "Magdy Sabry",
+            "BeginOffset": 263,
+            "EndOffset": 274
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 32,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 25,
+        "text": "Order confirmation PO-30551 . Greenline Landscaping has ordered a John Deere 5075E tractor from Heliopolis Agri Machinery . Delivery to Minya on 5 June 2026 .",
+        "entities": [
+          {
+            "Score": 0.9925853610038757,
+            "Type": "OTHER",
+            "Text": "PO-30551",
+            "BeginOffset": 19,
+            "EndOffset": 27
+          },
+          {
+            "Score": 0.9690598249435425,
+            "Type": "ORGANIZATION",
+            "Text": "Greenline Landscaping",
+            "BeginOffset": 30,
+            "EndOffset": 51
+          },
+          {
+            "Score": 0.9592030048370361,
+            "Type": "ORGANIZATION",
+            "Text": "John Deere",
+            "BeginOffset": 66,
+            "EndOffset": 76
+          },
+          {
+            "Score": 0.7664070725440979,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "5075E",
+            "BeginOffset": 77,
+            "EndOffset": 82
+          },
+          {
+            "Score": 0.9880297780036926,
+            "Type": "ORGANIZATION",
+            "Text": "Heliopolis Agri Machinery",
+            "BeginOffset": 96,
+            "EndOffset": 121
+          },
+          {
+            "Score": 0.9929916858673096,
+            "Type": "LOCATION",
+            "Text": "Minya",
+            "BeginOffset": 136,
+            "EndOffset": 141
+          },
+          {
+            "Score": 0.9992121458053589,
+            "Type": "DATE",
+            "Text": "5 June 2026",
+            "BeginOffset": 145,
+            "EndOffset": 156
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 33,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 48,
+        "text": "Subject : new order RQ-8081 Buyer Zenith Pharmacies orders from MedLine Distribution on 17 June 2026 : 50 x Omron M3 Comfort blood pressure monitors at 1,300 EGP , total 65,000 EGP . Deliver to 9 Ramses Street , Zagazig by 30 June 2026 . Contact Noha Mostafa .",
+        "entities": [
+          {
+            "Score": 0.9845419526100159,
+            "Type": "OTHER",
+            "Text": "RQ-8081",
+            "BeginOffset": 20,
+            "EndOffset": 27
+          },
+          {
+            "Score": 0.9577884674072266,
+            "Type": "ORGANIZATION",
+            "Text": "Zenith Pharmacies",
+            "BeginOffset": 34,
+            "EndOffset": 51
+          },
+          {
+            "Score": 0.9103682637214661,
+            "Type": "ORGANIZATION",
+            "Text": "MedLine Distribution",
+            "BeginOffset": 64,
+            "EndOffset": 84
+          },
+          {
+            "Score": 0.9995650053024292,
+            "Type": "DATE",
+            "Text": "17 June 2026",
+            "BeginOffset": 88,
+            "EndOffset": 100
+          },
+          {
+            "Score": 0.45235389471054077,
+            "Type": "DATE",
+            "Text": "50",
+            "BeginOffset": 103,
+            "EndOffset": 105
+          },
+          {
+            "Score": 0.6760899424552917,
+            "Type": "ORGANIZATION",
+            "Text": "Omron",
+            "BeginOffset": 108,
+            "EndOffset": 113
+          },
+          {
+            "Score": 0.872713029384613,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "M3 Comfort",
+            "BeginOffset": 114,
+            "EndOffset": 124
+          },
+          {
+            "Score": 0.9887115955352783,
+            "Type": "QUANTITY",
+            "Text": "1,300 EGP",
+            "BeginOffset": 152,
+            "EndOffset": 161
+          },
+          {
+            "Score": 0.9935219883918762,
+            "Type": "QUANTITY",
+            "Text": "65,000 EGP",
+            "BeginOffset": 170,
+            "EndOffset": 180
+          },
+          {
+            "Score": 0.9946130514144897,
+            "Type": "LOCATION",
+            "Text": "9 Ramses Street , Zagazig",
+            "BeginOffset": 194,
+            "EndOffset": 219
+          },
+          {
+            "Score": 0.9993987083435059,
+            "Type": "DATE",
+            "Text": "30 June 2026",
+            "BeginOffset": 223,
+            "EndOffset": 235
+          },
+          {
+            "Score": 0.997584342956543,
+            "Type": "PERSON",
+            "Text": "Noha Mostafa",
+            "BeginOffset": 246,
+            "EndOffset": 258
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 34,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "Buyer : Rapid Courier Services PO : RC-2026 - 77 Placed : 3 July 2026 Vehicles : 4 x Toyota Hiace Location : Hurghada depot , contact Basem Fawzy",
+        "entities": [
+          {
+            "Score": 0.9966869354248047,
+            "Type": "ORGANIZATION",
+            "Text": "Rapid Courier Services",
+            "BeginOffset": 8,
+            "EndOffset": 30
+          },
+          {
+            "Score": 0.9967353343963623,
+            "Type": "OTHER",
+            "Text": "RC-2026 - 77",
+            "BeginOffset": 36,
+            "EndOffset": 48
+          },
+          {
+            "Score": 0.9993647336959839,
+            "Type": "DATE",
+            "Text": "3 July 2026",
+            "BeginOffset": 58,
+            "EndOffset": 69
+          },
+          {
+            "Score": 0.9543309211730957,
+            "Type": "QUANTITY",
+            "Text": "4",
+            "BeginOffset": 81,
+            "EndOffset": 82
+          },
+          {
+            "Score": 0.9433670043945312,
+            "Type": "ORGANIZATION",
+            "Text": "Toyota",
+            "BeginOffset": 85,
+            "EndOffset": 91
+          },
+          {
+            "Score": 0.7258797883987427,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Hiace",
+            "BeginOffset": 92,
+            "EndOffset": 97
+          },
+          {
+            "Score": 0.9767513275146484,
+            "Type": "LOCATION",
+            "Text": "Hurghada",
+            "BeginOffset": 109,
+            "EndOffset": 117
+          },
+          {
+            "Score": 0.7074036002159119,
+            "Type": "PERSON",
+            "Text": "Fawzy",
+            "BeginOffset": 140,
+            "EndOffset": 145
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 35,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 39,
+        "text": "PURCHASE ORDER PO-61230 Buyer : Atlas Hospitality Supplier : Linen World Date : 10 July 2026 200 x Dunlopillo Royal Queen mattresses at 3,900 EGP Total 780,000 EGP Deliver to 12 Salah Salem Road , Safaga before 1 August 2026",
+        "entities": [
+          {
+            "Score": 0.800502598285675,
+            "Type": "OTHER",
+            "Text": "PO-61230",
+            "BeginOffset": 15,
+            "EndOffset": 23
+          },
+          {
+            "Score": 0.8865857124328613,
+            "Type": "ORGANIZATION",
+            "Text": "Atlas Hospitality Supplier",
+            "BeginOffset": 32,
+            "EndOffset": 58
+          },
+          {
+            "Score": 0.9861566424369812,
+            "Type": "ORGANIZATION",
+            "Text": "Linen World",
+            "BeginOffset": 61,
+            "EndOffset": 72
+          },
+          {
+            "Score": 0.9995409846305847,
+            "Type": "DATE",
+            "Text": "10 July 2026",
+            "BeginOffset": 80,
+            "EndOffset": 92
+          },
+          {
+            "Score": 0.9828780889511108,
+            "Type": "QUANTITY",
+            "Text": "200",
+            "BeginOffset": 93,
+            "EndOffset": 96
+          },
+          {
+            "Score": 0.9208036661148071,
+            "Type": "ORGANIZATION",
+            "Text": "Dunlopillo",
+            "BeginOffset": 99,
+            "EndOffset": 109
+          },
+          {
+            "Score": 0.8073503375053406,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Royal Queen",
+            "BeginOffset": 110,
+            "EndOffset": 121
+          },
+          {
+            "Score": 0.9733823537826538,
+            "Type": "QUANTITY",
+            "Text": "3,900 EGP",
+            "BeginOffset": 136,
+            "EndOffset": 145
+          },
+          {
+            "Score": 0.9686151742935181,
+            "Type": "QUANTITY",
+            "Text": "780,000 EGP",
+            "BeginOffset": 152,
+            "EndOffset": 163
+          },
+          {
+            "Score": 0.9824678301811218,
+            "Type": "LOCATION",
+            "Text": "12 Salah Salem Road , Safaga",
+            "BeginOffset": 175,
+            "EndOffset": 203
+          },
+          {
+            "Score": 0.9024367332458496,
+            "Type": "DATE",
+            "Text": "1 August 2026",
+            "BeginOffset": 211,
+            "EndOffset": 224
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 36,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "Hi Hanan Kamel , we need to reorder Epson WorkForce Pro WF - C5790 printers ( ref REO-0412 ) for the Assiut branch of Delta Insurance by 15 August 2026 .",
+        "entities": [
+          {
+            "Score": 0.9994340538978577,
+            "Type": "PERSON",
+            "Text": "Hanan Kamel",
+            "BeginOffset": 3,
+            "EndOffset": 14
+          },
+          {
+            "Score": 0.9885693192481995,
+            "Type": "ORGANIZATION",
+            "Text": "Epson",
+            "BeginOffset": 36,
+            "EndOffset": 41
+          },
+          {
+            "Score": 0.9066146016120911,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "WorkForce Pro WF - C5790",
+            "BeginOffset": 42,
+            "EndOffset": 66
+          },
+          {
+            "Score": 0.798821210861206,
+            "Type": "OTHER",
+            "Text": "REO-0412",
+            "BeginOffset": 82,
+            "EndOffset": 90
+          },
+          {
+            "Score": 0.9928829073905945,
+            "Type": "ORGANIZATION",
+            "Text": "Delta Insurance",
+            "BeginOffset": 118,
+            "EndOffset": 133
+          },
+          {
+            "Score": 0.9994479417800903,
+            "Type": "DATE",
+            "Text": "15 August 2026",
+            "BeginOffset": 137,
+            "EndOffset": 151
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 37,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 41,
+        "text": "Order M-3304 / 1 September 2026 Mega Mart Egypt - > Cold Chain Solutions 3 x Carrier Transicold Vector 8500 refrigeration units at 540,000 EGP Total 1,620,000 EGP Delivery to Ring Road , Cairo on 1 November 2026 Approved by Reem Alaa",
+        "entities": [
+          {
+            "Score": 0.7953883409500122,
+            "Type": "OTHER",
+            "Text": "M-3304",
+            "BeginOffset": 6,
+            "EndOffset": 12
+          },
+          {
+            "Score": 0.8559984564781189,
+            "Type": "DATE",
+            "Text": "1 September 2026",
+            "BeginOffset": 15,
+            "EndOffset": 31
+          },
+          {
+            "Score": 0.962918758392334,
+            "Type": "ORGANIZATION",
+            "Text": "Mega Mart Egypt",
+            "BeginOffset": 32,
+            "EndOffset": 47
+          },
+          {
+            "Score": 0.9467129707336426,
+            "Type": "ORGANIZATION",
+            "Text": "Cold Chain Solutions",
+            "BeginOffset": 52,
+            "EndOffset": 72
+          },
+          {
+            "Score": 0.7836860418319702,
+            "Type": "QUANTITY",
+            "Text": "3",
+            "BeginOffset": 73,
+            "EndOffset": 74
+          },
+          {
+            "Score": 0.522725522518158,
+            "Type": "ORGANIZATION",
+            "Text": "Carrier",
+            "BeginOffset": 77,
+            "EndOffset": 84
+          },
+          {
+            "Score": 0.6551072001457214,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Transicold Vector",
+            "BeginOffset": 85,
+            "EndOffset": 102
+          },
+          {
+            "Score": 0.7582837343215942,
+            "Type": "QUANTITY",
+            "Text": "8500 refrigeration units",
+            "BeginOffset": 103,
+            "EndOffset": 127
+          },
+          {
+            "Score": 0.9795558452606201,
+            "Type": "QUANTITY",
+            "Text": "540,000 EGP",
+            "BeginOffset": 131,
+            "EndOffset": 142
+          },
+          {
+            "Score": 0.9762147665023804,
+            "Type": "QUANTITY",
+            "Text": "1,620,000 EGP",
+            "BeginOffset": 149,
+            "EndOffset": 162
+          },
+          {
+            "Score": 0.90373295545578,
+            "Type": "LOCATION",
+            "Text": "Ring Road , Cairo",
+            "BeginOffset": 175,
+            "EndOffset": 192
+          },
+          {
+            "Score": 0.9985237121582031,
+            "Type": "DATE",
+            "Text": "1 November 2026",
+            "BeginOffset": 196,
+            "EndOffset": 211
+          },
+          {
+            "Score": 0.9917605519294739,
+            "Type": "PERSON",
+            "Text": "Reem Alaa",
+            "BeginOffset": 224,
+            "EndOffset": 233
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 38,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Procurement request PR-2026 - 18 by Cairo Metro Operations for Hikvision DS-2CD2143 cameras at the Giza station . Requested on 8 September 2026 by Yasser Gad .",
+        "entities": [
+          {
+            "Score": 0.938650906085968,
+            "Type": "OTHER",
+            "Text": "PR-2026 - 18",
+            "BeginOffset": 20,
+            "EndOffset": 32
+          },
+          {
+            "Score": 0.9884017109870911,
+            "Type": "ORGANIZATION",
+            "Text": "Cairo Metro Operations",
+            "BeginOffset": 36,
+            "EndOffset": 58
+          },
+          {
+            "Score": 0.9024094939231873,
+            "Type": "ORGANIZATION",
+            "Text": "Hikvision",
+            "BeginOffset": 63,
+            "EndOffset": 72
+          },
+          {
+            "Score": 0.6348714828491211,
+            "Type": "OTHER",
+            "Text": "DS-2CD2143",
+            "BeginOffset": 73,
+            "EndOffset": 83
+          },
+          {
+            "Score": 0.9939528107643127,
+            "Type": "LOCATION",
+            "Text": "Giza",
+            "BeginOffset": 99,
+            "EndOffset": 103
+          },
+          {
+            "Score": 0.9995559453964233,
+            "Type": "DATE",
+            "Text": "8 September 2026",
+            "BeginOffset": 127,
+            "EndOffset": 143
+          },
+          {
+            "Score": 0.9994436502456665,
+            "Type": "PERSON",
+            "Text": "Yasser Gad",
+            "BeginOffset": 147,
+            "EndOffset": 157
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 39,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 45,
+        "text": "PO 2026 / FIN/090 Date : 20 September 2026 Buyer : Nubia Bank Supplier : Datacore Systems 2 x Dell PowerEdge R750 servers at 410,000 EGP Total : 820,000 EGP Deliver to Smart Village Building B14 , Giza by 20 October 2026 Contact : Rasha Dawood",
+        "entities": [
+          {
+            "Score": 0.8061442971229553,
+            "Type": "OTHER",
+            "Text": "PO 2026 / FIN/090",
+            "BeginOffset": 0,
+            "EndOffset": 17
+          },
+          {
+            "Score": 0.9993284940719604,
+            "Type": "DATE",
+            "Text": "20 September 2026",
+            "BeginOffset": 25,
+            "EndOffset": 42
+          },
+          {
+            "Score": 0.9971721172332764,
+            "Type": "ORGANIZATION",
+            "Text": "Nubia Bank",
+            "BeginOffset": 51,
+            "EndOffset": 61
+          },
+          {
+            "Score": 0.9757041931152344,
+            "Type": "ORGANIZATION",
+            "Text": "Datacore Systems",
+            "BeginOffset": 73,
+            "EndOffset": 89
+          },
+          {
+            "Score": 0.7476514577865601,
+            "Type": "QUANTITY",
+            "Text": "2",
+            "BeginOffset": 90,
+            "EndOffset": 91
+          },
+          {
+            "Score": 0.9421185851097107,
+            "Type": "ORGANIZATION",
+            "Text": "Dell",
+            "BeginOffset": 94,
+            "EndOffset": 98
+          },
+          {
+            "Score": 0.9352421164512634,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "PowerEdge R750",
+            "BeginOffset": 99,
+            "EndOffset": 113
+          },
+          {
+            "Score": 0.891074001789093,
+            "Type": "QUANTITY",
+            "Text": "410,000 EGP",
+            "BeginOffset": 125,
+            "EndOffset": 136
+          },
+          {
+            "Score": 0.9802477359771729,
+            "Type": "QUANTITY",
+            "Text": "820,000 EGP",
+            "BeginOffset": 145,
+            "EndOffset": 156
+          },
+          {
+            "Score": 0.9537114500999451,
+            "Type": "LOCATION",
+            "Text": "Smart Village Building B14 , Giza",
+            "BeginOffset": 168,
+            "EndOffset": 201
+          },
+          {
+            "Score": 0.9992387890815735,
+            "Type": "DATE",
+            "Text": "20 October 2026",
+            "BeginOffset": 205,
+            "EndOffset": 220
+          },
+          {
+            "Score": 0.9993776679039001,
+            "Type": "PERSON",
+            "Text": "Rasha Dawood",
+            "BeginOffset": 231,
+            "EndOffset": 243
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 40,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 78,
+        "text": "From : Hesham Barakat < hesham.barakat@deltaglass.example > To : Mona Zaki Subject : Re : shipment SHP-88213 delayed Dear Ms. Mona Zaki , Sorry for the news . The Cisco Meraki MX68 units for your Alexandria branch are held at customs and should reach you on 14 December 2025 instead of 10 December 2025 . I will keep you posted . You can call me on +20 100 555 0142 . Best regards , Hesham Barakat Delta Glass Group",
+        "entities": [
+          {
+            "Score": 0.9914907813072205,
+            "Type": "PERSON",
+            "Text": "Hesham Barakat",
+            "BeginOffset": 7,
+            "EndOffset": 21
+          },
+          {
+            "Score": 0.985936164855957,
+            "Type": "OTHER",
+            "Text": "hesham.barakat@deltaglass.example",
+            "BeginOffset": 24,
+            "EndOffset": 57
+          },
+          {
+            "Score": 0.994753360748291,
+            "Type": "PERSON",
+            "Text": "Mona Zaki",
+            "BeginOffset": 65,
+            "EndOffset": 74
+          },
+          {
+            "Score": 0.8907085657119751,
+            "Type": "OTHER",
+            "Text": "SHP-88213",
+            "BeginOffset": 99,
+            "EndOffset": 108
+          },
+          {
+            "Score": 0.9964644908905029,
+            "Type": "PERSON",
+            "Text": "Mona Zaki",
+            "BeginOffset": 126,
+            "EndOffset": 135
+          },
+          {
+            "Score": 0.9890284538269043,
+            "Type": "ORGANIZATION",
+            "Text": "Cisco",
+            "BeginOffset": 163,
+            "EndOffset": 168
+          },
+          {
+            "Score": 0.7519176006317139,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Meraki",
+            "BeginOffset": 169,
+            "EndOffset": 175
+          },
+          {
+            "Score": 0.5858967304229736,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "MX68",
+            "BeginOffset": 176,
+            "EndOffset": 180
+          },
+          {
+            "Score": 0.9942691326141357,
+            "Type": "LOCATION",
+            "Text": "Alexandria",
+            "BeginOffset": 196,
+            "EndOffset": 206
+          },
+          {
+            "Score": 0.9992226362228394,
+            "Type": "DATE",
+            "Text": "14 December 2025",
+            "BeginOffset": 258,
+            "EndOffset": 274
+          },
+          {
+            "Score": 0.9987825751304626,
+            "Type": "DATE",
+            "Text": "10 December 2025",
+            "BeginOffset": 286,
+            "EndOffset": 302
+          },
+          {
+            "Score": 0.9973984360694885,
+            "Type": "OTHER",
+            "Text": "+20 100 555 0142",
+            "BeginOffset": 349,
+            "EndOffset": 365
+          },
+          {
+            "Score": 0.9896690249443054,
+            "Type": "PERSON",
+            "Text": "Hesham Barakat",
+            "BeginOffset": 383,
+            "EndOffset": 397
+          },
+          {
+            "Score": 0.9945152401924133,
+            "Type": "ORGANIZATION",
+            "Text": "Delta Glass Group",
+            "BeginOffset": 398,
+            "EndOffset": 415
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 41,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 47,
+        "text": "From : Sondos Adel To : Karim Abdelhamid Subject : Quotation QT-5521 for Apple iPhone 14 Hi Karim Abdelhamid , attached is the quote for 40 units . Prices are valid until 31 December 2025 . Reach me at +20 122 555 0177 or sondos.adel@brightcell.example . BrightCell Mobile",
+        "entities": [
+          {
+            "Score": 0.9570972323417664,
+            "Type": "PERSON",
+            "Text": "Sondos",
+            "BeginOffset": 7,
+            "EndOffset": 13
+          },
+          {
+            "Score": 0.4680931270122528,
+            "Type": "PERSON",
+            "Text": "Adel",
+            "BeginOffset": 14,
+            "EndOffset": 18
+          },
+          {
+            "Score": 0.9979903697967529,
+            "Type": "PERSON",
+            "Text": "Karim Abdelhamid",
+            "BeginOffset": 24,
+            "EndOffset": 40
+          },
+          {
+            "Score": 0.9860138893127441,
+            "Type": "OTHER",
+            "Text": "QT-5521",
+            "BeginOffset": 61,
+            "EndOffset": 68
+          },
+          {
+            "Score": 0.9438221454620361,
+            "Type": "ORGANIZATION",
+            "Text": "Apple",
+            "BeginOffset": 73,
+            "EndOffset": 78
+          },
+          {
+            "Score": 0.9972823858261108,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "iPhone 14",
+            "BeginOffset": 79,
+            "EndOffset": 88
+          },
+          {
+            "Score": 0.9957301616668701,
+            "Type": "PERSON",
+            "Text": "Karim Abdelhamid",
+            "BeginOffset": 92,
+            "EndOffset": 108
+          },
+          {
+            "Score": 0.9973514080047607,
+            "Type": "QUANTITY",
+            "Text": "40 units",
+            "BeginOffset": 137,
+            "EndOffset": 145
+          },
+          {
+            "Score": 0.9985281229019165,
+            "Type": "DATE",
+            "Text": "31 December 2025",
+            "BeginOffset": 171,
+            "EndOffset": 187
+          },
+          {
+            "Score": 0.9928443431854248,
+            "Type": "OTHER",
+            "Text": "+20 122 555 0177",
+            "BeginOffset": 202,
+            "EndOffset": 218
+          },
+          {
+            "Score": 0.9884516000747681,
+            "Type": "OTHER",
+            "Text": "sondos.adel@brightcell.example",
+            "BeginOffset": 222,
+            "EndOffset": 252
+          },
+          {
+            "Score": 0.9544353485107422,
+            "Type": "ORGANIZATION",
+            "Text": "BrightCell Mobile",
+            "BeginOffset": 255,
+            "EndOffset": 272
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 42,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 32,
+        "text": "Good morning team , The board meeting will take place at the Nile Hotel in Cairo on 19 January 2026 . Please bring the file BM-2026 - 01 . Thanks , Lotfy Ibrahim",
+        "entities": [
+          {
+            "Score": 0.8617621064186096,
+            "Type": "LOCATION",
+            "Text": "Nile Hotel",
+            "BeginOffset": 61,
+            "EndOffset": 71
+          },
+          {
+            "Score": 0.9990345239639282,
+            "Type": "LOCATION",
+            "Text": "Cairo",
+            "BeginOffset": 75,
+            "EndOffset": 80
+          },
+          {
+            "Score": 0.9989595413208008,
+            "Type": "DATE",
+            "Text": "19 January 2026",
+            "BeginOffset": 84,
+            "EndOffset": 99
+          },
+          {
+            "Score": 0.9744518995285034,
+            "Type": "OTHER",
+            "Text": "BM-2026 - 01",
+            "BeginOffset": 124,
+            "EndOffset": 136
+          },
+          {
+            "Score": 0.99524986743927,
+            "Type": "PERSON",
+            "Text": "Lotfy Ibrahim",
+            "BeginOffset": 148,
+            "EndOffset": 161
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 43,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 44,
+        "text": "From : Priya Nair < priya.nair@coralbay.example > To : Hanan Kamel Subject : Delivery date for ORD-77310 Hello Hanan , The Lenovo ThinkBook 15 laptops will arrive in Sharm El Sheikh on 8 February 2026 . Phone : +20 106 555 0188 Coral Bay Resorts",
+        "entities": [
+          {
+            "Score": 0.9974225759506226,
+            "Type": "PERSON",
+            "Text": "Priya Nair",
+            "BeginOffset": 7,
+            "EndOffset": 17
+          },
+          {
+            "Score": 0.9644776582717896,
+            "Type": "OTHER",
+            "Text": "priya.nair@coralbay.example",
+            "BeginOffset": 20,
+            "EndOffset": 47
+          },
+          {
+            "Score": 0.9904675483703613,
+            "Type": "PERSON",
+            "Text": "Hanan Kamel",
+            "BeginOffset": 55,
+            "EndOffset": 66
+          },
+          {
+            "Score": 0.9878696799278259,
+            "Type": "OTHER",
+            "Text": "ORD-77310",
+            "BeginOffset": 95,
+            "EndOffset": 104
+          },
+          {
+            "Score": 0.9985822439193726,
+            "Type": "PERSON",
+            "Text": "Hanan",
+            "BeginOffset": 111,
+            "EndOffset": 116
+          },
+          {
+            "Score": 0.963291585445404,
+            "Type": "ORGANIZATION",
+            "Text": "Lenovo",
+            "BeginOffset": 123,
+            "EndOffset": 129
+          },
+          {
+            "Score": 0.9389739036560059,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "ThinkBook 15",
+            "BeginOffset": 130,
+            "EndOffset": 142
+          },
+          {
+            "Score": 0.9975798726081848,
+            "Type": "LOCATION",
+            "Text": "Sharm El Sheikh",
+            "BeginOffset": 166,
+            "EndOffset": 181
+          },
+          {
+            "Score": 0.9983115196228027,
+            "Type": "DATE",
+            "Text": "8 February 2026",
+            "BeginOffset": 185,
+            "EndOffset": 200
+          },
+          {
+            "Score": 0.9966073036193848,
+            "Type": "OTHER",
+            "Text": "+20 106 555 0188",
+            "BeginOffset": 211,
+            "EndOffset": 227
+          },
+          {
+            "Score": 0.7376028299331665,
+            "Type": "LOCATION",
+            "Text": "Coral Bay Resorts",
+            "BeginOffset": 228,
+            "EndOffset": 245
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 44,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 32,
+        "text": "Dear Dr. Mahmoud Elwan , Thank you for visiting Medico Labs in Mansoura on 3 February 2026 . Your sample MS-2231 is being tested and results will follow . Sincerely , Rana Wahid",
+        "entities": [
+          {
+            "Score": 0.7526113986968994,
+            "Type": "PERSON",
+            "Text": "Dr.",
+            "BeginOffset": 5,
+            "EndOffset": 8
+          },
+          {
+            "Score": 0.9963062405586243,
+            "Type": "PERSON",
+            "Text": "Mahmoud Elwan",
+            "BeginOffset": 9,
+            "EndOffset": 22
+          },
+          {
+            "Score": 0.9942396879196167,
+            "Type": "ORGANIZATION",
+            "Text": "Medico Labs",
+            "BeginOffset": 48,
+            "EndOffset": 59
+          },
+          {
+            "Score": 0.9979023933410645,
+            "Type": "LOCATION",
+            "Text": "Mansoura",
+            "BeginOffset": 63,
+            "EndOffset": 71
+          },
+          {
+            "Score": 0.9993809461593628,
+            "Type": "DATE",
+            "Text": "3 February 2026",
+            "BeginOffset": 75,
+            "EndOffset": 90
+          },
+          {
+            "Score": 0.9663700461387634,
+            "Type": "OTHER",
+            "Text": "MS-2231",
+            "BeginOffset": 105,
+            "EndOffset": 112
+          },
+          {
+            "Score": 0.995733916759491,
+            "Type": "PERSON",
+            "Text": "Rana Wahid",
+            "BeginOffset": 167,
+            "EndOffset": 177
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 45,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 49,
+        "text": "Subject : Contract renewal CN-4410 From : Magdy Sabry To : Lina Haddad Hi Lina , please sign the renewal before 28 February 2026 . Our office in Amman will courier the originals . Call +962 79 555 0123 for questions . Regards , Magdy Sabry , Eastern Tobacco Packaging",
+        "entities": [
+          {
+            "Score": 0.9754961729049683,
+            "Type": "OTHER",
+            "Text": "CN-4410",
+            "BeginOffset": 27,
+            "EndOffset": 34
+          },
+          {
+            "Score": 0.9993000030517578,
+            "Type": "PERSON",
+            "Text": "Magdy Sabry",
+            "BeginOffset": 42,
+            "EndOffset": 53
+          },
+          {
+            "Score": 0.9988832473754883,
+            "Type": "PERSON",
+            "Text": "Lina Haddad",
+            "BeginOffset": 59,
+            "EndOffset": 70
+          },
+          {
+            "Score": 0.9991700649261475,
+            "Type": "PERSON",
+            "Text": "Lina",
+            "BeginOffset": 74,
+            "EndOffset": 78
+          },
+          {
+            "Score": 0.9922200441360474,
+            "Type": "DATE",
+            "Text": "28 February 2026",
+            "BeginOffset": 112,
+            "EndOffset": 128
+          },
+          {
+            "Score": 0.9980922341346741,
+            "Type": "LOCATION",
+            "Text": "Amman",
+            "BeginOffset": 145,
+            "EndOffset": 150
+          },
+          {
+            "Score": 0.9958093166351318,
+            "Type": "OTHER",
+            "Text": "+962 79 555 0123",
+            "BeginOffset": 185,
+            "EndOffset": 201
+          },
+          {
+            "Score": 0.9981303215026855,
+            "Type": "PERSON",
+            "Text": "Magdy Sabry",
+            "BeginOffset": 228,
+            "EndOffset": 239
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 46,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 30,
+        "text": "FYI - Daniel Okafor from Lagos Trade Partners will be in Cairo from 2 March 2026 to 6 March 2026 to discuss order LT-1120 . Please book him a room .",
+        "entities": [
+          {
+            "Score": 0.9992198348045349,
+            "Type": "PERSON",
+            "Text": "Daniel Okafor",
+            "BeginOffset": 6,
+            "EndOffset": 19
+          },
+          {
+            "Score": 0.999151349067688,
+            "Type": "ORGANIZATION",
+            "Text": "Lagos Trade Partners",
+            "BeginOffset": 25,
+            "EndOffset": 45
+          },
+          {
+            "Score": 0.998318076133728,
+            "Type": "LOCATION",
+            "Text": "Cairo",
+            "BeginOffset": 57,
+            "EndOffset": 62
+          },
+          {
+            "Score": 0.9990768432617188,
+            "Type": "DATE",
+            "Text": "2 March 2026",
+            "BeginOffset": 68,
+            "EndOffset": 80
+          },
+          {
+            "Score": 0.99876469373703,
+            "Type": "DATE",
+            "Text": "6 March 2026",
+            "BeginOffset": 84,
+            "EndOffset": 96
+          },
+          {
+            "Score": 0.9832819104194641,
+            "Type": "OTHER",
+            "Text": "LT-1120",
+            "BeginOffset": 114,
+            "EndOffset": 121
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 47,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 41,
+        "text": "From : Ramy Galal < ramy.galal@bright-schools.example > To : Aya Mostafa Subject : Re : drills KH-41007 received All Makita DHP453 drills arrived in good condition at our Mansoura campus on 10 September 2026 . Thanks for the fast service . Ramy",
+        "entities": [
+          {
+            "Score": 0.999006450176239,
+            "Type": "PERSON",
+            "Text": "Ramy Galal",
+            "BeginOffset": 7,
+            "EndOffset": 17
+          },
+          {
+            "Score": 0.9630184173583984,
+            "Type": "OTHER",
+            "Text": "ramy.galal@bright-schools.example",
+            "BeginOffset": 20,
+            "EndOffset": 53
+          },
+          {
+            "Score": 0.9943938255310059,
+            "Type": "PERSON",
+            "Text": "Aya Mostafa",
+            "BeginOffset": 61,
+            "EndOffset": 72
+          },
+          {
+            "Score": 0.9745086431503296,
+            "Type": "OTHER",
+            "Text": "KH-41007",
+            "BeginOffset": 95,
+            "EndOffset": 103
+          },
+          {
+            "Score": 0.857388436794281,
+            "Type": "ORGANIZATION",
+            "Text": "Makita",
+            "BeginOffset": 117,
+            "EndOffset": 123
+          },
+          {
+            "Score": 0.8975393176078796,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "DHP453",
+            "BeginOffset": 124,
+            "EndOffset": 130
+          },
+          {
+            "Score": 0.9016749262809753,
+            "Type": "LOCATION",
+            "Text": "Mansoura",
+            "BeginOffset": 171,
+            "EndOffset": 179
+          },
+          {
+            "Score": 0.9993838667869568,
+            "Type": "DATE",
+            "Text": "10 September 2026",
+            "BeginOffset": 190,
+            "EndOffset": 207
+          },
+          {
+            "Score": 0.9898716807365417,
+            "Type": "PERSON",
+            "Text": "Ramy",
+            "BeginOffset": 240,
+            "EndOffset": 244
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 48,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Hello , Your flight booking BK-77219 from Cairo to London departs on 5 April 2026 at 08:40 . Please check in online . Booking agent : Sarah Lutfi , Horizon Travel .",
+        "entities": [
+          {
+            "Score": 0.994918704032898,
+            "Type": "OTHER",
+            "Text": "BK-77219",
+            "BeginOffset": 28,
+            "EndOffset": 36
+          },
+          {
+            "Score": 0.999383807182312,
+            "Type": "LOCATION",
+            "Text": "Cairo",
+            "BeginOffset": 42,
+            "EndOffset": 47
+          },
+          {
+            "Score": 0.9987978935241699,
+            "Type": "LOCATION",
+            "Text": "London",
+            "BeginOffset": 51,
+            "EndOffset": 57
+          },
+          {
+            "Score": 0.8988127112388611,
+            "Type": "DATE",
+            "Text": "5 April 2026 at 08:40",
+            "BeginOffset": 69,
+            "EndOffset": 90
+          },
+          {
+            "Score": 0.9995923638343811,
+            "Type": "PERSON",
+            "Text": "Sarah Lutfi",
+            "BeginOffset": 134,
+            "EndOffset": 145
+          },
+          {
+            "Score": 0.998600959777832,
+            "Type": "ORGANIZATION",
+            "Text": "Horizon Travel",
+            "BeginOffset": 148,
+            "EndOffset": 162
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 49,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 52,
+        "text": "From : Tamer Wahba To : Mona Rashed Subject : Warranty claim WC-6612 Dear Mona , the Bosch GBH 2 - 26 you bought on 9 February 2026 is covered . Send it to our Hurghada workshop . My number : +20 100 555 0166 . Tamer Wahba - Red Sea Marine Parts",
+        "entities": [
+          {
+            "Score": 0.9970147609710693,
+            "Type": "PERSON",
+            "Text": "Tamer Wahba",
+            "BeginOffset": 7,
+            "EndOffset": 18
+          },
+          {
+            "Score": 0.9927316308021545,
+            "Type": "PERSON",
+            "Text": "Mona Rashed",
+            "BeginOffset": 24,
+            "EndOffset": 35
+          },
+          {
+            "Score": 0.9886846542358398,
+            "Type": "OTHER",
+            "Text": "WC-6612",
+            "BeginOffset": 61,
+            "EndOffset": 68
+          },
+          {
+            "Score": 0.9991586208343506,
+            "Type": "PERSON",
+            "Text": "Mona",
+            "BeginOffset": 74,
+            "EndOffset": 78
+          },
+          {
+            "Score": 0.9977394342422485,
+            "Type": "ORGANIZATION",
+            "Text": "Bosch",
+            "BeginOffset": 85,
+            "EndOffset": 90
+          },
+          {
+            "Score": 0.9081191420555115,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "GBH",
+            "BeginOffset": 91,
+            "EndOffset": 94
+          },
+          {
+            "Score": 0.7159047722816467,
+            "Type": "OTHER",
+            "Text": "2 - 26",
+            "BeginOffset": 95,
+            "EndOffset": 101
+          },
+          {
+            "Score": 0.9993852376937866,
+            "Type": "DATE",
+            "Text": "9 February 2026",
+            "BeginOffset": 116,
+            "EndOffset": 131
+          },
+          {
+            "Score": 0.9870530962944031,
+            "Type": "LOCATION",
+            "Text": "Hurghada",
+            "BeginOffset": 160,
+            "EndOffset": 168
+          },
+          {
+            "Score": 0.9967880845069885,
+            "Type": "OTHER",
+            "Text": "+20 100 555 0166",
+            "BeginOffset": 192,
+            "EndOffset": 208
+          },
+          {
+            "Score": 0.580849289894104,
+            "Type": "ORGANIZATION",
+            "Text": "Tamer",
+            "BeginOffset": 211,
+            "EndOffset": 216
+          },
+          {
+            "Score": 0.5791102051734924,
+            "Type": "PERSON",
+            "Text": "Wahba",
+            "BeginOffset": 217,
+            "EndOffset": 222
+          },
+          {
+            "Score": 0.6922373175621033,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Red Sea Marine Parts",
+            "BeginOffset": 225,
+            "EndOffset": 245
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 50,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 31,
+        "text": "Team , quick reminder : the audit visit by Nordic Quality Auditors is scheduled for 12 May 2026 in Alexandria . Case reference AU-2026 - 31 . Contact : Emily Carter .",
+        "entities": [
+          {
+            "Score": 0.99187833070755,
+            "Type": "ORGANIZATION",
+            "Text": "Nordic Quality Auditors",
+            "BeginOffset": 43,
+            "EndOffset": 66
+          },
+          {
+            "Score": 0.9993252754211426,
+            "Type": "DATE",
+            "Text": "12 May 2026",
+            "BeginOffset": 84,
+            "EndOffset": 95
+          },
+          {
+            "Score": 0.998957633972168,
+            "Type": "LOCATION",
+            "Text": "Alexandria",
+            "BeginOffset": 99,
+            "EndOffset": 109
+          },
+          {
+            "Score": 0.98724365234375,
+            "Type": "OTHER",
+            "Text": "AU-2026 - 31",
+            "BeginOffset": 127,
+            "EndOffset": 139
+          },
+          {
+            "Score": 0.9996967911720276,
+            "Type": "PERSON",
+            "Text": "Emily Carter",
+            "BeginOffset": 152,
+            "EndOffset": 164
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 51,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 44,
+        "text": "From : Nadia Sharaf < nadia@levantretail.example > To : Fady Samir Subject : Invoice CSH-1204 query Fady , the invoice dated 1 June 2026 shows the wrong period . Please check with Cedar Software House in Amman . Call me : +962 78 555 0190",
+        "entities": [
+          {
+            "Score": 0.9984188675880432,
+            "Type": "PERSON",
+            "Text": "Nadia Sharaf",
+            "BeginOffset": 7,
+            "EndOffset": 19
+          },
+          {
+            "Score": 0.9824374318122864,
+            "Type": "OTHER",
+            "Text": "nadia@levantretail.example",
+            "BeginOffset": 22,
+            "EndOffset": 48
+          },
+          {
+            "Score": 0.9764857292175293,
+            "Type": "PERSON",
+            "Text": "Fady Samir",
+            "BeginOffset": 56,
+            "EndOffset": 66
+          },
+          {
+            "Score": 0.904707670211792,
+            "Type": "OTHER",
+            "Text": "CSH-1204",
+            "BeginOffset": 85,
+            "EndOffset": 93
+          },
+          {
+            "Score": 0.9985730648040771,
+            "Type": "PERSON",
+            "Text": "Fady",
+            "BeginOffset": 100,
+            "EndOffset": 104
+          },
+          {
+            "Score": 0.9993685483932495,
+            "Type": "DATE",
+            "Text": "1 June 2026",
+            "BeginOffset": 125,
+            "EndOffset": 136
+          },
+          {
+            "Score": 0.9978960752487183,
+            "Type": "ORGANIZATION",
+            "Text": "Cedar Software House",
+            "BeginOffset": 180,
+            "EndOffset": 200
+          },
+          {
+            "Score": 0.9945417046546936,
+            "Type": "LOCATION",
+            "Text": "Amman",
+            "BeginOffset": 204,
+            "EndOffset": 209
+          },
+          {
+            "Score": 0.9984314441680908,
+            "Type": "OTHER",
+            "Text": "+962 78 555 0190",
+            "BeginOffset": 222,
+            "EndOffset": 238
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 52,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Hi all , Let 's meet at Smart Village on 14 June 2026 to review order PO-30551 for the John Deere 5075E. Sherif Maher will chair .",
+        "entities": [
+          {
+            "Score": 0.9555373787879944,
+            "Type": "LOCATION",
+            "Text": "Smart Village",
+            "BeginOffset": 24,
+            "EndOffset": 37
+          },
+          {
+            "Score": 0.9992682337760925,
+            "Type": "DATE",
+            "Text": "14 June 2026",
+            "BeginOffset": 41,
+            "EndOffset": 53
+          },
+          {
+            "Score": 0.9790310263633728,
+            "Type": "OTHER",
+            "Text": "PO-30551",
+            "BeginOffset": 70,
+            "EndOffset": 78
+          },
+          {
+            "Score": 0.9280495643615723,
+            "Type": "ORGANIZATION",
+            "Text": "John Deere",
+            "BeginOffset": 87,
+            "EndOffset": 97
+          },
+          {
+            "Score": 0.8032354712486267,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "5075E",
+            "BeginOffset": 98,
+            "EndOffset": 103
+          },
+          {
+            "Score": 0.99892258644104,
+            "Type": "PERSON",
+            "Text": "Sherif Maher",
+            "BeginOffset": 105,
+            "EndOffset": 117
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 53,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 50,
+        "text": "From : Yuki Tanaka To : Ibrahim Nassar Subject : Spare parts for Toyota Hiace fleet Dear Mr. Ibrahim Nassar , We can ship the parts from Osaka by 20 July 2026 . Our rep in Cairo is available on +20 109 555 0155 . Yuki Tanaka , Fuji Auto Parts",
+        "entities": [
+          {
+            "Score": 0.9834799766540527,
+            "Type": "PERSON",
+            "Text": "Yuki Tanaka",
+            "BeginOffset": 7,
+            "EndOffset": 18
+          },
+          {
+            "Score": 0.9976665377616882,
+            "Type": "PERSON",
+            "Text": "Ibrahim Nassar",
+            "BeginOffset": 24,
+            "EndOffset": 38
+          },
+          {
+            "Score": 0.9135225415229797,
+            "Type": "ORGANIZATION",
+            "Text": "Toyota",
+            "BeginOffset": 65,
+            "EndOffset": 71
+          },
+          {
+            "Score": 0.8531842827796936,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Hiace",
+            "BeginOffset": 72,
+            "EndOffset": 77
+          },
+          {
+            "Score": 0.9956517815589905,
+            "Type": "PERSON",
+            "Text": "Ibrahim Nassar",
+            "BeginOffset": 93,
+            "EndOffset": 107
+          },
+          {
+            "Score": 0.9985440969467163,
+            "Type": "LOCATION",
+            "Text": "Osaka",
+            "BeginOffset": 137,
+            "EndOffset": 142
+          },
+          {
+            "Score": 0.999450147151947,
+            "Type": "DATE",
+            "Text": "20 July 2026",
+            "BeginOffset": 146,
+            "EndOffset": 158
+          },
+          {
+            "Score": 0.9980562925338745,
+            "Type": "LOCATION",
+            "Text": "Cairo",
+            "BeginOffset": 172,
+            "EndOffset": 177
+          },
+          {
+            "Score": 0.994875431060791,
+            "Type": "OTHER",
+            "Text": "+20 109 555 0155",
+            "BeginOffset": 194,
+            "EndOffset": 210
+          },
+          {
+            "Score": 0.970343291759491,
+            "Type": "PERSON",
+            "Text": "Yuki Tanaka",
+            "BeginOffset": 213,
+            "EndOffset": 224
+          },
+          {
+            "Score": 0.9502554535865784,
+            "Type": "ORGANIZATION",
+            "Text": "Fuji Auto",
+            "BeginOffset": 227,
+            "EndOffset": 236
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 54,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 36,
+        "text": "Dear Hoda Farid , Following our call , I confirm that the shipment SHP-40117 left Rotterdam on 1 August 2026 . It is carrying Caterpillar 320 GC excavator parts for Delta Construction . Best , Pieter Jansen",
+        "entities": [
+          {
+            "Score": 0.9719359278678894,
+            "Type": "PERSON",
+            "Text": "Hoda Farid",
+            "BeginOffset": 5,
+            "EndOffset": 15
+          },
+          {
+            "Score": 0.6094205379486084,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "SHP-",
+            "BeginOffset": 67,
+            "EndOffset": 71
+          },
+          {
+            "Score": 0.8937742710113525,
+            "Type": "OTHER",
+            "Text": "40117",
+            "BeginOffset": 71,
+            "EndOffset": 76
+          },
+          {
+            "Score": 0.99298495054245,
+            "Type": "LOCATION",
+            "Text": "Rotterdam",
+            "BeginOffset": 82,
+            "EndOffset": 91
+          },
+          {
+            "Score": 0.9992600083351135,
+            "Type": "DATE",
+            "Text": "1 August 2026",
+            "BeginOffset": 95,
+            "EndOffset": 108
+          },
+          {
+            "Score": 0.8746219873428345,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Caterpillar 320 GC",
+            "BeginOffset": 126,
+            "EndOffset": 144
+          },
+          {
+            "Score": 0.9862627387046814,
+            "Type": "ORGANIZATION",
+            "Text": "Delta Construction",
+            "BeginOffset": 165,
+            "EndOffset": 183
+          },
+          {
+            "Score": 0.9993500113487244,
+            "Type": "PERSON",
+            "Text": "Pieter Jansen",
+            "BeginOffset": 193,
+            "EndOffset": 206
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 55,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 42,
+        "text": "From : Reem Said < reem.said@nubiabank.example > To : Rasha Dawood Subject : Server installation 2026 / FIN/090 Rasha , the Dell PowerEdge R750 servers are due in Giza on 20 October 2026 . Please prepare the rack . Thanks , Nubia Bank",
+        "entities": [
+          {
+            "Score": 0.910253643989563,
+            "Type": "PERSON",
+            "Text": "Reem Said",
+            "BeginOffset": 7,
+            "EndOffset": 16
+          },
+          {
+            "Score": 0.9362080693244934,
+            "Type": "OTHER",
+            "Text": "reem.said@nubiabank.example",
+            "BeginOffset": 19,
+            "EndOffset": 46
+          },
+          {
+            "Score": 0.9989805817604065,
+            "Type": "PERSON",
+            "Text": "Rasha Dawood",
+            "BeginOffset": 54,
+            "EndOffset": 66
+          },
+          {
+            "Score": 0.9620475172996521,
+            "Type": "OTHER",
+            "Text": "2026 / FIN/090",
+            "BeginOffset": 97,
+            "EndOffset": 111
+          },
+          {
+            "Score": 0.9106239676475525,
+            "Type": "PERSON",
+            "Text": "Rasha",
+            "BeginOffset": 112,
+            "EndOffset": 117
+          },
+          {
+            "Score": 0.9874540567398071,
+            "Type": "ORGANIZATION",
+            "Text": "Dell",
+            "BeginOffset": 124,
+            "EndOffset": 128
+          },
+          {
+            "Score": 0.9463940262794495,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "PowerEdge R750",
+            "BeginOffset": 129,
+            "EndOffset": 143
+          },
+          {
+            "Score": 0.9985809326171875,
+            "Type": "LOCATION",
+            "Text": "Giza",
+            "BeginOffset": 163,
+            "EndOffset": 167
+          },
+          {
+            "Score": 0.9990959167480469,
+            "Type": "DATE",
+            "Text": "20 October 2026",
+            "BeginOffset": 171,
+            "EndOffset": 186
+          },
+          {
+            "Score": 0.9985702037811279,
+            "Type": "ORGANIZATION",
+            "Text": "Nubia Bank",
+            "BeginOffset": 224,
+            "EndOffset": 234
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 56,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 34,
+        "text": "Notice : the annual partner conference takes place at the Dusit Thani Hotel in Dubai on 3 November 2026 . Registration code : CONF-2026 - 77 . Organizer : Marco Bellini of Alpine Events .",
+        "entities": [
+          {
+            "Score": 0.9444482922554016,
+            "Type": "LOCATION",
+            "Text": "Dusit Thani Hotel",
+            "BeginOffset": 58,
+            "EndOffset": 75
+          },
+          {
+            "Score": 0.9969714879989624,
+            "Type": "LOCATION",
+            "Text": "Dubai",
+            "BeginOffset": 79,
+            "EndOffset": 84
+          },
+          {
+            "Score": 0.9985381364822388,
+            "Type": "DATE",
+            "Text": "3 November 2026",
+            "BeginOffset": 88,
+            "EndOffset": 103
+          },
+          {
+            "Score": 0.9964597225189209,
+            "Type": "OTHER",
+            "Text": "CONF-2026 - 77",
+            "BeginOffset": 126,
+            "EndOffset": 140
+          },
+          {
+            "Score": 0.9991381168365479,
+            "Type": "PERSON",
+            "Text": "Marco Bellini",
+            "BeginOffset": 155,
+            "EndOffset": 168
+          },
+          {
+            "Score": 0.9283326268196106,
+            "Type": "ORGANIZATION",
+            "Text": "Alpine Events",
+            "BeginOffset": 172,
+            "EndOffset": 185
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 57,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 46,
+        "text": "Subject : Order RC-3071 shipped From : Osama Rashed < osama.rashed@rosettacables.example > To : Laura Fischer Hello Laura , the Siemens S7 - 1200 controllers left our warehouse on 12 October 2026 for Jeddah . Tracking details follow . Questions ? +20 111 555 0133 Rosetta Cables",
+        "entities": [
+          {
+            "Score": 0.9496276378631592,
+            "Type": "OTHER",
+            "Text": "RC-3071",
+            "BeginOffset": 16,
+            "EndOffset": 23
+          },
+          {
+            "Score": 0.9981661438941956,
+            "Type": "PERSON",
+            "Text": "Osama Rashed",
+            "BeginOffset": 39,
+            "EndOffset": 51
+          },
+          {
+            "Score": 0.9721355438232422,
+            "Type": "OTHER",
+            "Text": "osama.rashed@rosettacables.example",
+            "BeginOffset": 54,
+            "EndOffset": 88
+          },
+          {
+            "Score": 0.9992598295211792,
+            "Type": "PERSON",
+            "Text": "Laura Fischer",
+            "BeginOffset": 96,
+            "EndOffset": 109
+          },
+          {
+            "Score": 0.9988332390785217,
+            "Type": "PERSON",
+            "Text": "Laura",
+            "BeginOffset": 116,
+            "EndOffset": 121
+          },
+          {
+            "Score": 0.9910506010055542,
+            "Type": "ORGANIZATION",
+            "Text": "Siemens",
+            "BeginOffset": 128,
+            "EndOffset": 135
+          },
+          {
+            "Score": 0.9819937348365784,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "S7 - 1200",
+            "BeginOffset": 136,
+            "EndOffset": 145
+          },
+          {
+            "Score": 0.9992782473564148,
+            "Type": "DATE",
+            "Text": "12 October 2026",
+            "BeginOffset": 180,
+            "EndOffset": 195
+          },
+          {
+            "Score": 0.9969846606254578,
+            "Type": "LOCATION",
+            "Text": "Jeddah",
+            "BeginOffset": 200,
+            "EndOffset": 206
+          },
+          {
+            "Score": 0.9918918013572693,
+            "Type": "OTHER",
+            "Text": "+20 111 555 0133",
+            "BeginOffset": 247,
+            "EndOffset": 263
+          },
+          {
+            "Score": 0.9683658480644226,
+            "Type": "ORGANIZATION",
+            "Text": "Rosetta Cables",
+            "BeginOffset": 264,
+            "EndOffset": 278
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 58,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 36,
+        "text": "Hi , Can you send me the invoice INV-88410 again ? I can not find it . We are Ocean Pearl Trading in Doha and the order was on 22 October 2026 . Thanks , Ahmad Qasem",
+        "entities": [
+          {
+            "Score": 0.9148750901222229,
+            "Type": "OTHER",
+            "Text": "INV-88410",
+            "BeginOffset": 33,
+            "EndOffset": 42
+          },
+          {
+            "Score": 0.9955987930297852,
+            "Type": "ORGANIZATION",
+            "Text": "Ocean Pearl Trading",
+            "BeginOffset": 78,
+            "EndOffset": 97
+          },
+          {
+            "Score": 0.9979144930839539,
+            "Type": "LOCATION",
+            "Text": "Doha",
+            "BeginOffset": 101,
+            "EndOffset": 105
+          },
+          {
+            "Score": 0.999302864074707,
+            "Type": "DATE",
+            "Text": "22 October 2026",
+            "BeginOffset": 127,
+            "EndOffset": 142
+          },
+          {
+            "Score": 0.9993001818656921,
+            "Type": "PERSON",
+            "Text": "Ahmad Qasem",
+            "BeginOffset": 154,
+            "EndOffset": 165
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 59,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 35,
+        "text": "Dear Gaby Hanna , I am writing on behalf of Cairo University to confirm your visit to the Giza campus on 25 November 2026 . Your pass number is VP-5521 . Warm regards , Mervat Zaki",
+        "entities": [
+          {
+            "Score": 0.9996896982192993,
+            "Type": "PERSON",
+            "Text": "Gaby Hanna",
+            "BeginOffset": 5,
+            "EndOffset": 15
+          },
+          {
+            "Score": 0.996332585811615,
+            "Type": "ORGANIZATION",
+            "Text": "Cairo University",
+            "BeginOffset": 44,
+            "EndOffset": 60
+          },
+          {
+            "Score": 0.9544838070869446,
+            "Type": "LOCATION",
+            "Text": "Giza",
+            "BeginOffset": 90,
+            "EndOffset": 94
+          },
+          {
+            "Score": 0.9994953274726868,
+            "Type": "DATE",
+            "Text": "25 November 2026",
+            "BeginOffset": 105,
+            "EndOffset": 121
+          },
+          {
+            "Score": 0.995159924030304,
+            "Type": "OTHER",
+            "Text": "VP-5521",
+            "BeginOffset": 144,
+            "EndOffset": 151
+          },
+          {
+            "Score": 0.9953029155731201,
+            "Type": "PERSON",
+            "Text": "Mervat Zaki",
+            "BeginOffset": 169,
+            "EndOffset": 180
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 60,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 32,
+        "text": "Karim Abdelhamid Backend developer Maadi , Cairo Experience Pyramid Soft ( 2021 - present ) Nile Pay ( 2018 - 2021 ) Education BSc Computer Engineering , Alexandria University , class of 2018",
+        "entities": [
+          {
+            "Score": 0.9937897324562073,
+            "Type": "PERSON",
+            "Text": "Karim Abdelhamid",
+            "BeginOffset": 0,
+            "EndOffset": 16
+          },
+          {
+            "Score": 0.5555304884910583,
+            "Type": "PERSON",
+            "Text": "Maadi",
+            "BeginOffset": 35,
+            "EndOffset": 40
+          },
+          {
+            "Score": 0.9560080170631409,
+            "Type": "ORGANIZATION",
+            "Text": "Cairo Experience Pyramid Soft",
+            "BeginOffset": 43,
+            "EndOffset": 72
+          },
+          {
+            "Score": 0.9918294548988342,
+            "Type": "DATE",
+            "Text": "2021",
+            "BeginOffset": 75,
+            "EndOffset": 79
+          },
+          {
+            "Score": 0.7415511608123779,
+            "Type": "COMMERCIAL_ITEM",
+            "Text": "Nile Pay",
+            "BeginOffset": 92,
+            "EndOffset": 100
+          },
+          {
+            "Score": 0.9926937818527222,
+            "Type": "DATE",
+            "Text": "2018",
+            "BeginOffset": 103,
+            "EndOffset": 107
+          },
+          {
+            "Score": 0.8284395337104797,
+            "Type": "DATE",
+            "Text": "2021",
+            "BeginOffset": 110,
+            "EndOffset": 114
+          },
+          {
+            "Score": 0.9339577555656433,
+            "Type": "ORGANIZATION",
+            "Text": "Alexandria University",
+            "BeginOffset": 154,
+            "EndOffset": 175
+          },
+          {
+            "Score": 0.9903338551521301,
+            "Type": "DATE",
+            "Text": "2018",
+            "BeginOffset": 187,
+            "EndOffset": 191
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 61,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 37,
+        "text": "Salma Rizk Data Analyst salma.rizk@mail.example | +20 100 555 0101 Giza Experience Data Analyst , Delta Pharma ( 2022 - Present ) Education BSc Statistics , Cairo University , 2021 Skills : SQL , Power BI , Python",
+        "entities": [
+          {
+            "Score": 0.8838797211647034,
+            "Type": "PERSON",
+            "Text": "Salma Rizk",
+            "BeginOffset": 0,
+            "EndOffset": 10
+          },
+          {
+            "Score": 0.8496025204658508,
+            "Type": "OTHER",
+            "Text": "salma.rizk@mail.example",
+            "BeginOffset": 24,
+            "EndOffset": 47
+          },
+          {
+            "Score": 0.97564297914505,
+            "Type": "OTHER",
+            "Text": "+20 100 555 0101",
+            "BeginOffset": 50,
+            "EndOffset": 66
+          },
+          {
+            "Score": 0.9430603981018066,
+            "Type": "ORGANIZATION",
+            "Text": "Giza",
+            "BeginOffset": 67,
+            "EndOffset": 71
+          },
+          {
+            "Score": 0.991254985332489,
+            "Type": "ORGANIZATION",
+            "Text": "Delta Pharma",
+            "BeginOffset": 98,
+            "EndOffset": 110
+          },
+          {
+            "Score": 0.6736125349998474,
+            "Type": "DATE",
+            "Text": "2022 - Present",
+            "BeginOffset": 113,
+            "EndOffset": 127
+          },
+          {
+            "Score": 0.5383121967315674,
+            "Type": "OTHER",
+            "Text": "BSc",
+            "BeginOffset": 140,
+            "EndOffset": 143
+          },
+          {
+            "Score": 0.9106903076171875,
+            "Type": "ORGANIZATION",
+            "Text": "Cairo University",
+            "BeginOffset": 157,
+            "EndOffset": 173
+          },
+          {
+            "Score": 0.995303750038147,
+            "Type": "DATE",
+            "Text": "2021",
+            "BeginOffset": 176,
+            "EndOffset": 180
+          },
+          {
+            "Score": 0.7400320172309875,
+            "Type": "TITLE",
+            "Text": "SQL",
+            "BeginOffset": 190,
+            "EndOffset": 193
+          },
+          {
+            "Score": 0.6094024777412415,
+            "Type": "TITLE",
+            "Text": "Power",
+            "BeginOffset": 196,
+            "EndOffset": 201
+          },
+          {
+            "Score": 0.4073319435119629,
+            "Type": "OTHER",
+            "Text": "BI",
+            "BeginOffset": 202,
+            "EndOffset": 204
+          },
+          {
+            "Score": 0.9544684886932373,
+            "Type": "TITLE",
+            "Text": "Python",
+            "BeginOffset": 207,
+            "EndOffset": 213
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 62,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Marwa Gamal Accountant based in Tanta 2019 - 2024 : Nile Cotton Co , senior accountant 2015 - 2019 : Tanta University , teaching assistant Graduated 2014",
+        "entities": [
+          {
+            "Score": 0.7609143257141113,
+            "Type": "PERSON",
+            "Text": "Marwa Gamal",
+            "BeginOffset": 0,
+            "EndOffset": 11
+          },
+          {
+            "Score": 0.8695707321166992,
+            "Type": "ORGANIZATION",
+            "Text": "Tanta",
+            "BeginOffset": 32,
+            "EndOffset": 37
+          },
+          {
+            "Score": 0.8753877282142639,
+            "Type": "DATE",
+            "Text": "2019 - 2024",
+            "BeginOffset": 38,
+            "EndOffset": 49
+          },
+          {
+            "Score": 0.9982844591140747,
+            "Type": "ORGANIZATION",
+            "Text": "Nile Cotton Co",
+            "BeginOffset": 52,
+            "EndOffset": 66
+          },
+          {
+            "Score": 0.9964380264282227,
+            "Type": "DATE",
+            "Text": "2015",
+            "BeginOffset": 87,
+            "EndOffset": 91
+          },
+          {
+            "Score": 0.8193113803863525,
+            "Type": "DATE",
+            "Text": "2019",
+            "BeginOffset": 94,
+            "EndOffset": 98
+          },
+          {
+            "Score": 0.9733375906944275,
+            "Type": "ORGANIZATION",
+            "Text": "Tanta University",
+            "BeginOffset": 101,
+            "EndOffset": 117
+          },
+          {
+            "Score": 0.9989736080169678,
+            "Type": "DATE",
+            "Text": "2014",
+            "BeginOffset": 149,
+            "EndOffset": 153
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 63,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 53,
+        "text": "Mostafa Elshazly - Network Engineer Email : m.elshazly@mail.example Phone : +20 111 555 0120 Work history : Telecom Egypt , Network Engineer , 2020 - 2024 Vodafone , Support Engineer , 2017 - 2020 Education : BSc Electronics and Communications from Ain Shams University ( 2016 ) Skills : Cisco , Networking , Linux",
+        "entities": [
+          {
+            "Score": 0.9991067051887512,
+            "Type": "PERSON",
+            "Text": "Mostafa Elshazly",
+            "BeginOffset": 0,
+            "EndOffset": 16
+          },
+          {
+            "Score": 0.9945724606513977,
+            "Type": "OTHER",
+            "Text": "m.elshazly@mail.example",
+            "BeginOffset": 44,
+            "EndOffset": 67
+          },
+          {
+            "Score": 0.996173620223999,
+            "Type": "OTHER",
+            "Text": "+20 111 555 0120",
+            "BeginOffset": 76,
+            "EndOffset": 92
+          },
+          {
+            "Score": 0.9884288907051086,
+            "Type": "ORGANIZATION",
+            "Text": "Telecom Egypt",
+            "BeginOffset": 108,
+            "EndOffset": 121
+          },
+          {
+            "Score": 0.9061451554298401,
+            "Type": "DATE",
+            "Text": "2020 - 2024",
+            "BeginOffset": 143,
+            "EndOffset": 154
+          },
+          {
+            "Score": 0.9973598122596741,
+            "Type": "ORGANIZATION",
+            "Text": "Vodafone",
+            "BeginOffset": 155,
+            "EndOffset": 163
+          },
+          {
+            "Score": 0.7754971981048584,
+            "Type": "DATE",
+            "Text": "2017 - 2020",
+            "BeginOffset": 185,
+            "EndOffset": 196
+          },
+          {
+            "Score": 0.473520427942276,
+            "Type": "ORGANIZATION",
+            "Text": "BSc",
+            "BeginOffset": 209,
+            "EndOffset": 212
+          },
+          {
+            "Score": 0.9947448968887329,
+            "Type": "ORGANIZATION",
+            "Text": "Ain Shams University",
+            "BeginOffset": 249,
+            "EndOffset": 269
+          },
+          {
+            "Score": 0.997527539730072,
+            "Type": "DATE",
+            "Text": "2016",
+            "BeginOffset": 272,
+            "EndOffset": 276
+          },
+          {
+            "Score": 0.994598388671875,
+            "Type": "ORGANIZATION",
+            "Text": "Cisco",
+            "BeginOffset": 288,
+            "EndOffset": 293
+          },
+          {
+            "Score": 0.8889884352684021,
+            "Type": "TITLE",
+            "Text": "Linux",
+            "BeginOffset": 309,
+            "EndOffset": 314
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 64,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 35,
+        "text": "Layla Hosny Marketing specialist | Alexandria Experience : Zahra Cosmetics ( 2021 - Present ) , Pixel Agency ( 2018 - 2021 ) Studied at Alexandria University , graduated 2017 Fluent in Arabic and English .",
+        "entities": [
+          {
+            "Score": 0.9989390969276428,
+            "Type": "PERSON",
+            "Text": "Layla Hosny",
+            "BeginOffset": 0,
+            "EndOffset": 11
+          },
+          {
+            "Score": 0.8480476140975952,
+            "Type": "ORGANIZATION",
+            "Text": "Alexandria",
+            "BeginOffset": 35,
+            "EndOffset": 45
+          },
+          {
+            "Score": 0.9887882471084595,
+            "Type": "ORGANIZATION",
+            "Text": "Zahra Cosmetics",
+            "BeginOffset": 59,
+            "EndOffset": 74
+          },
+          {
+            "Score": 0.9952234625816345,
+            "Type": "DATE",
+            "Text": "2021",
+            "BeginOffset": 77,
+            "EndOffset": 81
+          },
+          {
+            "Score": 0.6398671865463257,
+            "Type": "DATE",
+            "Text": "Present",
+            "BeginOffset": 84,
+            "EndOffset": 91
+          },
+          {
+            "Score": 0.9867873787879944,
+            "Type": "ORGANIZATION",
+            "Text": "Pixel Agency",
+            "BeginOffset": 96,
+            "EndOffset": 108
+          },
+          {
+            "Score": 0.9908891320228577,
+            "Type": "DATE",
+            "Text": "2018",
+            "BeginOffset": 111,
+            "EndOffset": 115
+          },
+          {
+            "Score": 0.8044314384460449,
+            "Type": "DATE",
+            "Text": "2021",
+            "BeginOffset": 118,
+            "EndOffset": 122
+          },
+          {
+            "Score": 0.5766416788101196,
+            "Type": "ORGANIZATION",
+            "Text": "Alexandria University",
+            "BeginOffset": 136,
+            "EndOffset": 157
+          },
+          {
+            "Score": 0.9957054257392883,
+            "Type": "DATE",
+            "Text": "2017",
+            "BeginOffset": 170,
+            "EndOffset": 174
+          },
+          {
+            "Score": 0.9862543344497681,
+            "Type": "OTHER",
+            "Text": "Arabic",
+            "BeginOffset": 185,
+            "EndOffset": 191
+          },
+          {
+            "Score": 0.9934566617012024,
+            "Type": "OTHER",
+            "Text": "English",
+            "BeginOffset": 196,
+            "EndOffset": 203
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 65,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 60,
+        "text": "CURRICULUM VITAE Omar Fawzy Address : Nasr City , Cairo Mobile : +20 102 555 0145 E - mail : omar.fawzy@mail.example Objective : seeking a position as Software Engineer . Experience : Software Engineer at Pyramid Soft , 2019 - 2023 Education : BSc Computer Engineering , Alexandria University , 2018 Skills : Java ; Docker ; AWS ; Spring Boot",
+        "entities": [
+          {
+            "Score": 0.9577105045318604,
+            "Type": "PERSON",
+            "Text": "Omar Fawzy",
+            "BeginOffset": 17,
+            "EndOffset": 27
+          },
+          {
+            "Score": 0.8581831455230713,
+            "Type": "LOCATION",
+            "Text": "Nasr City , Cairo",
+            "BeginOffset": 38,
+            "EndOffset": 55
+          },
+          {
+            "Score": 0.9957339763641357,
+            "Type": "OTHER",
+            "Text": "+20 102 555 0145",
+            "BeginOffset": 65,
+            "EndOffset": 81
+          },
+          {
+            "Score": 0.9893855452537537,
+            "Type": "OTHER",
+            "Text": "omar.fawzy@mail.example",
+            "BeginOffset": 93,
+            "EndOffset": 116
+          },
+          {
+            "Score": 0.9848117828369141,
+            "Type": "ORGANIZATION",
+            "Text": "Pyramid Soft",
+            "BeginOffset": 205,
+            "EndOffset": 217
+          },
+          {
+            "Score": 0.8891813158988953,
+            "Type": "DATE",
+            "Text": "2019 - 2023",
+            "BeginOffset": 220,
+            "EndOffset": 231
+          },
+          {
+            "Score": 0.882809579372406,
+            "Type": "ORGANIZATION",
+            "Text": "Alexandria University",
+            "BeginOffset": 271,
+            "EndOffset": 292
+          },
+          {
+            "Score": 0.9991063475608826,
+            "Type": "DATE",
+            "Text": "2018",
+            "BeginOffset": 295,
+            "EndOffset": 299
+          },
+          {
+            "Score": 0.9672811031341553,
+            "Type": "TITLE",
+            "Text": "Java",
+            "BeginOffset": 309,
+            "EndOffset": 313
+          },
+          {
+            "Score": 0.6077797412872314,
+            "Type": "TITLE",
+            "Text": "Docker",
+            "BeginOffset": 316,
+            "EndOffset": 322
+          },
+          {
+            "Score": 0.846867024898529,
+            "Type": "ORGANIZATION",
+            "Text": "AWS",
+            "BeginOffset": 325,
+            "EndOffset": 328
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 66,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 22,
+        "text": "Nour Elsayed HR officer - Mansoura Nile Foods , 2020 to date Mansoura University , 2017 - 2019 , Diploma in Human Resources",
+        "entities": [
+          {
+            "Score": 0.8490856885910034,
+            "Type": "PERSON",
+            "Text": "Nour Elsayed",
+            "BeginOffset": 0,
+            "EndOffset": 12
+          },
+          {
+            "Score": 0.993945300579071,
+            "Type": "ORGANIZATION",
+            "Text": "Mansoura Nile Foods",
+            "BeginOffset": 26,
+            "EndOffset": 45
+          },
+          {
+            "Score": 0.9987192153930664,
+            "Type": "DATE",
+            "Text": "2020",
+            "BeginOffset": 48,
+            "EndOffset": 52
+          },
+          {
+            "Score": 0.9873038530349731,
+            "Type": "ORGANIZATION",
+            "Text": "Mansoura University",
+            "BeginOffset": 61,
+            "EndOffset": 80
+          },
+          {
+            "Score": 0.8614410758018494,
+            "Type": "DATE",
+            "Text": "2017 -",
+            "BeginOffset": 83,
+            "EndOffset": 89
+          },
+          {
+            "Score": 0.7661349773406982,
+            "Type": "DATE",
+            "Text": "2019",
+            "BeginOffset": 90,
+            "EndOffset": 94
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 67,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 44,
+        "text": "Heba Magdy Project Manager | Dubai heba.magdy@mail.example Marina Developments : Project Manager ( 2018 - Present ) Cairo Contracting : Site Engineer ( 2012 - 2018 ) MSc Construction Management , American University in Cairo , 2016 Skills : Primavera , Project Management , AutoCAD",
+        "entities": [
+          {
+            "Score": 0.9578977823257446,
+            "Type": "PERSON",
+            "Text": "Heba Magdy",
+            "BeginOffset": 0,
+            "EndOffset": 10
+          },
+          {
+            "Score": 0.9790804982185364,
+            "Type": "LOCATION",
+            "Text": "Dubai",
+            "BeginOffset": 29,
+            "EndOffset": 34
+          },
+          {
+            "Score": 0.9594209790229797,
+            "Type": "OTHER",
+            "Text": "heba.magdy@mail.example",
+            "BeginOffset": 35,
+            "EndOffset": 58
+          },
+          {
+            "Score": 0.72883141040802,
+            "Type": "DATE",
+            "Text": "2018 - Present",
+            "BeginOffset": 99,
+            "EndOffset": 113
+          },
+          {
+            "Score": 0.8879930973052979,
+            "Type": "LOCATION",
+            "Text": "Cairo",
+            "BeginOffset": 116,
+            "EndOffset": 121
+          },
+          {
+            "Score": 0.9870641231536865,
+            "Type": "DATE",
+            "Text": "2012",
+            "BeginOffset": 152,
+            "EndOffset": 156
+          },
+          {
+            "Score": 0.6927112340927124,
+            "Type": "DATE",
+            "Text": "2018",
+            "BeginOffset": 159,
+            "EndOffset": 163
+          },
+          {
+            "Score": 0.6484854817390442,
+            "Type": "ORGANIZATION",
+            "Text": "MSc Construction Management",
+            "BeginOffset": 166,
+            "EndOffset": 193
+          },
+          {
+            "Score": 0.7084290385246277,
+            "Type": "ORGANIZATION",
+            "Text": "American University",
+            "BeginOffset": 196,
+            "EndOffset": 215
+          },
+          {
+            "Score": 0.9956552982330322,
+            "Type": "LOCATION",
+            "Text": "Cairo",
+            "BeginOffset": 219,
+            "EndOffset": 224
+          },
+          {
+            "Score": 0.9994420409202576,
+            "Type": "DATE",
+            "Text": "2016",
+            "BeginOffset": 227,
+            "EndOffset": 231
+          },
+          {
+            "Score": 0.9370942115783691,
+            "Type": "TITLE",
+            "Text": "Primavera",
+            "BeginOffset": 241,
+            "EndOffset": 250
+          },
+          {
+            "Score": 0.9188278913497925,
+            "Type": "TITLE",
+            "Text": "AutoCAD",
+            "BeginOffset": 274,
+            "EndOffset": 281
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 68,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 27,
+        "text": "Profile Seif Raafat Mechanical engineer from Suez with 8 years at Canal Shipyards ( 2016 - 2024 ) . BSc Mechanical Engineering , Suez Canal University , 2015",
+        "entities": [
+          {
+            "Score": 0.9773251414299011,
+            "Type": "PERSON",
+            "Text": "Seif Raafat",
+            "BeginOffset": 8,
+            "EndOffset": 19
+          },
+          {
+            "Score": 0.85357266664505,
+            "Type": "LOCATION",
+            "Text": "Suez",
+            "BeginOffset": 45,
+            "EndOffset": 49
+          },
+          {
+            "Score": 0.9919940829277039,
+            "Type": "QUANTITY",
+            "Text": "8 years",
+            "BeginOffset": 55,
+            "EndOffset": 62
+          },
+          {
+            "Score": 0.756485641002655,
+            "Type": "ORGANIZATION",
+            "Text": "Canal Shipyards",
+            "BeginOffset": 66,
+            "EndOffset": 81
+          },
+          {
+            "Score": 0.7886413335800171,
+            "Type": "DATE",
+            "Text": "2016 - 2024",
+            "BeginOffset": 84,
+            "EndOffset": 95
+          },
+          {
+            "Score": 0.929706335067749,
+            "Type": "ORGANIZATION",
+            "Text": "Suez Canal University",
+            "BeginOffset": 129,
+            "EndOffset": 150
+          },
+          {
+            "Score": 0.9989755153656006,
+            "Type": "DATE",
+            "Text": "2015",
+            "BeginOffset": 153,
+            "EndOffset": 157
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 69,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 42,
+        "text": "Dalia Fathy , Sales Manager dalia.fathy@mail.example +20 100 555 0177 Riyadh Gulf Appliances - Sales Manager , 2019 to 2025 Cairo Electronics Store - Sales Representative , 2014 to 2019 BA Business Administration , Helwan University , 2013 Negotiation , Excel , Communication",
+        "entities": [
+          {
+            "Score": 0.9996894598007202,
+            "Type": "PERSON",
+            "Text": "Dalia Fathy",
+            "BeginOffset": 0,
+            "EndOffset": 11
+          },
+          {
+            "Score": 0.9328235387802124,
+            "Type": "OTHER",
+            "Text": "dalia.fathy@mail.example",
+            "BeginOffset": 28,
+            "EndOffset": 52
+          },
+          {
+            "Score": 0.9818363785743713,
+            "Type": "OTHER",
+            "Text": "+20 100 555 0177",
+            "BeginOffset": 53,
+            "EndOffset": 69
+          },
+          {
+            "Score": 0.9839734435081482,
+            "Type": "ORGANIZATION",
+            "Text": "Riyadh Gulf Appliances",
+            "BeginOffset": 70,
+            "EndOffset": 92
+          },
+          {
+            "Score": 0.9990909099578857,
+            "Type": "DATE",
+            "Text": "2019",
+            "BeginOffset": 111,
+            "EndOffset": 115
+          },
+          {
+            "Score": 0.9832609295845032,
+            "Type": "DATE",
+            "Text": "2025",
+            "BeginOffset": 119,
+            "EndOffset": 123
+          },
+          {
+            "Score": 0.5055961012840271,
+            "Type": "LOCATION",
+            "Text": "Cairo",
+            "BeginOffset": 124,
+            "EndOffset": 129
+          },
+          {
+            "Score": 0.935725212097168,
+            "Type": "ORGANIZATION",
+            "Text": "Electronics Store",
+            "BeginOffset": 130,
+            "EndOffset": 147
+          },
+          {
+            "Score": 0.9993160963058472,
+            "Type": "DATE",
+            "Text": "2014",
+            "BeginOffset": 173,
+            "EndOffset": 177
+          },
+          {
+            "Score": 0.9888866543769836,
+            "Type": "DATE",
+            "Text": "2019",
+            "BeginOffset": 181,
+            "EndOffset": 185
+          },
+          {
+            "Score": 0.7626098394393921,
+            "Type": "ORGANIZATION",
+            "Text": "BA",
+            "BeginOffset": 186,
+            "EndOffset": 188
+          },
+          {
+            "Score": 0.515038788318634,
+            "Type": "ORGANIZATION",
+            "Text": "Administration",
+            "BeginOffset": 198,
+            "EndOffset": 212
+          },
+          {
+            "Score": 0.9758101105690002,
+            "Type": "ORGANIZATION",
+            "Text": "Helwan University",
+            "BeginOffset": 215,
+            "EndOffset": 232
+          },
+          {
+            "Score": 0.9993941783905029,
+            "Type": "DATE",
+            "Text": "2013",
+            "BeginOffset": 235,
+            "EndOffset": 239
+          },
+          {
+            "Score": 0.9878115057945251,
+            "Type": "TITLE",
+            "Text": "Excel",
+            "BeginOffset": 254,
+            "EndOffset": 259
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 70,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 26,
+        "text": "Youssef Maher Graduate of Assiut University ( 2024 ) , looking for junior roles in Assiut or Cairo . Internship at Upper Egypt Bank in 2023 .",
+        "entities": [
+          {
+            "Score": 0.9984546303749084,
+            "Type": "PERSON",
+            "Text": "Youssef Maher",
+            "BeginOffset": 0,
+            "EndOffset": 13
+          },
+          {
+            "Score": 0.9805545806884766,
+            "Type": "ORGANIZATION",
+            "Text": "Assiut University",
+            "BeginOffset": 26,
+            "EndOffset": 43
+          },
+          {
+            "Score": 0.996560275554657,
+            "Type": "DATE",
+            "Text": "2024",
+            "BeginOffset": 46,
+            "EndOffset": 50
+          },
+          {
+            "Score": 0.9817626476287842,
+            "Type": "LOCATION",
+            "Text": "Assiut",
+            "BeginOffset": 83,
+            "EndOffset": 89
+          },
+          {
+            "Score": 0.9943742752075195,
+            "Type": "LOCATION",
+            "Text": "Cairo",
+            "BeginOffset": 93,
+            "EndOffset": 98
+          },
+          {
+            "Score": 0.9953125715255737,
+            "Type": "ORGANIZATION",
+            "Text": "Upper Egypt Bank",
+            "BeginOffset": 115,
+            "EndOffset": 131
+          },
+          {
+            "Score": 0.9985498785972595,
+            "Type": "DATE",
+            "Text": "2023",
+            "BeginOffset": 135,
+            "EndOffset": 139
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 71,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 42,
+        "text": "Mai Zakaria Graphic Designer mai.zakaria@mail.example | 01055550123 Giza Experience Pixel Agency , Graphic Designer , 2021 - Present Studio Nile , Junior Designer , 2018 - 2021 Education BA Applied Arts , Helwan University , 2017 Skills : Photoshop , Illustrator , Figma",
+        "entities": [
+          {
+            "Score": 0.998929500579834,
+            "Type": "PERSON",
+            "Text": "Mai Zakaria",
+            "BeginOffset": 0,
+            "EndOffset": 11
+          },
+          {
+            "Score": 0.9837408661842346,
+            "Type": "OTHER",
+            "Text": "mai.zakaria@mail.example",
+            "BeginOffset": 29,
+            "EndOffset": 53
+          },
+          {
+            "Score": 0.9975858926773071,
+            "Type": "OTHER",
+            "Text": "01055550123",
+            "BeginOffset": 56,
+            "EndOffset": 67
+          },
+          {
+            "Score": 0.9506961107254028,
+            "Type": "ORGANIZATION",
+            "Text": "Giza Experience Pixel Agency",
+            "BeginOffset": 68,
+            "EndOffset": 96
+          },
+          {
+            "Score": 0.9953893423080444,
+            "Type": "DATE",
+            "Text": "2021",
+            "BeginOffset": 118,
+            "EndOffset": 122
+          },
+          {
+            "Score": 0.4791850447654724,
+            "Type": "DATE",
+            "Text": "Present",
+            "BeginOffset": 125,
+            "EndOffset": 132
+          },
+          {
+            "Score": 0.4806470274925232,
+            "Type": "ORGANIZATION",
+            "Text": "Nile",
+            "BeginOffset": 140,
+            "EndOffset": 144
+          },
+          {
+            "Score": 0.8373849391937256,
+            "Type": "DATE",
+            "Text": "2018 - 2021",
+            "BeginOffset": 165,
+            "EndOffset": 176
+          },
+          {
+            "Score": 0.51102215051651,
+            "Type": "ORGANIZATION",
+            "Text": "BA",
+            "BeginOffset": 187,
+            "EndOffset": 189
+          },
+          {
+            "Score": 0.9601532816886902,
+            "Type": "ORGANIZATION",
+            "Text": "Helwan University",
+            "BeginOffset": 205,
+            "EndOffset": 222
+          },
+          {
+            "Score": 0.999195396900177,
+            "Type": "DATE",
+            "Text": "2017",
+            "BeginOffset": 225,
+            "EndOffset": 229
+          },
+          {
+            "Score": 0.9690816402435303,
+            "Type": "TITLE",
+            "Text": "Photoshop",
+            "BeginOffset": 239,
+            "EndOffset": 248
+          },
+          {
+            "Score": 0.8647733926773071,
+            "Type": "TITLE",
+            "Text": "Illustrator",
+            "BeginOffset": 251,
+            "EndOffset": 262
+          },
+          {
+            "Score": 0.4839792549610138,
+            "Type": "ORGANIZATION",
+            "Text": "Figma",
+            "BeginOffset": 265,
+            "EndOffset": 270
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 72,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 28,
+        "text": "Curriculum vitae of Hossam Anwar , pharmacist . Worked at El Shifa Pharmacies in Minya between 2015 and 2022 . Bachelor of Pharmacy , Minya University , 2014 .",
+        "entities": [
+          {
+            "Score": 0.999662458896637,
+            "Type": "PERSON",
+            "Text": "Hossam Anwar",
+            "BeginOffset": 20,
+            "EndOffset": 32
+          },
+          {
+            "Score": 0.9962327480316162,
+            "Type": "ORGANIZATION",
+            "Text": "El Shifa Pharmacies",
+            "BeginOffset": 58,
+            "EndOffset": 77
+          },
+          {
+            "Score": 0.994785487651825,
+            "Type": "LOCATION",
+            "Text": "Minya",
+            "BeginOffset": 81,
+            "EndOffset": 86
+          },
+          {
+            "Score": 0.9972700476646423,
+            "Type": "DATE",
+            "Text": "2015",
+            "BeginOffset": 95,
+            "EndOffset": 99
+          },
+          {
+            "Score": 0.9881705045700073,
+            "Type": "DATE",
+            "Text": "2022",
+            "BeginOffset": 104,
+            "EndOffset": 108
+          },
+          {
+            "Score": 0.957935631275177,
+            "Type": "ORGANIZATION",
+            "Text": "Minya University",
+            "BeginOffset": 134,
+            "EndOffset": 150
+          },
+          {
+            "Score": 0.9994377493858337,
+            "Type": "DATE",
+            "Text": "2014",
+            "BeginOffset": 153,
+            "EndOffset": 157
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 73,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 44,
+        "text": "Lara Mitchell Data Scientist , London lara.mitchell@mail.example +44 20 5550 0188 Brightwave Analytics , Data Scientist , 2020 - Present Thames Bank , Analyst , 2016 - 2020 MSc Data Science , University of Manchester , 2016 Python , Machine Learning , SQL , AWS",
+        "entities": [
+          {
+            "Score": 0.9945658445358276,
+            "Type": "PERSON",
+            "Text": "Lara Mitchell",
+            "BeginOffset": 0,
+            "EndOffset": 13
+          },
+          {
+            "Score": 0.4917716383934021,
+            "Type": "ORGANIZATION",
+            "Text": "Data",
+            "BeginOffset": 14,
+            "EndOffset": 18
+          },
+          {
+            "Score": 0.9922715425491333,
+            "Type": "LOCATION",
+            "Text": "London",
+            "BeginOffset": 31,
+            "EndOffset": 37
+          },
+          {
+            "Score": 0.9592300653457642,
+            "Type": "OTHER",
+            "Text": "lara.mitchell@mail.example",
+            "BeginOffset": 38,
+            "EndOffset": 64
+          },
+          {
+            "Score": 0.9854264855384827,
+            "Type": "OTHER",
+            "Text": "+44 20 5550 0188",
+            "BeginOffset": 65,
+            "EndOffset": 81
+          },
+          {
+            "Score": 0.9960712194442749,
+            "Type": "ORGANIZATION",
+            "Text": "Brightwave Analytics",
+            "BeginOffset": 82,
+            "EndOffset": 102
+          },
+          {
+            "Score": 0.6577041745185852,
+            "Type": "ORGANIZATION",
+            "Text": "Data Scientist",
+            "BeginOffset": 105,
+            "EndOffset": 119
+          },
+          {
+            "Score": 0.981590747833252,
+            "Type": "DATE",
+            "Text": "2020",
+            "BeginOffset": 122,
+            "EndOffset": 126
+          },
+          {
+            "Score": 0.5268563628196716,
+            "Type": "DATE",
+            "Text": "Present",
+            "BeginOffset": 129,
+            "EndOffset": 136
+          },
+          {
+            "Score": 0.9423871040344238,
+            "Type": "ORGANIZATION",
+            "Text": "Thames Bank",
+            "BeginOffset": 137,
+            "EndOffset": 148
+          },
+          {
+            "Score": 0.8513240218162537,
+            "Type": "ORGANIZATION",
+            "Text": "Analyst",
+            "BeginOffset": 151,
+            "EndOffset": 158
+          },
+          {
+            "Score": 0.9921972155570984,
+            "Type": "DATE",
+            "Text": "2016",
+            "BeginOffset": 161,
+            "EndOffset": 165
+          },
+          {
+            "Score": 0.7597450017929077,
+            "Type": "DATE",
+            "Text": "2020",
+            "BeginOffset": 168,
+            "EndOffset": 172
+          },
+          {
+            "Score": 0.972130298614502,
+            "Type": "ORGANIZATION",
+            "Text": "MSc Data Science",
+            "BeginOffset": 173,
+            "EndOffset": 189
+          },
+          {
+            "Score": 0.9828261733055115,
+            "Type": "ORGANIZATION",
+            "Text": "University of Manchester",
+            "BeginOffset": 192,
+            "EndOffset": 216
+          },
+          {
+            "Score": 0.9988889098167419,
+            "Type": "DATE",
+            "Text": "2016",
+            "BeginOffset": 219,
+            "EndOffset": 223
+          },
+          {
+            "Score": 0.8491812944412231,
+            "Type": "TITLE",
+            "Text": "Python",
+            "BeginOffset": 224,
+            "EndOffset": 230
+          },
+          {
+            "Score": 0.8229100108146667,
+            "Type": "TITLE",
+            "Text": "SQL",
+            "BeginOffset": 252,
+            "EndOffset": 255
+          },
+          {
+            "Score": 0.9537363648414612,
+            "Type": "ORGANIZATION",
+            "Text": "AWS",
+            "BeginOffset": 258,
+            "EndOffset": 261
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 74,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 27,
+        "text": "Karim Selim Electrician Port Said Suez Canal Power , 2012 - 2020 Delta Electric Contracting , 2020 - Present Technical diploma , Port Said Technical School , 2011",
+        "entities": [
+          {
+            "Score": 0.9765611290931702,
+            "Type": "PERSON",
+            "Text": "Karim Selim",
+            "BeginOffset": 0,
+            "EndOffset": 11
+          },
+          {
+            "Score": 0.36103931069374084,
+            "Type": "ORGANIZATION",
+            "Text": "Electrician",
+            "BeginOffset": 12,
+            "EndOffset": 23
+          },
+          {
+            "Score": 0.9669959545135498,
+            "Type": "ORGANIZATION",
+            "Text": "Port Said Suez Canal Power",
+            "BeginOffset": 24,
+            "EndOffset": 50
+          },
+          {
+            "Score": 0.9943115711212158,
+            "Type": "DATE",
+            "Text": "2012",
+            "BeginOffset": 53,
+            "EndOffset": 57
+          },
+          {
+            "Score": 0.8311758041381836,
+            "Type": "DATE",
+            "Text": "2020",
+            "BeginOffset": 60,
+            "EndOffset": 64
+          },
+          {
+            "Score": 0.9150718450546265,
+            "Type": "ORGANIZATION",
+            "Text": "Delta Electric Contracting",
+            "BeginOffset": 65,
+            "EndOffset": 91
+          },
+          {
+            "Score": 0.9938313961029053,
+            "Type": "DATE",
+            "Text": "2020",
+            "BeginOffset": 94,
+            "EndOffset": 98
+          },
+          {
+            "Score": 0.9538113474845886,
+            "Type": "ORGANIZATION",
+            "Text": "Port Said Technical School",
+            "BeginOffset": 129,
+            "EndOffset": 155
+          },
+          {
+            "Score": 0.9987117052078247,
+            "Type": "DATE",
+            "Text": "2011",
+            "BeginOffset": 158,
+            "EndOffset": 162
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 75,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 41,
+        "text": "Nesma Yehia - Accountant Contact : nesma.yehia@mail.example , +20 120 555 0111 Based in Zagazig Employment : Al Sharqia Dairy , Accountant , 2016 - Present Qualification : BCom Accounting , Zagazig University , 2015 Tools : Excel , SAP , Communication",
+        "entities": [
+          {
+            "Score": 0.9984126687049866,
+            "Type": "PERSON",
+            "Text": "Nesma Yehia",
+            "BeginOffset": 0,
+            "EndOffset": 11
+          },
+          {
+            "Score": 0.9868829846382141,
+            "Type": "OTHER",
+            "Text": "nesma.yehia@mail.example",
+            "BeginOffset": 35,
+            "EndOffset": 59
+          },
+          {
+            "Score": 0.9947925806045532,
+            "Type": "OTHER",
+            "Text": "+20 120 555 0111",
+            "BeginOffset": 62,
+            "EndOffset": 78
+          },
+          {
+            "Score": 0.9913837909698486,
+            "Type": "LOCATION",
+            "Text": "Zagazig",
+            "BeginOffset": 88,
+            "EndOffset": 95
+          },
+          {
+            "Score": 0.7165743708610535,
+            "Type": "ORGANIZATION",
+            "Text": "Al",
+            "BeginOffset": 109,
+            "EndOffset": 111
+          },
+          {
+            "Score": 0.6195084452629089,
+            "Type": "PERSON",
+            "Text": "Sharqia",
+            "BeginOffset": 112,
+            "EndOffset": 119
+          },
+          {
+            "Score": 0.9990230798721313,
+            "Type": "DATE",
+            "Text": "2016",
+            "BeginOffset": 141,
+            "EndOffset": 145
+          },
+          {
+            "Score": 0.9896010160446167,
+            "Type": "ORGANIZATION",
+            "Text": "BCom Accounting",
+            "BeginOffset": 172,
+            "EndOffset": 187
+          },
+          {
+            "Score": 0.9898940920829773,
+            "Type": "ORGANIZATION",
+            "Text": "Zagazig University",
+            "BeginOffset": 190,
+            "EndOffset": 208
+          },
+          {
+            "Score": 0.9994882345199585,
+            "Type": "DATE",
+            "Text": "2015",
+            "BeginOffset": 211,
+            "EndOffset": 215
+          },
+          {
+            "Score": 0.9922743439674377,
+            "Type": "TITLE",
+            "Text": "Excel",
+            "BeginOffset": 224,
+            "EndOffset": 229
+          },
+          {
+            "Score": 0.8026778697967529,
+            "Type": "TITLE",
+            "Text": "SAP",
+            "BeginOffset": 232,
+            "EndOffset": 235
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 76,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 21,
+        "text": "Ali Berkani Based in Casablanca . Freelance translator since 2018 . Studied at Hassan II University ( 2013 - 2017 ) .",
+        "entities": [
+          {
+            "Score": 0.9986621141433716,
+            "Type": "PERSON",
+            "Text": "Ali Berkani",
+            "BeginOffset": 0,
+            "EndOffset": 11
+          },
+          {
+            "Score": 0.9993181228637695,
+            "Type": "LOCATION",
+            "Text": "Casablanca",
+            "BeginOffset": 21,
+            "EndOffset": 31
+          },
+          {
+            "Score": 0.9909420609474182,
+            "Type": "DATE",
+            "Text": "2018",
+            "BeginOffset": 61,
+            "EndOffset": 65
+          },
+          {
+            "Score": 0.8253737092018127,
+            "Type": "ORGANIZATION",
+            "Text": "Hassan II University",
+            "BeginOffset": 79,
+            "EndOffset": 99
+          },
+          {
+            "Score": 0.997409999370575,
+            "Type": "DATE",
+            "Text": "2013",
+            "BeginOffset": 102,
+            "EndOffset": 106
+          },
+          {
+            "Score": 0.9447410702705383,
+            "Type": "DATE",
+            "Text": "2017",
+            "BeginOffset": 109,
+            "EndOffset": 113
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 77,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 33,
+        "text": "RESUME Mariam Boules Network Engineer - Alexandria Phone +20 103 555 0166 , email mariam.boules@mail.example Etisalat ( 2019 - 2025 ) BSc Information Technology , Alexandria University , 2018 Networking , Cisco , Linux",
+        "entities": [
+          {
+            "Score": 0.9962241649627686,
+            "Type": "PERSON",
+            "Text": "Mariam Boules",
+            "BeginOffset": 7,
+            "EndOffset": 20
+          },
+          {
+            "Score": 0.9925336837768555,
+            "Type": "LOCATION",
+            "Text": "Alexandria",
+            "BeginOffset": 40,
+            "EndOffset": 50
+          },
+          {
+            "Score": 0.9947455525398254,
+            "Type": "OTHER",
+            "Text": "+20 103 555 0166",
+            "BeginOffset": 57,
+            "EndOffset": 73
+          },
+          {
+            "Score": 0.986310601234436,
+            "Type": "OTHER",
+            "Text": "mariam.boules@mail.example",
+            "BeginOffset": 82,
+            "EndOffset": 108
+          },
+          {
+            "Score": 0.9448972940444946,
+            "Type": "ORGANIZATION",
+            "Text": "Etisalat",
+            "BeginOffset": 109,
+            "EndOffset": 117
+          },
+          {
+            "Score": 0.7435027360916138,
+            "Type": "DATE",
+            "Text": "2019 - 2025",
+            "BeginOffset": 120,
+            "EndOffset": 131
+          },
+          {
+            "Score": 0.8020434975624084,
+            "Type": "ORGANIZATION",
+            "Text": "BSc",
+            "BeginOffset": 134,
+            "EndOffset": 137
+          },
+          {
+            "Score": 0.9461992979049683,
+            "Type": "ORGANIZATION",
+            "Text": "Alexandria University",
+            "BeginOffset": 163,
+            "EndOffset": 184
+          },
+          {
+            "Score": 0.9989927411079407,
+            "Type": "DATE",
+            "Text": "2018",
+            "BeginOffset": 187,
+            "EndOffset": 191
+          },
+          {
+            "Score": 0.9903205037117004,
+            "Type": "ORGANIZATION",
+            "Text": "Cisco",
+            "BeginOffset": 205,
+            "EndOffset": 210
+          },
+          {
+            "Score": 0.7086044549942017,
+            "Type": "TITLE",
+            "Text": "Linux",
+            "BeginOffset": 213,
+            "EndOffset": 218
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 78,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 22,
+        "text": "Waleed Mansy Dentist at Smile Care Clinic , Tanta ( 2018 - Present ) Doctor of Dental Surgery , Tanta University , 2017",
+        "entities": [
+          {
+            "Score": 0.998374342918396,
+            "Type": "PERSON",
+            "Text": "Waleed Mansy",
+            "BeginOffset": 0,
+            "EndOffset": 12
+          },
+          {
+            "Score": 0.9713772535324097,
+            "Type": "ORGANIZATION",
+            "Text": "Smile Care Clinic",
+            "BeginOffset": 24,
+            "EndOffset": 41
+          },
+          {
+            "Score": 0.6014214754104614,
+            "Type": "ORGANIZATION",
+            "Text": "Tanta",
+            "BeginOffset": 44,
+            "EndOffset": 49
+          },
+          {
+            "Score": 0.993519127368927,
+            "Type": "DATE",
+            "Text": "2018",
+            "BeginOffset": 52,
+            "EndOffset": 56
+          },
+          {
+            "Score": 0.4576724171638489,
+            "Type": "DATE",
+            "Text": "Present",
+            "BeginOffset": 59,
+            "EndOffset": 66
+          },
+          {
+            "Score": 0.9738780856132507,
+            "Type": "ORGANIZATION",
+            "Text": "Tanta University",
+            "BeginOffset": 96,
+            "EndOffset": 112
+          },
+          {
+            "Score": 0.9992635846138,
+            "Type": "DATE",
+            "Text": "2017",
+            "BeginOffset": 115,
+            "EndOffset": 119
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 79,
+    "chunks": [
+      {
+        "start": 0,
+        "end": 44,
+        "text": "Rana Selim Operations Manager rana.selim@mail.example | +20 100 555 0199 | Cairo Nile Logistics - Operations Manager - 2021 - Present Pearl Logistics - Supervisor - 2015 - 2021 MBA , Arab Academy for Science and Technology , 2014 Supply Chain , Excel , Negotiation",
+        "entities": [
+          {
+            "Score": 0.9940736293792725,
+            "Type": "PERSON",
+            "Text": "Rana Selim",
+            "BeginOffset": 0,
+            "EndOffset": 10
+          },
+          {
+            "Score": 0.885015070438385,
+            "Type": "OTHER",
+            "Text": "rana.selim@mail.example",
+            "BeginOffset": 30,
+            "EndOffset": 53
+          },
+          {
+            "Score": 0.9894976615905762,
+            "Type": "OTHER",
+            "Text": "+20 100 555 0199",
+            "BeginOffset": 56,
+            "EndOffset": 72
+          },
+          {
+            "Score": 0.8678932785987854,
+            "Type": "ORGANIZATION",
+            "Text": "Cairo Nile Logistics",
+            "BeginOffset": 75,
+            "EndOffset": 95
+          },
+          {
+            "Score": 0.9921029210090637,
+            "Type": "DATE",
+            "Text": "2021",
+            "BeginOffset": 119,
+            "EndOffset": 123
+          },
+          {
+            "Score": 0.72312331199646,
+            "Type": "ORGANIZATION",
+            "Text": "Pearl Logistics",
+            "BeginOffset": 134,
+            "EndOffset": 149
+          },
+          {
+            "Score": 0.9940846562385559,
+            "Type": "DATE",
+            "Text": "2015",
+            "BeginOffset": 165,
+            "EndOffset": 169
+          },
+          {
+            "Score": 0.8217684030532837,
+            "Type": "DATE",
+            "Text": "2021",
+            "BeginOffset": 172,
+            "EndOffset": 176
+          },
+          {
+            "Score": 0.9988804459571838,
+            "Type": "ORGANIZATION",
+            "Text": "Arab Academy for Science and Technology",
+            "BeginOffset": 183,
+            "EndOffset": 222
+          },
+          {
+            "Score": 0.9992127418518066,
+            "Type": "DATE",
+            "Text": "2014",
+            "BeginOffset": 225,
+            "EndOffset": 229
+          },
+          {
+            "Score": 0.9554011821746826,
+            "Type": "TITLE",
+            "Text": "Excel",
+            "BeginOffset": 245,
+            "EndOffset": 250
+          }
+        ]
+      }
+    ]
+  }
+]

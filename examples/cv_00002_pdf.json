@@ -1,0 +1,152 @@
+{
+  "file": "cv_00002.pdf",
+  "input": "pdf_text_layer",
+  "mode": "hybrid",
+  "doc_type": "cv",
+  "entities": [
+    {
+      "text": "Amira Ali",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 0,
+      "end": 9,
+      "conflict": false
+    },
+    {
+      "text": "Mansoura",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 28,
+      "end": 36,
+      "conflict": false
+    },
+    {
+      "text": "+20 2 2814 9586",
+      "label": "PHONE",
+      "source": "regex",
+      "start": 37,
+      "end": 52,
+      "conflict": false
+    },
+    {
+      "text": "aali@floresindustries.com.eg",
+      "label": "EMAIL_ADDRESS",
+      "source": "regex",
+      "start": 53,
+      "end": 81,
+      "conflict": false
+    },
+    {
+      "text": "Flores Industries",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 112,
+      "end": 129,
+      "conflict": false
+    },
+    {
+      "text": "2015",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 131,
+      "end": 135,
+      "conflict": false
+    },
+    {
+      "text": "Hill LLC",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 162,
+      "end": 170,
+      "conflict": false
+    },
+    {
+      "text": "2014",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 172,
+      "end": 176,
+      "conflict": false
+    },
+    {
+      "text": "2015",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 179,
+      "end": 183,
+      "conflict": false
+    },
+    {
+      "text": "Galloway Solutions",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 197,
+      "end": 215,
+      "conflict": false
+    },
+    {
+      "text": "2013",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 217,
+      "end": 221,
+      "conflict": false
+    },
+    {
+      "text": "2014",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 224,
+      "end": 228,
+      "conflict": false
+    },
+    {
+      "text": "Sohag University",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 265,
+      "end": 281,
+      "conflict": true
+    },
+    {
+      "text": "2006",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 283,
+      "end": 287,
+      "conflict": false
+    },
+    {
+      "text": "2011",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 290,
+      "end": 294,
+      "conflict": false
+    },
+    {
+      "text": "Alexandria University",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 327,
+      "end": 348,
+      "conflict": false
+    },
+    {
+      "text": "2011",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 350,
+      "end": 354,
+      "conflict": false
+    },
+    {
+      "text": "2013",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 357,
+      "end": 361,
+      "conflict": false
+    }
+  ]
+}

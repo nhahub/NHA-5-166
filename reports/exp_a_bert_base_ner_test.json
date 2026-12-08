@@ -1,0 +1,33 @@
+{
+  "model": "dslim/bert-base-NER",
+  "split": "test",
+  "samples": 80,
+  "labels_evaluated": [
+    "LOC",
+    "ORG",
+    "PER"
+  ],
+  "precision": 0.6666666666666666,
+  "recall": 0.8223684210526315,
+  "f1": 0.7363770250368188,
+  "per_label": {
+    "LOC": {
+      "precision": 0.7415730337078652,
+      "recall": 0.7857142857142857,
+      "f1-score": 0.7630057803468209,
+      "support": 84
+    },
+    "ORG": {
+      "precision": 0.5431472081218274,
+      "recall": 0.823076923076923,
+      "f1-score": 0.654434250764526,
+      "support": 130
+    },
+    "PER": {
+      "precision": 0.8651685393258427,
+      "recall": 0.8555555555555555,
+      "f1-score": 0.8603351955307262,
+      "support": 90
+    }
+  }
+}

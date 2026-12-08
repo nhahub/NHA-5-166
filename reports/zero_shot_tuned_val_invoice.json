@@ -1,0 +1,146 @@
+{
+  "zero_shot": {
+    "DATE": {
+      "precision": 0.9949494949494949,
+      "recall": 0.985,
+      "f1-score": 0.9899497487437187,
+      "support": 200
+    },
+    "LOC": {
+      "precision": 0.8839285714285714,
+      "recall": 0.99,
+      "f1-score": 0.9339622641509434,
+      "support": 100
+    },
+    "ORG": {
+      "precision": 0.9157894736842105,
+      "recall": 0.87,
+      "f1-score": 0.8923076923076922,
+      "support": 200
+    },
+    "PER": {
+      "precision": 0.9292929292929293,
+      "recall": 0.92,
+      "f1-score": 0.9246231155778895,
+      "support": 100
+    },
+    "PRODUCT": {
+      "precision": 0.8579881656804734,
+      "recall": 0.8734939759036144,
+      "f1-score": 0.8656716417910448,
+      "support": 166
+    },
+    "REF": {
+      "precision": 0.6631578947368421,
+      "recall": 0.63,
+      "f1-score": 0.6461538461538461,
+      "support": 100
+    },
+    "micro avg": {
+      "precision": 0.8922363847045192,
+      "recall": 0.8891454965357968,
+      "f1-score": 0.8906882591093118,
+      "support": 866
+    },
+    "macro avg": {
+      "precision": 0.8741844216287536,
+      "recall": 0.878082329317269,
+      "f1-score": 0.8754447181208557,
+      "support": 866
+    },
+    "weighted avg": {
+      "precision": 0.8916995020502702,
+      "recall": 0.8891454965357968,
+      "f1-score": 0.8898694033901428,
+      "support": 866
+    }
+  },
+  "crf": {
+    "DATE": {
+      "precision": 0.9384615384615385,
+      "recall": 0.915,
+      "f1-score": 0.9265822784810127,
+      "support": 200
+    },
+    "LOC": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1-score": 0.7499999999999999,
+      "support": 100
+    },
+    "ORG": {
+      "precision": 0.8985507246376812,
+      "recall": 0.93,
+      "f1-score": 0.9140049140049139,
+      "support": 200
+    },
+    "PER": {
+      "precision": 0.6992481203007519,
+      "recall": 0.93,
+      "f1-score": 0.798283261802575,
+      "support": 100
+    },
+    "PRODUCT": {
+      "precision": 0.9939759036144579,
+      "recall": 0.9939759036144579,
+      "f1-score": 0.9939759036144579,
+      "support": 166
+    },
+    "REF": {
+      "precision": 1.0,
+      "recall": 0.92,
+      "f1-score": 0.9583333333333334,
+      "support": 100
+    },
+    "micro avg": {
+      "precision": 0.9132473622508792,
+      "recall": 0.8995381062355658,
+      "f1-score": 0.9063408958696917,
+      "support": 866
+    },
+    "macro avg": {
+      "precision": 0.9217060478357383,
+      "recall": 0.8814959839357431,
+      "f1-score": 0.8901966152060488,
+      "support": 866
+    },
+    "weighted avg": {
+      "precision": 0.9264749014433245,
+      "recall": 0.8995381062355658,
+      "f1-score": 0.905056695162559,
+      "support": 866
+    }
+  },
+  "settings": {
+    "ORG": {
+      "candidate": "organization",
+      "threshold": 0.2,
+      "val_f1": 0.8923
+    },
+    "PER": {
+      "candidate": "person name",
+      "threshold": 0.2,
+      "val_f1": 0.9246
+    },
+    "LOC": {
+      "candidate": "location",
+      "threshold": 0.4,
+      "val_f1": 0.934
+    },
+    "DATE": {
+      "candidate": "date",
+      "threshold": 0.2,
+      "val_f1": 0.9899
+    },
+    "PRODUCT": {
+      "candidate": "product name",
+      "threshold": 0.2,
+      "val_f1": 0.8657
+    },
+    "REF": {
+      "candidate": "invoice number",
+      "threshold": 0.4,
+      "val_f1": 0.6462
+    }
+  }
+}

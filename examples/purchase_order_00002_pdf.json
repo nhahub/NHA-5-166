@@ -1,0 +1,72 @@
+{
+  "file": "purchase_order_00002.pdf",
+  "input": "pdf_text_layer",
+  "mode": "hybrid",
+  "doc_type": "purchase_order",
+  "entities": [
+    {
+      "text": "PO-97302",
+      "label": "REF",
+      "source": "distilbert_aug_v2",
+      "start": 6,
+      "end": 14,
+      "conflict": false
+    },
+    {
+      "text": "Orascom",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 17,
+      "end": 24,
+      "conflict": false
+    },
+    {
+      "text": "Schneider Electric",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 28,
+      "end": 46,
+      "conflict": false
+    },
+    {
+      "text": "Samsung Galaxy Tab A8",
+      "label": "PRODUCT",
+      "source": "distilbert_aug_v2",
+      "start": 54,
+      "end": 75,
+      "conflict": false
+    },
+    {
+      "text": "174 Tahrir Street",
+      "label": "LOC",
+      "source": "zero_shot",
+      "start": 111,
+      "end": 128,
+      "conflict": false
+    },
+    {
+      "text": "Amman",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 130,
+      "end": 135,
+      "conflict": false
+    },
+    {
+      "text": "2024-11-25",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 139,
+      "end": 149,
+      "conflict": false
+    },
+    {
+      "text": "Tarek Ibrahim",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 161,
+      "end": 174,
+      "conflict": false
+    }
+  ]
+}

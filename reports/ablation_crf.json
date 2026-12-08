@@ -1,0 +1,63 @@
+{
+  "data_size": {
+    "25%": {
+      "train_rows": 400,
+      "precision": 0.9417,
+      "recall": 0.8724,
+      "f1": 0.9057,
+      "tp": 3294,
+      "fp": 204,
+      "fn": 482
+    },
+    "50%": {
+      "train_rows": 800,
+      "precision": 0.9417,
+      "recall": 0.8896,
+      "f1": 0.9149,
+      "tp": 3359,
+      "fp": 208,
+      "fn": 417
+    },
+    "100%": {
+      "train_rows": 1600,
+      "precision": 0.956,
+      "recall": 0.9094,
+      "f1": 0.9321,
+      "tp": 3434,
+      "fp": 158,
+      "fn": 342
+    }
+  },
+  "templates": {
+    "3_per_type": {
+      "train_rows": 704,
+      "templates_per_type": {
+        "invoice": 3,
+        "purchase_order": 3,
+        "email": 3,
+        "cv": 3
+      },
+      "precision": 0.8694,
+      "recall": 0.7897,
+      "f1": 0.8276,
+      "tp": 2982,
+      "fp": 448,
+      "fn": 794
+    },
+    "7_per_type": {
+      "train_rows": 1600,
+      "templates_per_type": {
+        "invoice": 7,
+        "purchase_order": 7,
+        "email": 7,
+        "cv": 7
+      },
+      "precision": 0.956,
+      "recall": 0.9094,
+      "f1": 0.9321,
+      "tp": 3434,
+      "fp": 158,
+      "fn": 342
+    }
+  }
+}

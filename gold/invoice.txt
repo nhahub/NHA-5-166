@@ -1,0 +1,154 @@
+@@ gold_invoice_001 extras
+[[Nile Delta Packaging LLC::ORG]]
+Plot 14, [[Tenth of Ramadan City::LOC]]
+
+TAX INVOICE
+Invoice no: [[SI/24/00917::REF]]
+Date: [[3 Nov 2025::DATE]]
+
+Sold to: [[Al Amal Medical Supplies::ORG]]
+Attention: [[Rania Gaber::PER]]
+
+{{1::QUANTITY}} x [[Brother HL-L2350DW::PRODUCT]] laser printer - {{2,350.00 EGP::UNIT_PRICE}}
+{{3::QUANTITY}} x [[Epson EcoTank L3250::PRODUCT]] ink tank printer - {{4,100.00 EGP::UNIT_PRICE}}
+
+VAT 14%: {{2,051.00 EGP::TAX}}
+Total payable: {{16,701.00 EGP::TOTAL}}
+
+Please settle by {{[[3 December 2025::DATE]]::DUE_DATE}}.
+
+@@ gold_invoice_002
+Invoice [[INV-20417::REF]] issued [[14 January 2026::DATE]]
+From: [[Sahara Office Solutions::ORG]], [[Fayoum::LOC]]
+To: [[Horus Dental Clinic::ORG]]
+2 x [[Xerox B230::PRODUCT]] printers, total 9,800 EGP, payable within 30 days.
+
+@@ gold_invoice_003
+Dear [[Walid Shehata::PER]],
+
+Attached is our invoice [[2026/0113::REF]] for the [[Zebra ZT411::PRODUCT]] label printer delivered to your [[Beni Suef::LOC]] warehouse on [[2 February 2026::DATE]].
+
+Kind regards,
+[[Marwa Nabil::PER]]
+Accounts, [[Delta Barcode Systems::ORG]]
+
+@@ gold_invoice_004 extras
+COMMERCIAL INVOICE
+Ref: [[CI-5530-B::REF]]
+Date: [[2026-02-09::DATE]]
+Seller: [[Red Sea Marine Parts::ORG]], [[Hurghada::LOC]]
+Buyer: [[Aqua Blue Diving Centre::ORG]]
+Contact: [[Tamer Wahba::PER]]
+Item: {{12::QUANTITY}} x [[Bosch GBH 2-26::PRODUCT]] rotary hammer at {{3,450.00 EGP::UNIT_PRICE}}
+Tax: {{5,796.00 EGP::TAX}}
+Grand total: {{47,196.00 EGP::TOTAL}}
+Due on {{[[2026-03-11::DATE]]::DUE_DATE}}
+
+@@ gold_invoice_005
+[[Tanta Textile Mills::ORG]] bills [[Cotton Line Garments::ORG]] under invoice [[TX-90112::REF]] dated [[5 March 2026::DATE]]. Goods were collected in [[Tanta::LOC]] by [[Hala Kamel::PER]].
+
+@@ gold_invoice_006 extras
+Invoice no. [[A-2026-0457::REF]]
+Issue date: [[17 March 2026::DATE]]
+Supplier: [[Alpine Cooling Systems::ORG]]
+Customer: [[Beni Hassan Hospital::ORG]], [[Minya::LOC]]
+Description: {{2::QUANTITY}} x [[Carrier 42QHC::PRODUCT]] air conditioner
+Unit price: {{18,900 EGP::UNIT_PRICE}}
+VAT: {{5,292 EGP::TAX}}
+Total: {{43,092 EGP::TOTAL}}
+Payment deadline: {{[[16 April 2026::DATE]]::DUE_DATE}}
+
+@@ gold_invoice_007
+Please find invoice [[INV/26/3381::REF]] attached. The order of [[Dahua IPC-HFW2431::PRODUCT]] cameras was installed at your [[Sheikh Zayed City::LOC]] showroom on [[1 April 2026::DATE]] by [[Samir Atef::PER]]. Thank you, [[Guardian Security Egypt::ORG]].
+
+@@ gold_invoice_008 extras
+Hi [[Nermine Habib::PER]],
+
+Your invoice [[PL-7782::REF]] from [[Pearl Logistics::ORG]] is ready: {{40::QUANTITY}} pallets handled in [[Port Said::LOC]], total {{62,000 EGP::TOTAL}}. Please pay by {{[[30 April 2026::DATE]]::DUE_DATE}}.
+
+@@ gold_invoice_009
+SERVICE INVOICE
+[[Cedar Software House::ORG]]
+[[Amman::LOC]]
+Invoice number: [[CSH-1204::REF]]
+Billed to: [[Nadia Sharaf::PER]] of [[Levant Retail Group::ORG]]
+Period: [[1 May 2026::DATE]] to [[31 May 2026::DATE]]
+Fee: 7,500 USD
+
+@@ gold_invoice_010 extras
+[[Mediterranean Fresh Foods::ORG]] - [[Damietta::LOC]]
+Invoice [[MF-3340::REF]] / [[12 June 2026::DATE]]
+Client: [[Seaside Hotels::ORG]]
+{{150::QUANTITY}} cartons at {{320 EGP::UNIT_PRICE}} each
+Total {{48,000 EGP::TOTAL}} incl. tax {{5,900 EGP::TAX}}
+Pay before {{[[12 July 2026::DATE]]::DUE_DATE}}
+
+@@ gold_invoice_011
+Re: invoice [[INV-77120::REF]]
+We invoiced [[Greenfield Agro::ORG]] on [[20 June 2026::DATE]] for the [[Kubota L3408::PRODUCT]] tractor serviced in [[Zagazig::LOC]]. Contact on site: [[Adel Moussa::PER]].
+
+@@ gold_invoice_012 extras
+INVOICE [[B-5521::REF]]
+Date: [[3 July 2026::DATE]]
+Bill from: [[Anchor Marine Services::ORG]], [[Alexandria::LOC]]
+Bill to: [[Delta Shipping Agency::ORG]]
+Attn: [[Emily Carter::PER]]
+Line 1: {{1::QUANTITY}} x [[Garmin GPSMAP 923::PRODUCT]] - {{21,400 EGP::UNIT_PRICE}}
+Line 2: {{2::QUANTITY}} x [[Icom IC-M330::PRODUCT]] - {{9,750 EGP::UNIT_PRICE}}
+Total due: {{40,900 EGP::TOTAL}}
+Due date: {{[[2 August 2026::DATE]]::DUE_DATE}}
+
+@@ gold_invoice_013
+[[Lotus Print House::ORG]] invoice [[LPH/0988::REF]]
+Date [[8 July 2026::DATE]]
+Customer: [[Al Noor Publishing::ORG]], [[Heliopolis::LOC]]
+Job: 5,000 brochures printed on a [[Heidelberg SM 74::PRODUCT]] press
+
+@@ gold_invoice_014 extras
+Dear [[Yara Fouad::PER]],
+
+Invoice [[SO-1432::REF]] for {{6::QUANTITY}} x [[Apple MacBook Air M2::PRODUCT]]. Total {{384,000 EGP::TOTAL}}, tax included {{47,000 EGP::TAX}}, is due {{[[15 August 2026::DATE]]::DUE_DATE}}.
+
+Regards
+[[Cairo Mac Store::ORG]]
+
+@@ gold_invoice_015
+INV [[26-0771::REF]]
+Vendor: [[Karnak Stationery::ORG]]
+Date: [[22 August 2026::DATE]]
+Deliver to: [[Luxor::LOC]]
+Items: 300 notebooks, 120 staplers
+
+@@ gold_invoice_016 extras
+Tax invoice
+Number: [[KH-41007::REF]]
+Date: [[1 September 2026::DATE]]
+From [[Khalil Hardware and Tools::ORG]]
+To [[Bright Future Schools::ORG]], [[Mansoura::LOC]]
+{{8::QUANTITY}} x [[Makita DHP453::PRODUCT]] drill at {{2,600 EGP::UNIT_PRICE}}
+Total: {{20,800 EGP::TOTAL}}
+Payment due {{[[1 October 2026::DATE]]::DUE_DATE}}
+Contact: [[Ramy Galal::PER]]
+
+@@ gold_invoice_017
+Subject line: invoice [[2026-INV-0098::REF]]. [[Skyline Aviation Services::ORG]] charged [[Gulf Charter Co::ORG]] on [[14 September 2026::DATE]] for ground handling at [[Doha::LOC]] airport.
+
+@@ gold_invoice_018 extras
+[[Sunrise Solar Energy::ORG]]
+INVOICE [[SS-2290::REF]]
+[[28 September 2026::DATE]]
+Customer: [[Dalia Ezzat::PER]], [[New Cairo::LOC]]
+{{12::QUANTITY}} panels [[Jinko Tiger Neo 570W::PRODUCT]] at {{6,400 EGP::UNIT_PRICE}}
+Installation fee 15,000 EGP
+VAT {{12,000 EGP::TAX}}
+Amount due {{103,800 EGP::TOTAL}} by {{[[28 October 2026::DATE]]::DUE_DATE}}
+
+@@ gold_invoice_019
+Dear customer, this is a reminder about invoice [[RC-3071::REF]] from [[Rosetta Cables::ORG]] dated [[3 October 2026::DATE]] for [[Siemens S7-1200::PRODUCT]] controllers shipped to [[Jeddah::LOC]]. Questions: [[Osama Rashed::PER]].
+
+@@ gold_invoice_020 extras
+Invoice [[HM-0415::REF]], [[11 October 2026::DATE]]
+[[Horizon Medical Imports::ORG]] to [[Al Salam Clinic::ORG]] ([[Kuwait City::LOC]])
+{{3::QUANTITY}} x [[Mindray DC-30::PRODUCT]] ultrasound at {{210,000 EGP::UNIT_PRICE}}
+Total {{630,000 EGP::TOTAL}}, due {{[[10 November 2026::DATE]]::DUE_DATE}}
+Contact [[Hany Zaher::PER]]

@@ -1,0 +1,150 @@
+@@ gold_email_001 extras
+From: {{[[Hesham Barakat::PER]]::SENDER}} <{{hesham.barakat@deltaglass.example::EMAIL_ADDRESS}}>
+To: {{[[Mona Zaki::PER]]::RECIPIENT}}
+Subject: {{Re: shipment [[SHP-88213::REF]] delayed::SUBJECT}}
+
+Dear Ms. [[Mona Zaki::PER]],
+
+Sorry for the news. The [[Cisco Meraki MX68::PRODUCT]] units for your [[Alexandria::LOC]] branch are held at customs and should reach you on [[14 December 2025::DATE]] instead of [[10 December 2025::DATE]].
+
+I will keep you posted. You can call me on {{+20 100 555 0142::PHONE}}.
+
+Best regards,
+[[Hesham Barakat::PER]]
+[[Delta Glass Group::ORG]]
+
+@@ gold_email_002 extras
+From: {{[[Sondos Adel::PER]]::SENDER}}
+To: {{[[Karim Abdelhamid::PER]]::RECIPIENT}}
+Subject: {{Quotation [[QT-5521::REF]] for [[Apple iPhone 14::PRODUCT]]::SUBJECT}}
+
+Hi [[Karim Abdelhamid::PER]], attached is the quote for 40 units. Prices are valid until [[31 December 2025::DATE]]. Reach me at {{+20 122 555 0177::PHONE}} or {{sondos.adel@brightcell.example::EMAIL_ADDRESS}}.
+[[BrightCell Mobile::ORG]]
+
+@@ gold_email_003
+Good morning team,
+
+The board meeting will take place at the [[Nile Hotel::LOC]] in [[Cairo::LOC]] on [[19 January 2026::DATE]]. Please bring the file [[BM-2026-01::REF]]. Thanks, [[Lotfy Ibrahim::PER]]
+
+@@ gold_email_004 extras
+From: {{[[Priya Nair::PER]]::SENDER}} <{{priya.nair@coralbay.example::EMAIL_ADDRESS}}>
+To: {{[[Hanan Kamel::PER]]::RECIPIENT}}
+Subject: {{Delivery date for [[ORD-77310::REF]]::SUBJECT}}
+
+Hello Hanan,
+
+The [[Lenovo ThinkBook 15::PRODUCT]] laptops will arrive in [[Sharm El Sheikh::LOC]] on [[8 February 2026::DATE]].
+Phone: {{+20 106 555 0188::PHONE}}
+[[Coral Bay Resorts::ORG]]
+
+@@ gold_email_005
+Dear Dr. [[Mahmoud Elwan::PER]],
+
+Thank you for visiting [[Medico Labs::ORG]] in [[Mansoura::LOC]] on [[3 February 2026::DATE]]. Your sample [[MS-2231::REF]] is being tested and results will follow.
+
+Sincerely,
+[[Rana Wahid::PER]]
+
+@@ gold_email_006 extras
+Subject: {{Contract renewal [[CN-4410::REF]]::SUBJECT}}
+From: {{[[Magdy Sabry::PER]]::SENDER}}
+To: {{[[Lina Haddad::PER]]::RECIPIENT}}
+
+Hi Lina, please sign the renewal before [[28 February 2026::DATE]]. Our office in [[Amman::LOC]] will courier the originals. Call {{+962 79 555 0123::PHONE}} for questions.
+Regards,
+[[Magdy Sabry::PER]], [[Eastern Tobacco Packaging::ORG]]
+
+@@ gold_email_007
+FYI - [[Daniel Okafor::PER]] from [[Lagos Trade Partners::ORG]] will be in [[Cairo::LOC]] from [[2 March 2026::DATE]] to [[6 March 2026::DATE]] to discuss order [[LT-1120::REF]]. Please book him a room.
+
+@@ gold_email_008 extras
+From: {{[[Ramy Galal::PER]]::SENDER}} <{{ramy.galal@bright-schools.example::EMAIL_ADDRESS}}>
+To: {{[[Aya Mostafa::PER]]::RECIPIENT}}
+Subject: {{Re: drills [[KH-41007::REF]] received::SUBJECT}}
+
+All [[Makita DHP453::PRODUCT]] drills arrived in good condition at our [[Mansoura::LOC]] campus on [[10 September 2026::DATE]]. Thanks for the fast service.
+
+Ramy
+
+@@ gold_email_009
+Hello,
+
+Your flight booking [[BK-77219::REF]] from [[Cairo::LOC]] to [[London::LOC]] departs on [[5 April 2026::DATE]] at 08:40. Please check in online. Booking agent: [[Sarah Lutfi::PER]], [[Horizon Travel::ORG]].
+
+@@ gold_email_010 extras
+From: {{[[Tamer Wahba::PER]]::SENDER}}
+To: {{[[Mona Rashed::PER]]::RECIPIENT}}
+Subject: {{Warranty claim [[WC-6612::REF]]::SUBJECT}}
+
+Dear Mona, the [[Bosch GBH 2-26::PRODUCT]] you bought on [[9 February 2026::DATE]] is covered. Send it to our [[Hurghada::LOC]] workshop. My number: {{+20 100 555 0166::PHONE}}.
+[[Tamer Wahba::PER]] - [[Red Sea Marine Parts::ORG]]
+
+@@ gold_email_011
+Team, quick reminder: the audit visit by [[Nordic Quality Auditors::ORG]] is scheduled for [[12 May 2026::DATE]] in [[Alexandria::LOC]]. Case reference [[AU-2026-31::REF]]. Contact: [[Emily Carter::PER]].
+
+@@ gold_email_012 extras
+From: {{[[Nadia Sharaf::PER]]::SENDER}} <{{nadia@levantretail.example::EMAIL_ADDRESS}}>
+To: {{[[Fady Samir::PER]]::RECIPIENT}}
+Subject: {{Invoice [[CSH-1204::REF]] query::SUBJECT}}
+
+Fady, the invoice dated [[1 June 2026::DATE]] shows the wrong period. Please check with [[Cedar Software House::ORG]] in [[Amman::LOC]].
+Call me: {{+962 78 555 0190::PHONE}}
+
+@@ gold_email_013
+Hi all,
+
+Let's meet at [[Smart Village::LOC]] on [[14 June 2026::DATE]] to review order [[PO-30551::REF]] for the [[John Deere 5075E::PRODUCT]]. [[Sherif Maher::PER]] will chair.
+
+@@ gold_email_014 extras
+From: {{[[Yuki Tanaka::PER]]::SENDER}}
+To: {{[[Ibrahim Nassar::PER]]::RECIPIENT}}
+Subject: {{Spare parts for [[Toyota Hiace::PRODUCT]] fleet::SUBJECT}}
+
+Dear Mr. [[Ibrahim Nassar::PER]],
+
+We can ship the parts from [[Osaka::LOC]] by [[20 July 2026::DATE]]. Our rep in [[Cairo::LOC]] is available on {{+20 109 555 0155::PHONE}}.
+[[Yuki Tanaka::PER]], [[Fuji Auto Parts::ORG]]
+
+@@ gold_email_015
+Dear [[Hoda Farid::PER]],
+
+Following our call, I confirm that the shipment [[SHP-40117::REF]] left [[Rotterdam::LOC]] on [[1 August 2026::DATE]]. It is carrying [[Caterpillar 320 GC::PRODUCT]] excavator parts for [[Delta Construction::ORG]].
+
+Best,
+[[Pieter Jansen::PER]]
+
+@@ gold_email_016 extras
+From: {{[[Reem Said::PER]]::SENDER}} <{{reem.said@nubiabank.example::EMAIL_ADDRESS}}>
+To: {{[[Rasha Dawood::PER]]::RECIPIENT}}
+Subject: {{Server installation [[2026/FIN/090::REF]]::SUBJECT}}
+
+Rasha, the [[Dell PowerEdge R750::PRODUCT]] servers are due in [[Giza::LOC]] on [[20 October 2026::DATE]]. Please prepare the rack.
+Thanks,
+[[Nubia Bank::ORG]]
+
+@@ gold_email_017
+Notice: the annual partner conference takes place at the [[Dusit Thani Hotel::LOC]] in [[Dubai::LOC]] on [[3 November 2026::DATE]]. Registration code: [[CONF-2026-77::REF]]. Organizer: [[Marco Bellini::PER]] of [[Alpine Events::ORG]].
+
+@@ gold_email_018 extras
+Subject: {{Order [[RC-3071::REF]] shipped::SUBJECT}}
+From: {{[[Osama Rashed::PER]]::SENDER}} <{{osama.rashed@rosettacables.example::EMAIL_ADDRESS}}>
+To: {{[[Laura Fischer::PER]]::RECIPIENT}}
+
+Hello Laura, the [[Siemens S7-1200::PRODUCT]] controllers left our warehouse on [[12 October 2026::DATE]] for [[Jeddah::LOC]]. Tracking details follow. Questions? {{+20 111 555 0133::PHONE}}
+[[Rosetta Cables::ORG]]
+
+@@ gold_email_019
+Hi,
+
+Can you send me the invoice [[INV-88410::REF]] again? I cannot find it. We are [[Ocean Pearl Trading::ORG]] in [[Doha::LOC]] and the order was on [[22 October 2026::DATE]].
+
+Thanks,
+[[Ahmad Qasem::PER]]
+
+@@ gold_email_020
+Dear [[Gaby Hanna::PER]],
+
+I am writing on behalf of [[Cairo University::ORG]] to confirm your visit to the [[Giza::LOC]] campus on [[25 November 2026::DATE]]. Your pass number is [[VP-5521::REF]].
+
+Warm regards,
+[[Mervat Zaki::PER]]

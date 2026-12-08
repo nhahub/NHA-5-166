@@ -1,0 +1,39 @@
+{
+  "accuracy": 1.0,
+  "labels": [
+    "cv",
+    "email",
+    "invoice",
+    "purchase_order"
+  ],
+  "confusion_matrix": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "source_files": [
+    "data/gold\\gold.jsonl"
+  ],
+  "samples": 4
+}

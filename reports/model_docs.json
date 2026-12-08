@@ -1,0 +1,26 @@
+{
+  "gliner": {
+    "model": "urchade/gliner_small-v2.1",
+    "license": "apache-2.0",
+    "parameters": 152648704,
+    "disk_mb": null
+  },
+  "spacy": {
+    "model": "en_core_web_md",
+    "disk_mb": 56.5
+  },
+  "crf": {
+    "disk_mb": 0.18
+  },
+  "runtime_seconds_80_docs": {
+    "rules": 0.0,
+    "spacy": 0.53,
+    "crf": 0.02,
+    "zero_shot": 6.2
+  },
+  "comprehend": "not timed: responses were cached, so no live API latency was measured",
+  "hardware": {
+    "platform": "Windows-11-10.0.26220-SP0",
+    "processor": "Intel64 Family 6 Model 167 Stepping 1, GenuineIntel"
+  }
+}

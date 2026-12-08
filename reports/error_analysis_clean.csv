@@ -1,0 +1,235 @@
+doc_id,doc_type,category,gold_label,gold_text,pred_label,pred_text
+gold_invoice_001,invoice,type_confusion,LOC,Tenth of Ramadan City,PER,Ramadan City
+gold_invoice_001,invoice,boundary,ORG,Nile Delta Packaging LLC,ORG,Packaging LLC
+gold_invoice_001,invoice,type_confusion,ORG,Al Amal Medical Supplies,PER,Al Amal
+gold_invoice_001,invoice,boundary,PRODUCT,Brother HL - L2350DW,PRODUCT,Brother HL
+gold_invoice_001,invoice,spurious,,,PER,Nile Delta
+gold_invoice_002,invoice,type_confusion,LOC,Fayoum,PER,Fayoum To
+gold_invoice_002,invoice,boundary,ORG,Sahara Office Solutions,ORG,Office Solutions
+gold_invoice_002,invoice,type_confusion,ORG,Horus Dental Clinic,PER,Horus Dental
+gold_invoice_003,invoice,type_confusion,LOC,Beni Suef,PER,Beni Suef
+gold_invoice_003,invoice,boundary,ORG,Delta Barcode Systems,ORG,Barcode Systems
+gold_invoice_003,invoice,missed,REF,2026/0113,,
+gold_invoice_004,invoice,type_confusion,ORG,Red Sea Marine Parts,PER,Red Sea
+gold_invoice_004,invoice,type_confusion,ORG,Aqua Blue Diving Centre,PER,Aqua Blue
+gold_invoice_004,invoice,boundary,PRODUCT,Bosch GBH 2 - 26,PRODUCT,Bosch GBH 2
+gold_invoice_004,invoice,spurious,,,PER,Marine Parts
+gold_invoice_004,invoice,spurious,,,PER,Diving Centre
+gold_invoice_005,invoice,type_confusion,ORG,Tanta Textile Mills,PER,Tanta Textile
+gold_invoice_005,invoice,type_confusion,ORG,Cotton Line Garments,PER,Cotton Line
+gold_invoice_006,invoice,boundary,ORG,Alpine Cooling Systems,ORG,Cooling Systems
+gold_invoice_006,invoice,type_confusion,ORG,Beni Hassan Hospital,PER,Beni Hassan
+gold_invoice_007,invoice,type_confusion,LOC,Sheikh Zayed City,PER,Sheikh Zayed
+gold_invoice_007,invoice,boundary,ORG,Guardian Security Egypt,ORG,Security Egypt
+gold_invoice_007,invoice,boundary,PRODUCT,Dahua IPC - HFW2431,PRODUCT,Dahua IPC
+gold_invoice_009,invoice,type_confusion,ORG,Cedar Software House,PER,Software House
+gold_invoice_010,invoice,missed,LOC,Damietta,,
+gold_invoice_010,invoice,type_confusion,ORG,Mediterranean Fresh Foods,PER,Fresh Foods
+gold_invoice_010,invoice,type_confusion,ORG,Seaside Hotels,PER,Seaside Hotels
+gold_invoice_011,invoice,missed,LOC,Zagazig,,
+gold_invoice_011,invoice,type_confusion,ORG,Greenfield Agro,PER,Greenfield Agro
+gold_invoice_012,invoice,type_confusion,ORG,Anchor Marine Services,PER,Anchor Marine
+gold_invoice_012,invoice,type_confusion,ORG,Delta Shipping Agency,PER,Delta Shipping
+gold_invoice_012,invoice,spurious,,,LOC,Line
+gold_invoice_013,invoice,missed,LOC,Heliopolis,,
+gold_invoice_013,invoice,type_confusion,ORG,Lotus Print House,PER,Lotus Print
+gold_invoice_013,invoice,type_confusion,ORG,Al Noor Publishing,PER,Al Noor
+gold_invoice_013,invoice,spurious,,,DATE,"5,000"
+gold_invoice_014,invoice,type_confusion,ORG,Cairo Mac Store,PER,Mac Store
+gold_invoice_015,invoice,type_confusion,ORG,Karnak Stationery,PER,Karnak Stationery
+gold_invoice_015,invoice,missed,REF,26 - 0771,,
+gold_invoice_016,invoice,missed,DATE,1 October 2026,,
+gold_invoice_016,invoice,type_confusion,ORG,Khalil Hardware and Tools,PER,Khalil Hardware
+gold_invoice_016,invoice,type_confusion,ORG,Bright Future Schools,PER,Future Schools
+gold_invoice_017,invoice,missed,LOC,Doha,,
+gold_invoice_017,invoice,type_confusion,ORG,Skyline Aviation Services,PER,Skyline Aviation
+gold_invoice_017,invoice,type_confusion,ORG,Gulf Charter Co,LOC,Co
+gold_invoice_017,invoice,type_confusion,REF,2026 - INV-0098,DATE,2026
+gold_invoice_017,invoice,spurious,,,PER,Gulf Charter
+gold_invoice_017,invoice,spurious,,,REF,INV-0098
+gold_invoice_018,invoice,boundary,DATE,28 September 2026,DATE,2026
+gold_invoice_018,invoice,type_confusion,LOC,New Cairo,PER,New Cairo
+gold_invoice_018,invoice,type_confusion,ORG,Sunrise Solar Energy,PER,Sunrise Solar
+gold_invoice_018,invoice,missed,REF,SS-2290,,
+gold_invoice_019,invoice,type_confusion,ORG,Rosetta Cables,PER,Rosetta Cables
+gold_invoice_019,invoice,type_confusion,PRODUCT,Siemens S7 - 1200,ORG,Siemens S7
+gold_invoice_020,invoice,missed,DATE,11 October 2026,,
+gold_invoice_020,invoice,type_confusion,LOC,Kuwait City,PER,Kuwait City
+gold_invoice_020,invoice,type_confusion,ORG,Horizon Medical Imports,PER,Medical Imports
+gold_invoice_020,invoice,type_confusion,ORG,Al Salam Clinic,PER,Al Salam
+gold_purchase_order_001,purchase_order,boundary,ORG,Sinai Cement Trading,ORG,Cement Trading
+gold_purchase_order_001,purchase_order,boundary,ORG,Gulf Pumps LLC,ORG,Pumps LLC
+gold_purchase_order_001,purchase_order,type_confusion,PRODUCT,Grundfos CR 10 - 5,REF,CR 10 - 5
+gold_purchase_order_002,purchase_order,boundary,ORG,Orchid Hotels Group,ORG,Hotels Group
+gold_purchase_order_002,purchase_order,type_confusion,ORG,Kitchenware Direct,PER,Kitchenware Direct
+gold_purchase_order_002,purchase_order,missed,PRODUCT,Electrolux EOB3400,,
+gold_purchase_order_003,purchase_order,type_confusion,LOC,Smart Village,PER,Smart Village
+gold_purchase_order_003,purchase_order,type_confusion,ORG,Tech Bridge Trading,PER,Tech Bridge
+gold_purchase_order_004,purchase_order,type_confusion,LOC,Sadat City,PER,Sadat City
+gold_purchase_order_004,purchase_order,missed,ORG,Pharos Engineering,,
+gold_purchase_order_004,purchase_order,type_confusion,ORG,Alpha Steel Works,PER,Alpha Steel
+gold_purchase_order_005,purchase_order,missed,DATE,12 February 2026,,
+gold_purchase_order_005,purchase_order,type_confusion,ORG,Delta Pharma,PER,Delta Pharma
+gold_purchase_order_005,purchase_order,type_confusion,PRODUCT,Thermo Fisher Heratherm OGS60,PER,Thermo Fisher
+gold_purchase_order_005,purchase_order,missed,REF,00921 - B,,
+gold_purchase_order_006,purchase_order,boundary,ORG,Blue Nile Telecom Services,ORG,Telecom Services
+gold_purchase_order_006,purchase_order,boundary,ORG,Prime Networks Egypt,ORG,Networks Egypt
+gold_purchase_order_006,purchase_order,boundary,PRODUCT,Ubiquiti UniFi U6 Pro,PRODUCT,Ubiquiti UniFi U6
+gold_purchase_order_006,purchase_order,spurious,,,PER,Blue Nile
+gold_purchase_order_007,purchase_order,type_confusion,LOC,Marsa Matrouh,PER,Marsa Matrouh
+gold_purchase_order_007,purchase_order,type_confusion,ORG,Coastal Builders,PER,Coastal Builders
+gold_purchase_order_008,purchase_order,boundary,DATE,30 April 2026,DATE,"Industrial Zone 2 , Fayoum , 30 April 2026"
+gold_purchase_order_008,purchase_order,missed,LOC,Fayoum,,
+gold_purchase_order_008,purchase_order,type_confusion,ORG,Oasis Dates Export,LOC,Export
+gold_purchase_order_008,purchase_order,missed,PRODUCT,Videojet 1280,,
+gold_purchase_order_008,purchase_order,type_confusion,REF,2026 - 0099,DATE,0099
+gold_purchase_order_008,purchase_order,spurious,,,PER,Oasis Dates
+gold_purchase_order_009,purchase_order,type_confusion,ORG,Al Rawda Furniture,PER,Al Rawda
+gold_purchase_order_009,purchase_order,type_confusion,ORG,Nile Consulting,PER,Nile Consulting
+gold_purchase_order_009,purchase_order,type_confusion,PRODUCT,Herman Miller Aeron,PER,Herman Miller
+gold_purchase_order_010,purchase_order,type_confusion,LOC,Ain Sokhna,PER,Ain Sokhna
+gold_purchase_order_010,purchase_order,type_confusion,ORG,Summit Energy,PER,Summit Energy
+gold_purchase_order_010,purchase_order,type_confusion,ORG,Gearbox Parts Company,PER,Gearbox Parts
+gold_purchase_order_011,purchase_order,type_confusion,LOC,Sharm El Sheikh,PER,El Sheikh
+gold_purchase_order_011,purchase_order,type_confusion,ORG,Coral Bay Resorts,PER,Coral Bay
+gold_purchase_order_012,purchase_order,missed,DATE,1 September 2026,,
+gold_purchase_order_012,purchase_order,type_confusion,ORG,Eastern Tobacco Packaging,PER,Eastern Tobacco
+gold_purchase_order_012,purchase_order,type_confusion,ORG,Mohawk Machinery,PER,Mohawk Machinery
+gold_purchase_order_012,purchase_order,type_confusion,REF,7 - 4471 - C,DATE,7 - 4471 - C
+gold_purchase_order_012,purchase_order,spurious,,,PER,Industrial Area
+gold_purchase_order_013,purchase_order,type_confusion,ORG,Greenline Landscaping,PER,Greenline Landscaping
+gold_purchase_order_013,purchase_order,type_confusion,ORG,Heliopolis Agri Machinery,PER,Heliopolis Agri
+gold_purchase_order_014,purchase_order,missed,DATE,17 June 2026,,
+gold_purchase_order_014,purchase_order,type_confusion,ORG,Zenith Pharmacies,PER,Buyer Zenith
+gold_purchase_order_014,purchase_order,type_confusion,ORG,MedLine Distribution,PER,MedLine Distribution
+gold_purchase_order_014,purchase_order,type_confusion,PRODUCT,Omron M3 Comfort,PER,Omron M3
+gold_purchase_order_015,purchase_order,type_confusion,ORG,Rapid Courier Services,PER,Rapid Courier
+gold_purchase_order_015,purchase_order,type_confusion,PRODUCT,Toyota Hiace,PER,Toyota Hiace
+gold_purchase_order_016,purchase_order,type_confusion,ORG,Atlas Hospitality,PER,Atlas Hospitality
+gold_purchase_order_016,purchase_order,type_confusion,ORG,Linen World,PER,Linen World
+gold_purchase_order_016,purchase_order,type_confusion,PRODUCT,Dunlopillo Royal Queen,PER,Royal Queen
+gold_purchase_order_016,purchase_order,missed,REF,PO-61230,,
+gold_purchase_order_017,purchase_order,type_confusion,ORG,Delta Insurance,PER,Delta Insurance
+gold_purchase_order_018,purchase_order,missed,DATE,1 September 2026,,
+gold_purchase_order_018,purchase_order,boundary,ORG,Mega Mart Egypt,ORG,Mart Egypt
+gold_purchase_order_018,purchase_order,boundary,ORG,Cold Chain Solutions,ORG,Chain Solutions
+gold_purchase_order_018,purchase_order,boundary,PRODUCT,Carrier Transicold Vector 8500,PRODUCT,x Carrier Transicold Vector 8500
+gold_purchase_order_019,purchase_order,type_confusion,ORG,Cairo Metro Operations,PER,Cairo Metro
+gold_purchase_order_019,purchase_order,missed,PRODUCT,Hikvision DS-2CD2143,,
+gold_purchase_order_020,purchase_order,type_confusion,ORG,Nubia Bank,PER,Nubia Bank
+gold_purchase_order_020,purchase_order,boundary,REF,2026 / FIN/090,REF,FIN/090
+gold_purchase_order_020,purchase_order,spurious,,,PRODUCT,Smart Village Building B14
+gold_email_001,email,boundary,DATE,14 December 2025,DATE,14 December 2025 instead of 10 December 2025
+gold_email_001,email,missed,DATE,10 December 2025,,
+gold_email_001,email,boundary,ORG,Delta Glass Group,ORG,Glass Group
+gold_email_001,email,boundary,PER,Mona Zaki,PER,Ms. Mona
+gold_email_002,email,missed,ORG,BrightCell Mobile,,
+gold_email_003,email,type_confusion,LOC,Nile Hotel,PER,Nile Hotel
+gold_email_004,email,type_confusion,LOC,Sharm El Sheikh,PER,El Sheikh
+gold_email_004,email,type_confusion,ORG,Coral Bay Resorts,PER,Bay Resorts
+gold_email_005,email,type_confusion,ORG,Medico Labs,PER,Medico Labs
+gold_email_006,email,type_confusion,ORG,Eastern Tobacco Packaging,PER,Eastern Tobacco
+gold_email_006,email,spurious,,,DATE,+962 79 555 0123
+gold_email_006,email,spurious,,,PER,Hi Lina
+gold_email_007,email,type_confusion,ORG,Lagos Trade Partners,PER,Lagos Trade
+gold_email_008,email,missed,PRODUCT,Makita DHP453,,
+gold_email_009,email,missed,LOC,London,,
+gold_email_009,email,type_confusion,ORG,Horizon Travel,PER,Horizon Travel
+gold_email_009,email,spurious,,,DATE,08:40
+gold_email_010,email,type_confusion,ORG,Red Sea Marine Parts,PER,Red Sea
+gold_email_010,email,type_confusion,PRODUCT,Bosch GBH 2 - 26,DATE,26
+gold_email_010,email,spurious,,,PER,Marine Parts
+gold_email_010,email,spurious,,,PRODUCT,Bosch GBH 2
+gold_email_011,email,type_confusion,ORG,Nordic Quality Auditors,PER,Nordic Quality
+gold_email_012,email,missed,DATE,1 June 2026,,
+gold_email_012,email,type_confusion,ORG,Cedar Software House,PER,Cedar Software
+gold_email_012,email,spurious,,,DATE,+962 78 555 0190
+gold_email_013,email,type_confusion,LOC,Smart Village,ORG,Smart Village
+gold_email_013,email,type_confusion,PER,Sherif Maher,PRODUCT,John Deere 5075E. Sherif Maher
+gold_email_014,email,type_confusion,LOC,Osaka,ORG,Osaka
+gold_email_014,email,type_confusion,ORG,Fuji Auto Parts,PER,Fuji Auto
+gold_email_014,email,boundary,PER,Ibrahim Nassar,PER,Mr. Ibrahim
+gold_email_014,email,type_confusion,PRODUCT,Toyota Hiace,PER,Toyota Hiace
+gold_email_015,email,missed,LOC,Rotterdam,,
+gold_email_015,email,type_confusion,ORG,Delta Construction,PER,Delta Construction
+gold_email_015,email,missed,PRODUCT,Caterpillar 320 GC,,
+gold_email_016,email,type_confusion,ORG,Nubia Bank,PER,Nubia Bank
+gold_email_016,email,boundary,REF,2026 / FIN/090,REF,FIN/090
+gold_email_017,email,type_confusion,LOC,Dusit Thani Hotel,PER,Dusit Thani
+gold_email_017,email,type_confusion,ORG,Alpine Events,PER,Alpine Events
+gold_email_018,email,missed,LOC,Jeddah,,
+gold_email_018,email,missed,ORG,Rosetta Cables,,
+gold_email_018,email,type_confusion,PRODUCT,Siemens S7 - 1200,ORG,Siemens S7
+gold_email_018,email,spurious,,,PER,Hello Laura
+gold_email_019,email,boundary,ORG,Ocean Pearl Trading,ORG,Pearl Trading
+gold_cv_001,cv,missed,LOC,Maadi,,
+gold_cv_001,cv,type_confusion,ORG,Pyramid Soft,PER,Pyramid Soft
+gold_cv_001,cv,type_confusion,ORG,Nile Pay,PER,Nile Pay
+gold_cv_002,cv,missed,LOC,Giza,,
+gold_cv_002,cv,type_confusion,ORG,Delta Pharma,PER,Delta Pharma
+gold_cv_002,cv,spurious,,,PER,Power BI
+gold_cv_003,cv,missed,DATE,2024,,
+gold_cv_003,cv,missed,DATE,2019,,
+gold_cv_003,cv,type_confusion,ORG,Nile Cotton Co,PER,Cotton Co
+gold_cv_004,cv,spurious,,,DATE,"Cisco , Networking , Linux"
+gold_cv_005,cv,missed,DATE,2017,,
+gold_cv_005,cv,type_confusion,ORG,Zahra Cosmetics,PER,Zahra Cosmetics
+gold_cv_005,cv,type_confusion,ORG,Pixel Agency,PER,Pixel Agency
+gold_cv_006,cv,boundary,DATE,2019,DATE,2019 - 2023
+gold_cv_006,cv,missed,DATE,2023,,
+gold_cv_006,cv,type_confusion,LOC,Nasr City,PER,Nasr City
+gold_cv_006,cv,type_confusion,ORG,Pyramid Soft,PER,Pyramid Soft
+gold_cv_006,cv,spurious,,,DATE,omar.fawzy@mail.example
+gold_cv_006,cv,spurious,,,PER,Spring Boot
+gold_cv_007,cv,boundary,DATE,2017,DATE,2017 - 2019
+gold_cv_007,cv,missed,DATE,2019,,
+gold_cv_007,cv,type_confusion,ORG,Nile Foods,PER,Nile Foods
+gold_cv_007,cv,spurious,,,PER,Human Resources
+gold_cv_008,cv,missed,ORG,Marina Developments,,
+gold_cv_008,cv,missed,ORG,Cairo Contracting,,
+gold_cv_009,cv,type_confusion,ORG,Suez Canal University,LOC,Suez
+gold_cv_009,cv,spurious,,,ORG,Canal University
+gold_cv_010,cv,boundary,DATE,2025,DATE,"2025 Cairo Electronics Store - Sales Representative , 2014"
+gold_cv_010,cv,missed,DATE,2014,,
+gold_cv_010,cv,missed,DATE,2019,,
+gold_cv_010,cv,boundary,DATE,2013,DATE,"2013 Negotiation , Excel , Communication"
+gold_cv_010,cv,missed,LOC,Riyadh,,
+gold_cv_010,cv,type_confusion,ORG,Gulf Appliances,PER,Gulf Appliances
+gold_cv_010,cv,missed,ORG,Cairo Electronics Store,,
+gold_cv_011,cv,boundary,ORG,Upper Egypt Bank,ORG,Upper Egypt
+gold_cv_012,cv,missed,LOC,Giza,,
+gold_cv_012,cv,type_confusion,ORG,Pixel Agency,PER,Pixel Agency
+gold_cv_012,cv,type_confusion,ORG,Studio Nile,PER,Studio Nile
+gold_cv_012,cv,spurious,,,DATE,"Photoshop , Illustrator , Figma"
+gold_cv_012,cv,spurious,,,PER,Graphic Designer
+gold_cv_012,cv,spurious,,,PER,Junior Designer
+gold_cv_012,cv,spurious,,,PER,Applied Arts
+gold_cv_013,cv,missed,DATE,2015,,
+gold_cv_013,cv,missed,DATE,2022,,
+gold_cv_013,cv,boundary,DATE,2014,DATE,"Bachelor of Pharmacy , Minya University , 2014"
+gold_cv_013,cv,missed,LOC,Minya,,
+gold_cv_013,cv,type_confusion,ORG,El Shifa Pharmacies,PER,El Shifa
+gold_cv_013,cv,missed,ORG,Minya University,,
+gold_cv_014,cv,boundary,DATE,2016,DATE,"University of Manchester , 2016"
+gold_cv_014,cv,missed,LOC,London,,
+gold_cv_014,cv,missed,ORG,Brightwave Analytics,,
+gold_cv_014,cv,type_confusion,ORG,Thames Bank,PER,Thames Bank
+gold_cv_014,cv,missed,ORG,University of Manchester,,
+gold_cv_015,cv,type_confusion,ORG,Suez Canal Power,LOC,Suez
+gold_cv_015,cv,boundary,ORG,Delta Electric Contracting,ORG,Delta Electric
+gold_cv_015,cv,type_confusion,ORG,Port Said Technical School,LOC,Port Said
+gold_cv_015,cv,spurious,,,PER,Canal Power
+gold_cv_015,cv,spurious,,,PER,Technical School
+gold_cv_016,cv,missed,LOC,Zagazig,,
+gold_cv_016,cv,type_confusion,ORG,Al Sharqia Dairy,PER,Al Sharqia
+gold_cv_016,cv,spurious,,,PER,BCom Accounting
+gold_cv_017,cv,missed,DATE,2018,,
+gold_cv_017,cv,missed,LOC,Casablanca,,
+gold_cv_018,cv,boundary,DATE,2018,DATE,"2018 Networking , Cisco , Linux"
+gold_cv_018,cv,type_confusion,LOC,Alexandria,PER,Alexandria Phone
+gold_cv_019,cv,type_confusion,ORG,Smile Care Clinic,PER,Care Clinic
+gold_cv_019,cv,spurious,,,PER,Dental Surgery
+gold_cv_020,cv,boundary,DATE,2015,DATE,Supervisor - 2015 - 2021
+gold_cv_020,cv,missed,DATE,2021,,
+gold_cv_020,cv,boundary,DATE,2014,DATE,"2014 Supply Chain , Excel , Negotiation"
+gold_cv_020,cv,type_confusion,ORG,Arab Academy for Science and Technology,PER,Arab Academy

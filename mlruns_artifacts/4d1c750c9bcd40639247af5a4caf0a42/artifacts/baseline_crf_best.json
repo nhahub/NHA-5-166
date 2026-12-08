@@ -1,0 +1,154 @@
+{
+  "best_c1": 0.1,
+  "best_c2": 0.2,
+  "val": {
+    "overall": {
+      "precision": 0.9809,
+      "recall": 0.9672,
+      "f1": 0.974,
+      "tp": 3652,
+      "fp": 71,
+      "fn": 124
+    },
+    "per_entity": {
+      "DATE": {
+        "precision": 0.9961,
+        "recall": 0.9752,
+        "f1": 0.9855,
+        "tp": 1023,
+        "fp": 4,
+        "fn": 26
+      },
+      "LOC": {
+        "precision": 0.9835,
+        "recall": 0.8968,
+        "f1": 0.9381,
+        "tp": 417,
+        "fp": 7,
+        "fn": 48
+      },
+      "ORG": {
+        "precision": 0.9585,
+        "recall": 0.9563,
+        "f1": 0.9574,
+        "tp": 831,
+        "fp": 36,
+        "fn": 38
+      },
+      "PER": {
+        "precision": 0.9645,
+        "recall": 0.9827,
+        "f1": 0.9735,
+        "tp": 624,
+        "fp": 23,
+        "fn": 11
+      },
+      "PRODUCT": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 434,
+        "fp": 0,
+        "fn": 0
+      },
+      "REF": {
+        "precision": 0.9969,
+        "recall": 0.9969,
+        "f1": 0.9969,
+        "tp": 323,
+        "fp": 1,
+        "fn": 1
+      }
+    }
+  },
+  "test": {
+    "overall": {
+      "precision": 0.7129,
+      "recall": 0.6822,
+      "f1": 0.6972,
+      "tp": 380,
+      "fp": 153,
+      "fn": 177
+    },
+    "per_entity": {
+      "DATE": {
+        "precision": 0.9346,
+        "recall": 0.9597,
+        "f1": 0.947,
+        "tp": 143,
+        "fp": 10,
+        "fn": 6
+      },
+      "LOC": {
+        "precision": 0.8519,
+        "recall": 0.5476,
+        "f1": 0.6667,
+        "tp": 46,
+        "fp": 8,
+        "fn": 38
+      },
+      "ORG": {
+        "precision": 0.5614,
+        "recall": 0.2462,
+        "f1": 0.3422,
+        "tp": 32,
+        "fp": 25,
+        "fn": 98
+      },
+      "PER": {
+        "precision": 0.4712,
+        "recall": 1.0,
+        "f1": 0.6406,
+        "tp": 90,
+        "fp": 101,
+        "fn": 0
+      },
+      "PRODUCT": {
+        "precision": 0.8077,
+        "recall": 0.4667,
+        "f1": 0.5915,
+        "tp": 21,
+        "fp": 5,
+        "fn": 24
+      },
+      "REF": {
+        "precision": 0.9231,
+        "recall": 0.8136,
+        "f1": 0.8649,
+        "tp": 48,
+        "fp": 4,
+        "fn": 11
+      }
+    }
+  },
+  "search_history": [
+    {
+      "c1": 0.05,
+      "c2": 0.05,
+      "val_precision": 0.98,
+      "val_recall": 0.9619,
+      "val_f1": 0.9709
+    },
+    {
+      "c1": 0.1,
+      "c2": 0.1,
+      "val_precision": 0.9782,
+      "val_recall": 0.9642,
+      "val_f1": 0.9712
+    },
+    {
+      "c1": 0.2,
+      "c2": 0.1,
+      "val_precision": 0.9712,
+      "val_recall": 0.9542,
+      "val_f1": 0.9626
+    },
+    {
+      "c1": 0.1,
+      "c2": 0.2,
+      "val_precision": 0.9809,
+      "val_recall": 0.9672,
+      "val_f1": 0.974
+    }
+  ]
+}

@@ -1,0 +1,1661 @@
+model,doc_id,doc_type,category,gold_label,gold_text,pred_label,pred_text
+rules,gold_invoice_001,invoice,boundary,DATE,3 Nov 2025,DATE,2025
+rules,gold_invoice_001,invoice,boundary,DATE,3 December 2025,DATE,2025
+rules,gold_invoice_001,invoice,missed,LOC,Tenth of Ramadan City,,
+rules,gold_invoice_001,invoice,missed,ORG,Nile Delta Packaging LLC,,
+rules,gold_invoice_001,invoice,missed,ORG,Al Amal Medical Supplies,,
+rules,gold_invoice_001,invoice,missed,PER,Rania Gaber,,
+rules,gold_invoice_001,invoice,missed,PRODUCT,Brother HL - L2350DW,,
+rules,gold_invoice_001,invoice,missed,PRODUCT,Epson EcoTank L3250,,
+rules,gold_invoice_001,invoice,missed,REF,SI/24/00917,,
+spacy,gold_invoice_001,invoice,missed,DATE,3 Nov 2025,,
+spacy,gold_invoice_001,invoice,missed,LOC,Tenth of Ramadan City,,
+spacy,gold_invoice_001,invoice,boundary,ORG,Nile Delta Packaging LLC,ORG,Nile Delta
+spacy,gold_invoice_001,invoice,type_confusion,ORG,Al Amal Medical Supplies,PER,Al Amal Medical Supplies Attention
+spacy,gold_invoice_001,invoice,boundary,PER,Rania Gaber,PER,Rania Gaber 1
+spacy,gold_invoice_001,invoice,missed,PRODUCT,Brother HL - L2350DW,,
+spacy,gold_invoice_001,invoice,type_confusion,PRODUCT,Epson EcoTank L3250,ORG,Epson EcoTank
+spacy,gold_invoice_001,invoice,missed,REF,SI/24/00917,,
+spacy,gold_invoice_001,invoice,spurious,,,ORG,LLC Plot
+spacy,gold_invoice_001,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_001,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_001,invoice,spurious,,,ORG,EGP Total
+spacy,gold_invoice_001,invoice,spurious,,,ORG,EGP Please
+crf,gold_invoice_001,invoice,type_confusion,LOC,Tenth of Ramadan City,PER,Ramadan City
+crf,gold_invoice_001,invoice,boundary,ORG,Nile Delta Packaging LLC,ORG,Packaging LLC
+crf,gold_invoice_001,invoice,type_confusion,ORG,Al Amal Medical Supplies,PER,Al Amal
+crf,gold_invoice_001,invoice,boundary,PRODUCT,Brother HL - L2350DW,PRODUCT,X Brother HL
+crf,gold_invoice_001,invoice,boundary,PRODUCT,Epson EcoTank L3250,PRODUCT,X Epson EcoTank L3250
+crf,gold_invoice_001,invoice,spurious,,,PER,Nile Delta
+zero_shot,gold_invoice_001,invoice,boundary,LOC,Tenth of Ramadan City,LOC,"Plot 14 , Tenth of Ramadan City"
+zero_shot,gold_invoice_001,invoice,missed,PRODUCT,Epson EcoTank L3250,,
+comprehend,gold_invoice_001,invoice,boundary,LOC,Tenth of Ramadan City,LOC,"Plot 14 , Tenth of Ramadan City"
+comprehend,gold_invoice_001,invoice,type_confusion,PRODUCT,Brother HL - L2350DW,ORG,Brother
+comprehend,gold_invoice_001,invoice,type_confusion,PRODUCT,Epson EcoTank L3250,ORG,Epson
+comprehend,gold_invoice_001,invoice,missed,REF,SI/24/00917,,
+comprehend,gold_invoice_001,invoice,spurious,,,PRODUCT,HL - L2350DW
+comprehend,gold_invoice_001,invoice,spurious,,,PRODUCT,EcoTank
+comprehend,gold_invoice_001,invoice,spurious,,,PRODUCT,L3250 ink
+rules,gold_invoice_002,invoice,boundary,DATE,14 January 2026,DATE,2026
+rules,gold_invoice_002,invoice,missed,LOC,Fayoum,,
+rules,gold_invoice_002,invoice,missed,ORG,Sahara Office Solutions,,
+rules,gold_invoice_002,invoice,missed,ORG,Horus Dental Clinic,,
+rules,gold_invoice_002,invoice,missed,PRODUCT,Xerox B230,,
+spacy,gold_invoice_002,invoice,missed,DATE,14 January 2026,,
+spacy,gold_invoice_002,invoice,missed,ORG,Horus Dental Clinic,,
+spacy,gold_invoice_002,invoice,type_confusion,PRODUCT,Xerox B230,ORG,Xerox
+spacy,gold_invoice_002,invoice,spurious,,,DATE,30 days
+spacy,gold_invoice_002,invoice,spurious,,,ORG,Invoice
+spacy,gold_invoice_002,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_002,invoice,spurious,,,PRODUCT,B230
+crf,gold_invoice_002,invoice,type_confusion,LOC,Fayoum,PER,Fayoum To
+crf,gold_invoice_002,invoice,boundary,ORG,Sahara Office Solutions,ORG,Office Solutions
+crf,gold_invoice_002,invoice,type_confusion,ORG,Horus Dental Clinic,PRODUCT,Horus Dental Clinic 2 X Xerox B230
+crf,gold_invoice_002,invoice,missed,PRODUCT,Xerox B230,,
+zero_shot,gold_invoice_002,invoice,boundary,PRODUCT,Xerox B230,PRODUCT,2 X Xerox B230 printers
+comprehend,gold_invoice_002,invoice,type_confusion,LOC,Fayoum,PER,Fayoum
+comprehend,gold_invoice_002,invoice,boundary,ORG,Horus Dental Clinic,ORG,Horus Dental Clinic 2
+comprehend,gold_invoice_002,invoice,type_confusion,PRODUCT,Xerox B230,ORG,Xerox
+comprehend,gold_invoice_002,invoice,spurious,,,PRODUCT,X
+comprehend,gold_invoice_002,invoice,spurious,,,PRODUCT,B230
+rules,gold_invoice_003,invoice,boundary,DATE,2 February 2026,DATE,2026
+rules,gold_invoice_003,invoice,missed,ORG,Delta Barcode Systems,,
+rules,gold_invoice_003,invoice,missed,PER,Walid Shehata,,
+rules,gold_invoice_003,invoice,missed,PER,Marwa Nabil,,
+rules,gold_invoice_003,invoice,missed,PRODUCT,Zebra ZT411,,
+rules,gold_invoice_003,invoice,missed,REF,2026/0113,,
+spacy,gold_invoice_003,invoice,boundary,PER,Walid Shehata,PER,Dear Walid Shehata
+spacy,gold_invoice_003,invoice,type_confusion,PRODUCT,Zebra ZT411,ORG,Zebra ZT411
+spacy,gold_invoice_003,invoice,missed,REF,2026/0113,,
+spacy,gold_invoice_003,invoice,spurious,,,ORG,Beni Suef
+crf,gold_invoice_003,invoice,boundary,ORG,Delta Barcode Systems,ORG,Barcode Systems
+crf,gold_invoice_003,invoice,missed,REF,2026/0113,,
+crf,gold_invoice_003,invoice,spurious,,,PER,Beni Suef
+zero_shot,gold_invoice_003,invoice,missed,REF,2026/0113,,
+zero_shot,gold_invoice_003,invoice,spurious,,,LOC,Beni Suef warehouse
+comprehend,gold_invoice_003,invoice,type_confusion,PRODUCT,Zebra ZT411,ORG,Zebra
+comprehend,gold_invoice_003,invoice,missed,REF,2026/0113,,
+comprehend,gold_invoice_003,invoice,spurious,,,ORG,Beni Suef
+comprehend,gold_invoice_003,invoice,spurious,,,PRODUCT,ZT411
+rules,gold_invoice_004,invoice,boundary,DATE,2026 - 02 - 09,DATE,2026
+rules,gold_invoice_004,invoice,boundary,DATE,2026 - 03 - 11,DATE,2026
+rules,gold_invoice_004,invoice,missed,LOC,Hurghada,,
+rules,gold_invoice_004,invoice,missed,ORG,Red Sea Marine Parts,,
+rules,gold_invoice_004,invoice,missed,ORG,Aqua Blue Diving Centre,,
+rules,gold_invoice_004,invoice,missed,PER,Tamer Wahba,,
+rules,gold_invoice_004,invoice,missed,PRODUCT,Bosch GBH 2 - 26,,
+rules,gold_invoice_004,invoice,missed,REF,CI-5530 - B,,
+spacy,gold_invoice_004,invoice,missed,DATE,2026 - 02 - 09,,
+spacy,gold_invoice_004,invoice,missed,DATE,2026 - 03 - 11,,
+spacy,gold_invoice_004,invoice,missed,LOC,Hurghada,,
+spacy,gold_invoice_004,invoice,boundary,ORG,Aqua Blue Diving Centre,ORG,Aqua Blue Diving Centre Contact
+spacy,gold_invoice_004,invoice,missed,PER,Tamer Wahba,,
+spacy,gold_invoice_004,invoice,type_confusion,PRODUCT,Bosch GBH 2 - 26,ORG,Bosch GBH 2 - 26
+spacy,gold_invoice_004,invoice,missed,REF,CI-5530 - B,,
+spacy,gold_invoice_004,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_004,invoice,spurious,,,ORG,EGP Grand
+spacy,gold_invoice_004,invoice,spurious,,,ORG,EGP
+crf,gold_invoice_004,invoice,type_confusion,ORG,Red Sea Marine Parts,PER,Red Sea
+crf,gold_invoice_004,invoice,type_confusion,ORG,Aqua Blue Diving Centre,PER,Aqua Blue
+crf,gold_invoice_004,invoice,boundary,PRODUCT,Bosch GBH 2 - 26,PRODUCT,X Bosch GBH 2
+crf,gold_invoice_004,invoice,spurious,,,PER,Marine Parts
+crf,gold_invoice_004,invoice,spurious,,,PER,Diving Centre
+zero_shot,gold_invoice_004,invoice,missed,PRODUCT,Bosch GBH 2 - 26,,
+comprehend,gold_invoice_004,invoice,type_confusion,PRODUCT,Bosch GBH 2 - 26,ORG,Bosch
+comprehend,gold_invoice_004,invoice,missed,REF,CI-5530 - B,,
+rules,gold_invoice_005,invoice,boundary,DATE,5 March 2026,DATE,2026
+rules,gold_invoice_005,invoice,missed,LOC,Tanta,,
+rules,gold_invoice_005,invoice,missed,ORG,Tanta Textile Mills,,
+rules,gold_invoice_005,invoice,missed,ORG,Cotton Line Garments,,
+rules,gold_invoice_005,invoice,missed,PER,Hala Kamel,,
+rules,gold_invoice_005,invoice,missed,REF,TX-90112,,
+spacy,gold_invoice_005,invoice,missed,DATE,5 March 2026,,
+spacy,gold_invoice_005,invoice,boundary,ORG,Cotton Line Garments,ORG,Cotton Line
+spacy,gold_invoice_005,invoice,missed,REF,TX-90112,,
+crf,gold_invoice_005,invoice,type_confusion,ORG,Tanta Textile Mills,PER,Tanta Textile
+crf,gold_invoice_005,invoice,type_confusion,ORG,Cotton Line Garments,PER,Cotton Line
+zero_shot,gold_invoice_005,invoice,type_confusion,ORG,Tanta Textile Mills,LOC,Tanta
+zero_shot,gold_invoice_005,invoice,missed,ORG,Cotton Line Garments,,
+comprehend,gold_invoice_005,invoice,type_confusion,LOC,Tanta,ORG,Tanta
+comprehend,gold_invoice_005,invoice,missed,ORG,Cotton Line Garments,,
+comprehend,gold_invoice_005,invoice,missed,REF,TX-90112,,
+rules,gold_invoice_006,invoice,boundary,DATE,17 March 2026,DATE,2026
+rules,gold_invoice_006,invoice,boundary,DATE,16 April 2026,DATE,2026
+rules,gold_invoice_006,invoice,missed,LOC,Minya,,
+rules,gold_invoice_006,invoice,missed,ORG,Alpine Cooling Systems,,
+rules,gold_invoice_006,invoice,missed,ORG,Beni Hassan Hospital,,
+rules,gold_invoice_006,invoice,missed,PRODUCT,Carrier 42QHC,,
+rules,gold_invoice_006,invoice,missed,REF,A-2026 - 0457,,
+spacy,gold_invoice_006,invoice,missed,DATE,17 March 2026,,
+spacy,gold_invoice_006,invoice,missed,DATE,16 April 2026,,
+spacy,gold_invoice_006,invoice,missed,LOC,Minya,,
+spacy,gold_invoice_006,invoice,boundary,ORG,Alpine Cooling Systems,ORG,Alpine Cooling Systems Customer
+spacy,gold_invoice_006,invoice,missed,ORG,Beni Hassan Hospital,,
+spacy,gold_invoice_006,invoice,missed,PRODUCT,Carrier 42QHC,,
+spacy,gold_invoice_006,invoice,type_confusion,REF,A-2026 - 0457,ORG,A-2026 - 0457 Issue
+spacy,gold_invoice_006,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_006,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_006,invoice,spurious,,,ORG,EGP
+crf,gold_invoice_006,invoice,boundary,ORG,Alpine Cooling Systems,ORG,Cooling Systems
+crf,gold_invoice_006,invoice,type_confusion,ORG,Beni Hassan Hospital,PER,Beni Hassan
+crf,gold_invoice_006,invoice,boundary,PRODUCT,Carrier 42QHC,PRODUCT,X Carrier 42QHC
+zero_shot,gold_invoice_006,invoice,boundary,PRODUCT,Carrier 42QHC,PRODUCT,2 X Carrier 42QHC air conditioner
+zero_shot,gold_invoice_006,invoice,spurious,,,ORG,Supplier
+comprehend,gold_invoice_006,invoice,boundary,PRODUCT,Carrier 42QHC,PRODUCT,Carrier
+comprehend,gold_invoice_006,invoice,missed,REF,A-2026 - 0457,,
+comprehend,gold_invoice_006,invoice,spurious,,,PRODUCT,42QHC
+rules,gold_invoice_007,invoice,boundary,DATE,1 April 2026,DATE,2026
+rules,gold_invoice_007,invoice,missed,LOC,Sheikh Zayed City,,
+rules,gold_invoice_007,invoice,missed,ORG,Guardian Security Egypt,,
+rules,gold_invoice_007,invoice,missed,PER,Samir Atef,,
+rules,gold_invoice_007,invoice,missed,PRODUCT,Dahua IPC - HFW2431,,
+rules,gold_invoice_007,invoice,missed,REF,INV/26/3381,,
+spacy,gold_invoice_007,invoice,type_confusion,LOC,Sheikh Zayed City,PER,Zayed City
+spacy,gold_invoice_007,invoice,type_confusion,ORG,Guardian Security Egypt,LOC,Egypt
+spacy,gold_invoice_007,invoice,type_confusion,PRODUCT,Dahua IPC - HFW2431,PER,Dahua IPC
+spacy,gold_invoice_007,invoice,missed,REF,INV/26/3381,,
+spacy,gold_invoice_007,invoice,spurious,,,ORG,Guardian Security
+crf,gold_invoice_007,invoice,type_confusion,LOC,Sheikh Zayed City,PER,Sheikh Zayed
+crf,gold_invoice_007,invoice,boundary,ORG,Guardian Security Egypt,ORG,Security Egypt
+crf,gold_invoice_007,invoice,boundary,PRODUCT,Dahua IPC - HFW2431,PRODUCT,Dahua IPC
+zero_shot,gold_invoice_007,invoice,boundary,PRODUCT,Dahua IPC - HFW2431,PRODUCT,Dahua IPC - HFW2431 cameras
+comprehend,gold_invoice_007,invoice,type_confusion,PRODUCT,Dahua IPC - HFW2431,ORG,Dahua
+comprehend,gold_invoice_007,invoice,missed,REF,INV/26/3381,,
+comprehend,gold_invoice_007,invoice,spurious,,,PRODUCT,IPC - HFW2431
+rules,gold_invoice_008,invoice,boundary,DATE,30 April 2026,DATE,2026
+rules,gold_invoice_008,invoice,missed,LOC,Port Said,,
+rules,gold_invoice_008,invoice,missed,ORG,Pearl Logistics,,
+rules,gold_invoice_008,invoice,missed,PER,Nermine Habib,,
+rules,gold_invoice_008,invoice,missed,REF,PL-7782,,
+spacy,gold_invoice_008,invoice,missed,DATE,30 April 2026,,
+spacy,gold_invoice_008,invoice,missed,REF,PL-7782,,
+spacy,gold_invoice_008,invoice,spurious,,,ORG,EGP
+comprehend,gold_invoice_008,invoice,missed,REF,PL-7782,,
+rules,gold_invoice_009,invoice,boundary,DATE,1 May 2026,DATE,2026
+rules,gold_invoice_009,invoice,boundary,DATE,31 May 2026,DATE,2026
+rules,gold_invoice_009,invoice,missed,LOC,Amman,,
+rules,gold_invoice_009,invoice,missed,ORG,Cedar Software House,,
+rules,gold_invoice_009,invoice,missed,ORG,Levant Retail Group,,
+rules,gold_invoice_009,invoice,missed,PER,Nadia Sharaf,,
+rules,gold_invoice_009,invoice,missed,REF,CSH-1204,,
+spacy,gold_invoice_009,invoice,missed,DATE,1 May 2026,,
+spacy,gold_invoice_009,invoice,missed,DATE,31 May 2026,,
+spacy,gold_invoice_009,invoice,type_confusion,LOC,Amman,ORG,Amman Invoice
+spacy,gold_invoice_009,invoice,missed,ORG,Cedar Software House,,
+spacy,gold_invoice_009,invoice,boundary,ORG,Levant Retail Group,ORG,Levant Retail Group Period
+spacy,gold_invoice_009,invoice,missed,REF,CSH-1204,,
+crf,gold_invoice_009,invoice,type_confusion,ORG,Cedar Software House,PER,Software House
+comprehend,gold_invoice_009,invoice,type_confusion,LOC,Amman,PER,Amman
+comprehend,gold_invoice_009,invoice,missed,REF,CSH-1204,,
+rules,gold_invoice_010,invoice,boundary,DATE,12 June 2026,DATE,2026
+rules,gold_invoice_010,invoice,boundary,DATE,12 July 2026,DATE,2026
+rules,gold_invoice_010,invoice,missed,LOC,Damietta,,
+rules,gold_invoice_010,invoice,missed,ORG,Mediterranean Fresh Foods,,
+rules,gold_invoice_010,invoice,missed,ORG,Seaside Hotels,,
+rules,gold_invoice_010,invoice,missed,REF,MF-3340,,
+spacy,gold_invoice_010,invoice,missed,DATE,12 June 2026,,
+spacy,gold_invoice_010,invoice,type_confusion,LOC,Damietta,ORG,Mediterranean Fresh Foods - Damietta
+spacy,gold_invoice_010,invoice,missed,ORG,Mediterranean Fresh Foods,,
+spacy,gold_invoice_010,invoice,missed,ORG,Seaside Hotels,,
+spacy,gold_invoice_010,invoice,missed,REF,MF-3340,,
+spacy,gold_invoice_010,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_010,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_010,invoice,spurious,,,ORG,EGP
+crf,gold_invoice_010,invoice,missed,LOC,Damietta,,
+crf,gold_invoice_010,invoice,type_confusion,ORG,Mediterranean Fresh Foods,PER,Fresh Foods
+crf,gold_invoice_010,invoice,type_confusion,ORG,Seaside Hotels,PER,Seaside Hotels
+comprehend,gold_invoice_010,invoice,type_confusion,LOC,Damietta,ORG,Damietta
+comprehend,gold_invoice_010,invoice,type_confusion,REF,MF-3340,PRODUCT,MF-3340
+comprehend,gold_invoice_010,invoice,spurious,,,DATE,before
+comprehend,gold_invoice_010,invoice,spurious,,,PRODUCT,Invoice
+rules,gold_invoice_011,invoice,boundary,DATE,20 June 2026,DATE,2026
+rules,gold_invoice_011,invoice,missed,LOC,Zagazig,,
+rules,gold_invoice_011,invoice,missed,ORG,Greenfield Agro,,
+rules,gold_invoice_011,invoice,missed,PER,Adel Moussa,,
+rules,gold_invoice_011,invoice,missed,PRODUCT,Kubota L3408,,
+spacy,gold_invoice_011,invoice,type_confusion,ORG,Greenfield Agro,PER,Greenfield Agro
+spacy,gold_invoice_011,invoice,type_confusion,PRODUCT,Kubota L3408,ORG,Kubota
+crf,gold_invoice_011,invoice,missed,LOC,Zagazig,,
+crf,gold_invoice_011,invoice,type_confusion,ORG,Greenfield Agro,PER,Greenfield Agro
+comprehend,gold_invoice_011,invoice,type_confusion,PRODUCT,Kubota L3408,ORG,Kubota
+comprehend,gold_invoice_011,invoice,spurious,,,PRODUCT,L3408
+rules,gold_invoice_012,invoice,boundary,DATE,3 July 2026,DATE,2026
+rules,gold_invoice_012,invoice,boundary,DATE,2 August 2026,DATE,2026
+rules,gold_invoice_012,invoice,missed,LOC,Alexandria,,
+rules,gold_invoice_012,invoice,missed,ORG,Anchor Marine Services,,
+rules,gold_invoice_012,invoice,missed,ORG,Delta Shipping Agency,,
+rules,gold_invoice_012,invoice,missed,PER,Emily Carter,,
+rules,gold_invoice_012,invoice,missed,PRODUCT,Garmin GPSMAP 923,,
+rules,gold_invoice_012,invoice,missed,PRODUCT,Icom IC - M330,,
+rules,gold_invoice_012,invoice,missed,REF,B-5521,,
+spacy,gold_invoice_012,invoice,missed,DATE,3 July 2026,,
+spacy,gold_invoice_012,invoice,missed,DATE,2 August 2026,,
+spacy,gold_invoice_012,invoice,type_confusion,LOC,Alexandria,PER,Alexandria Bill
+spacy,gold_invoice_012,invoice,boundary,ORG,Delta Shipping Agency,ORG,Delta Shipping Agency Attn
+spacy,gold_invoice_012,invoice,boundary,PER,Emily Carter,PER,Emily Carter Line
+spacy,gold_invoice_012,invoice,type_confusion,PRODUCT,Garmin GPSMAP 923,ORG,Garmin GPSMAP
+spacy,gold_invoice_012,invoice,type_confusion,PRODUCT,Icom IC - M330,ORG,Icom
+spacy,gold_invoice_012,invoice,missed,REF,B-5521,,
+spacy,gold_invoice_012,invoice,spurious,,,ORG,EGP Line
+spacy,gold_invoice_012,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_012,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_012,invoice,spurious,,,PER,"IC - M330 - 9,750"
+crf,gold_invoice_012,invoice,type_confusion,ORG,Anchor Marine Services,PER,Anchor Marine
+crf,gold_invoice_012,invoice,type_confusion,ORG,Delta Shipping Agency,PER,Delta Shipping
+crf,gold_invoice_012,invoice,boundary,PRODUCT,Garmin GPSMAP 923,PRODUCT,X Garmin GPSMAP 923
+crf,gold_invoice_012,invoice,boundary,PRODUCT,Icom IC - M330,PRODUCT,X Icom IC - M330
+crf,gold_invoice_012,invoice,spurious,,,LOC,Line
+zero_shot,gold_invoice_012,invoice,missed,PRODUCT,Garmin GPSMAP 923,,
+zero_shot,gold_invoice_012,invoice,missed,PRODUCT,Icom IC - M330,,
+zero_shot,gold_invoice_012,invoice,missed,REF,B-5521,,
+comprehend,gold_invoice_012,invoice,boundary,ORG,Anchor Marine Services,ORG,"Anchor Marine Services ,"
+comprehend,gold_invoice_012,invoice,type_confusion,PRODUCT,Garmin GPSMAP 923,ORG,Garmin
+comprehend,gold_invoice_012,invoice,type_confusion,PRODUCT,Icom IC - M330,ORG,Icom
+comprehend,gold_invoice_012,invoice,missed,REF,B-5521,,
+comprehend,gold_invoice_012,invoice,spurious,,,PRODUCT,GPSMAP
+comprehend,gold_invoice_012,invoice,spurious,,,PRODUCT,IC
+rules,gold_invoice_013,invoice,boundary,DATE,8 July 2026,DATE,2026
+rules,gold_invoice_013,invoice,missed,LOC,Heliopolis,,
+rules,gold_invoice_013,invoice,missed,ORG,Lotus Print House,,
+rules,gold_invoice_013,invoice,missed,ORG,Al Noor Publishing,,
+rules,gold_invoice_013,invoice,missed,PRODUCT,Heidelberg SM 74,,
+rules,gold_invoice_013,invoice,missed,REF,LPH/0988,,
+spacy,gold_invoice_013,invoice,type_confusion,LOC,Heliopolis,ORG,Heliopolis Job
+spacy,gold_invoice_013,invoice,type_confusion,PRODUCT,Heidelberg SM 74,ORG,Heidelberg
+spacy,gold_invoice_013,invoice,missed,REF,LPH/0988,,
+crf,gold_invoice_013,invoice,missed,LOC,Heliopolis,,
+crf,gold_invoice_013,invoice,type_confusion,ORG,Lotus Print House,PER,Lotus Print
+crf,gold_invoice_013,invoice,type_confusion,ORG,Al Noor Publishing,PER,Al Noor
+crf,gold_invoice_013,invoice,spurious,,,DATE,"5,000"
+zero_shot,gold_invoice_013,invoice,missed,PRODUCT,Heidelberg SM 74,,
+zero_shot,gold_invoice_013,invoice,spurious,,,PER,Customer
+comprehend,gold_invoice_013,invoice,type_confusion,PRODUCT,Heidelberg SM 74,LOC,Heidelberg
+comprehend,gold_invoice_013,invoice,missed,REF,LPH/0988,,
+comprehend,gold_invoice_013,invoice,spurious,,,PRODUCT,SM 74 press
+rules,gold_invoice_014,invoice,boundary,DATE,15 August 2026,DATE,2026
+rules,gold_invoice_014,invoice,missed,ORG,Cairo Mac Store,,
+rules,gold_invoice_014,invoice,missed,PER,Yara Fouad,,
+rules,gold_invoice_014,invoice,missed,PRODUCT,Apple MacBook Air M2,,
+rules,gold_invoice_014,invoice,missed,REF,SO-1432,,
+spacy,gold_invoice_014,invoice,missed,DATE,15 August 2026,,
+spacy,gold_invoice_014,invoice,missed,ORG,Cairo Mac Store,,
+spacy,gold_invoice_014,invoice,boundary,PER,Yara Fouad,PER,Dear Yara Fouad
+spacy,gold_invoice_014,invoice,missed,PRODUCT,Apple MacBook Air M2,,
+spacy,gold_invoice_014,invoice,missed,REF,SO-1432,,
+spacy,gold_invoice_014,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_014,invoice,spurious,,,ORG,EGP
+crf,gold_invoice_014,invoice,type_confusion,ORG,Cairo Mac Store,PER,Mac Store
+crf,gold_invoice_014,invoice,boundary,PRODUCT,Apple MacBook Air M2,PRODUCT,X Apple MacBook Air M2
+zero_shot,gold_invoice_014,invoice,type_confusion,ORG,Cairo Mac Store,LOC,Cairo Mac Store
+zero_shot,gold_invoice_014,invoice,type_confusion,PRODUCT,Apple MacBook Air M2,ORG,Apple
+zero_shot,gold_invoice_014,invoice,spurious,,,REF,"Total 384,000 EGP"
+comprehend,gold_invoice_014,invoice,type_confusion,PRODUCT,Apple MacBook Air M2,ORG,Apple
+comprehend,gold_invoice_014,invoice,missed,REF,SO-1432,,
+comprehend,gold_invoice_014,invoice,spurious,,,PRODUCT,X
+comprehend,gold_invoice_014,invoice,spurious,,,PRODUCT,MacBook Air M2
+rules,gold_invoice_015,invoice,boundary,DATE,22 August 2026,DATE,2026
+rules,gold_invoice_015,invoice,missed,LOC,Luxor,,
+rules,gold_invoice_015,invoice,missed,ORG,Karnak Stationery,,
+rules,gold_invoice_015,invoice,missed,REF,26 - 0771,,
+spacy,gold_invoice_015,invoice,missed,DATE,22 August 2026,,
+spacy,gold_invoice_015,invoice,type_confusion,LOC,Luxor,PER,Luxor
+spacy,gold_invoice_015,invoice,boundary,ORG,Karnak Stationery,ORG,Karnak Stationery Date
+spacy,gold_invoice_015,invoice,missed,REF,26 - 0771,,
+spacy,gold_invoice_015,invoice,spurious,,,ORG,INV
+crf,gold_invoice_015,invoice,type_confusion,ORG,Karnak Stationery,PER,Karnak Stationery
+crf,gold_invoice_015,invoice,missed,REF,26 - 0771,,
+zero_shot,gold_invoice_015,invoice,type_confusion,ORG,Karnak Stationery,LOC,Karnak
+zero_shot,gold_invoice_015,invoice,missed,REF,26 - 0771,,
+zero_shot,gold_invoice_015,invoice,spurious,,,ORG,Vendor
+zero_shot,gold_invoice_015,invoice,spurious,,,ORG,Stationery
+comprehend,gold_invoice_015,invoice,type_confusion,LOC,Luxor,ORG,Luxor
+comprehend,gold_invoice_015,invoice,boundary,ORG,Karnak Stationery,ORG,Karnak
+comprehend,gold_invoice_015,invoice,missed,REF,26 - 0771,,
+rules,gold_invoice_016,invoice,boundary,DATE,1 September 2026,DATE,2026
+rules,gold_invoice_016,invoice,boundary,DATE,1 October 2026,DATE,2026
+rules,gold_invoice_016,invoice,missed,LOC,Mansoura,,
+rules,gold_invoice_016,invoice,missed,ORG,Khalil Hardware and Tools,,
+rules,gold_invoice_016,invoice,missed,ORG,Bright Future Schools,,
+rules,gold_invoice_016,invoice,missed,PER,Ramy Galal,,
+rules,gold_invoice_016,invoice,missed,PRODUCT,Makita DHP453,,
+rules,gold_invoice_016,invoice,missed,REF,KH-41007,,
+spacy,gold_invoice_016,invoice,missed,DATE,1 September 2026,,
+spacy,gold_invoice_016,invoice,missed,DATE,1 October 2026,,
+spacy,gold_invoice_016,invoice,missed,LOC,Mansoura,,
+spacy,gold_invoice_016,invoice,type_confusion,ORG,Khalil Hardware and Tools,LOC,Khalil Hardware
+spacy,gold_invoice_016,invoice,missed,ORG,Bright Future Schools,,
+spacy,gold_invoice_016,invoice,missed,PRODUCT,Makita DHP453,,
+spacy,gold_invoice_016,invoice,missed,REF,KH-41007,,
+spacy,gold_invoice_016,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_016,invoice,spurious,,,ORG,EGP Payment
+crf,gold_invoice_016,invoice,missed,DATE,1 October 2026,,
+crf,gold_invoice_016,invoice,type_confusion,ORG,Khalil Hardware and Tools,PER,Khalil Hardware
+crf,gold_invoice_016,invoice,type_confusion,ORG,Bright Future Schools,PER,Future Schools
+crf,gold_invoice_016,invoice,boundary,PRODUCT,Makita DHP453,PRODUCT,X Makita DHP453
+zero_shot,gold_invoice_016,invoice,boundary,PRODUCT,Makita DHP453,PRODUCT,Makita
+zero_shot,gold_invoice_016,invoice,spurious,,,PRODUCT,DHP453
+comprehend,gold_invoice_016,invoice,boundary,ORG,Bright Future Schools,ORG,"Bright Future Schools ,"
+comprehend,gold_invoice_016,invoice,type_confusion,PRODUCT,Makita DHP453,PER,Makita
+comprehend,gold_invoice_016,invoice,missed,REF,KH-41007,,
+rules,gold_invoice_017,invoice,missed,LOC,Doha,,
+rules,gold_invoice_017,invoice,missed,ORG,Skyline Aviation Services,,
+rules,gold_invoice_017,invoice,missed,ORG,Gulf Charter Co,,
+rules,gold_invoice_017,invoice,type_confusion,REF,2026 - INV-0098,DATE,2026
+rules,gold_invoice_017,invoice,spurious,,,DATE,2026
+rules,gold_invoice_017,invoice,spurious,,,REF,INV-0098
+spacy,gold_invoice_017,invoice,boundary,ORG,Skyline Aviation Services,ORG,Aviation Services
+spacy,gold_invoice_017,invoice,boundary,REF,2026 - INV-0098,REF,INV-0098
+spacy,gold_invoice_017,invoice,spurious,,,DATE,14 September 2026
+crf,gold_invoice_017,invoice,missed,LOC,Doha,,
+crf,gold_invoice_017,invoice,type_confusion,ORG,Skyline Aviation Services,PER,Skyline Aviation
+crf,gold_invoice_017,invoice,type_confusion,ORG,Gulf Charter Co,LOC,Co
+crf,gold_invoice_017,invoice,type_confusion,REF,2026 - INV-0098,DATE,2026
+crf,gold_invoice_017,invoice,spurious,,,DATE,14 September 2026
+crf,gold_invoice_017,invoice,spurious,,,PER,Gulf Charter
+crf,gold_invoice_017,invoice,spurious,,,REF,INV-0098
+zero_shot,gold_invoice_017,invoice,boundary,LOC,Doha,LOC,Doha airport
+zero_shot,gold_invoice_017,invoice,missed,REF,2026 - INV-0098,,
+zero_shot,gold_invoice_017,invoice,spurious,,,DATE,14 September 2026
+comprehend,gold_invoice_017,invoice,boundary,LOC,Doha,LOC,Doha airport
+comprehend,gold_invoice_017,invoice,boundary,REF,2026 - INV-0098,REF,INV-0098
+comprehend,gold_invoice_017,invoice,spurious,,,DATE,14 September 2026
+rules,gold_invoice_018,invoice,boundary,DATE,28 September 2026,DATE,2026
+rules,gold_invoice_018,invoice,boundary,DATE,28 October 2026,DATE,2026
+rules,gold_invoice_018,invoice,missed,LOC,New Cairo,,
+rules,gold_invoice_018,invoice,missed,ORG,Sunrise Solar Energy,,
+rules,gold_invoice_018,invoice,missed,PER,Dalia Ezzat,,
+rules,gold_invoice_018,invoice,missed,PRODUCT,Jinko Tiger Neo 570W,,
+rules,gold_invoice_018,invoice,missed,REF,SS-2290,,
+spacy,gold_invoice_018,invoice,missed,DATE,28 September 2026,,
+spacy,gold_invoice_018,invoice,missed,DATE,28 October 2026,,
+spacy,gold_invoice_018,invoice,missed,LOC,New Cairo,,
+spacy,gold_invoice_018,invoice,missed,PRODUCT,Jinko Tiger Neo 570W,,
+spacy,gold_invoice_018,invoice,missed,REF,SS-2290,,
+spacy,gold_invoice_018,invoice,spurious,,,ORG,EGP Installation
+spacy,gold_invoice_018,invoice,spurious,,,ORG,EGP VAT
+spacy,gold_invoice_018,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_018,invoice,spurious,,,ORG,EGP
+crf,gold_invoice_018,invoice,boundary,DATE,28 September 2026,DATE,2026
+crf,gold_invoice_018,invoice,type_confusion,LOC,New Cairo,PER,New Cairo
+crf,gold_invoice_018,invoice,type_confusion,ORG,Sunrise Solar Energy,PER,Sunrise Solar
+crf,gold_invoice_018,invoice,missed,REF,SS-2290,,
+zero_shot,gold_invoice_018,invoice,missed,PRODUCT,Jinko Tiger Neo 570W,,
+comprehend,gold_invoice_018,invoice,type_confusion,PRODUCT,Jinko Tiger Neo 570W,ORG,Jinko
+comprehend,gold_invoice_018,invoice,missed,REF,SS-2290,,
+comprehend,gold_invoice_018,invoice,spurious,,,PRODUCT,Tiger Neo 570W
+rules,gold_invoice_019,invoice,boundary,DATE,3 October 2026,DATE,2026
+rules,gold_invoice_019,invoice,missed,LOC,Jeddah,,
+rules,gold_invoice_019,invoice,missed,ORG,Rosetta Cables,,
+rules,gold_invoice_019,invoice,missed,PER,Osama Rashed,,
+rules,gold_invoice_019,invoice,missed,PRODUCT,Siemens S7 - 1200,,
+rules,gold_invoice_019,invoice,missed,REF,RC-3071,,
+spacy,gold_invoice_019,invoice,missed,DATE,3 October 2026,,
+spacy,gold_invoice_019,invoice,type_confusion,PRODUCT,Siemens S7 - 1200,ORG,Siemens S7 - 1200
+spacy,gold_invoice_019,invoice,missed,REF,RC-3071,,
+crf,gold_invoice_019,invoice,type_confusion,ORG,Rosetta Cables,PER,Rosetta Cables
+crf,gold_invoice_019,invoice,type_confusion,PRODUCT,Siemens S7 - 1200,ORG,Siemens S7
+zero_shot,gold_invoice_019,invoice,type_confusion,PRODUCT,Siemens S7 - 1200,ORG,Siemens
+comprehend,gold_invoice_019,invoice,type_confusion,PRODUCT,Siemens S7 - 1200,ORG,Siemens
+comprehend,gold_invoice_019,invoice,missed,REF,RC-3071,,
+comprehend,gold_invoice_019,invoice,spurious,,,PRODUCT,S7 - 1200
+rules,gold_invoice_020,invoice,boundary,DATE,11 October 2026,DATE,2026
+rules,gold_invoice_020,invoice,boundary,DATE,10 November 2026,DATE,2026
+rules,gold_invoice_020,invoice,missed,LOC,Kuwait City,,
+rules,gold_invoice_020,invoice,missed,ORG,Horizon Medical Imports,,
+rules,gold_invoice_020,invoice,missed,ORG,Al Salam Clinic,,
+rules,gold_invoice_020,invoice,missed,PER,Hany Zaher,,
+rules,gold_invoice_020,invoice,missed,PRODUCT,Mindray DC-30,,
+rules,gold_invoice_020,invoice,missed,REF,HM-0415,,
+spacy,gold_invoice_020,invoice,missed,DATE,11 October 2026,,
+spacy,gold_invoice_020,invoice,missed,DATE,10 November 2026,,
+spacy,gold_invoice_020,invoice,type_confusion,LOC,Kuwait City,ORG,Al Salam Clinic ( Kuwait City
+spacy,gold_invoice_020,invoice,missed,ORG,Al Salam Clinic,,
+spacy,gold_invoice_020,invoice,missed,PRODUCT,Mindray DC-30,,
+spacy,gold_invoice_020,invoice,missed,REF,HM-0415,,
+spacy,gold_invoice_020,invoice,spurious,,,ORG,EGP
+spacy,gold_invoice_020,invoice,spurious,,,ORG,EGP
+crf,gold_invoice_020,invoice,missed,DATE,11 October 2026,,
+crf,gold_invoice_020,invoice,type_confusion,LOC,Kuwait City,PER,Kuwait City
+crf,gold_invoice_020,invoice,type_confusion,ORG,Horizon Medical Imports,PER,Medical Imports
+crf,gold_invoice_020,invoice,type_confusion,ORG,Al Salam Clinic,PER,Al Salam
+crf,gold_invoice_020,invoice,boundary,PRODUCT,Mindray DC-30,PRODUCT,X Mindray DC-30
+zero_shot,gold_invoice_020,invoice,missed,PRODUCT,Mindray DC-30,,
+comprehend,gold_invoice_020,invoice,missed,ORG,Horizon Medical Imports,,
+comprehend,gold_invoice_020,invoice,missed,REF,HM-0415,,
+rules,gold_purchase_order_001,purchase_order,missed,LOC,Suez,,
+rules,gold_purchase_order_001,purchase_order,missed,ORG,Sinai Cement Trading,,
+rules,gold_purchase_order_001,purchase_order,missed,ORG,Gulf Pumps LLC,,
+rules,gold_purchase_order_001,purchase_order,missed,PER,Ibrahim Nassar,,
+rules,gold_purchase_order_001,purchase_order,missed,PRODUCT,Grundfos CR 10 - 5,,
+rules,gold_purchase_order_001,purchase_order,boundary,REF,PO-2025 - 3317,REF,PO-2025
+spacy,gold_purchase_order_001,purchase_order,missed,DATE,11/12/2025,,
+spacy,gold_purchase_order_001,purchase_order,boundary,ORG,Sinai Cement Trading,ORG,Sinai Cement Trading Supplier
+spacy,gold_purchase_order_001,purchase_order,boundary,ORG,Gulf Pumps LLC,ORG,Gulf Pumps LLC Item
+spacy,gold_purchase_order_001,purchase_order,missed,PRODUCT,Grundfos CR 10 - 5,,
+spacy,gold_purchase_order_001,purchase_order,boundary,REF,PO-2025 - 3317,REF,PO-2025
+crf,gold_purchase_order_001,purchase_order,boundary,ORG,Sinai Cement Trading,ORG,Cement Trading
+crf,gold_purchase_order_001,purchase_order,boundary,ORG,Gulf Pumps LLC,ORG,Pumps LLC
+crf,gold_purchase_order_001,purchase_order,boundary,PRODUCT,Grundfos CR 10 - 5,PRODUCT,X Grundfos CR 10
+zero_shot,gold_purchase_order_001,purchase_order,boundary,LOC,Suez,LOC,Suez plant
+zero_shot,gold_purchase_order_001,purchase_order,missed,PRODUCT,Grundfos CR 10 - 5,,
+zero_shot,gold_purchase_order_001,purchase_order,missed,REF,PO-2025 - 3317,,
+zero_shot,gold_purchase_order_001,purchase_order,spurious,,,ORG,Supplier
+comprehend,gold_purchase_order_001,purchase_order,missed,LOC,Suez,,
+comprehend,gold_purchase_order_001,purchase_order,type_confusion,PRODUCT,Grundfos CR 10 - 5,ORG,Grundfos
+comprehend,gold_purchase_order_001,purchase_order,boundary,REF,PO-2025 - 3317,REF,PO-2025
+comprehend,gold_purchase_order_001,purchase_order,spurious,,,PRODUCT,CR 10 - 5
+rules,gold_purchase_order_002,purchase_order,boundary,DATE,4 January 2026,DATE,2026
+rules,gold_purchase_order_002,purchase_order,boundary,DATE,1 February 2026,DATE,2026
+rules,gold_purchase_order_002,purchase_order,missed,LOC,Aswan,,
+rules,gold_purchase_order_002,purchase_order,missed,ORG,Orchid Hotels Group,,
+rules,gold_purchase_order_002,purchase_order,missed,ORG,Kitchenware Direct,,
+rules,gold_purchase_order_002,purchase_order,missed,PRODUCT,Electrolux EOB3400,,
+spacy,gold_purchase_order_002,purchase_order,missed,DATE,4 January 2026,,
+spacy,gold_purchase_order_002,purchase_order,missed,DATE,1 February 2026,,
+spacy,gold_purchase_order_002,purchase_order,boundary,ORG,Orchid Hotels Group,ORG,Orchid Hotels Group Supplier
+spacy,gold_purchase_order_002,purchase_order,boundary,ORG,Kitchenware Direct,ORG,Kitchenware Direct Order
+spacy,gold_purchase_order_002,purchase_order,boundary,PRODUCT,Electrolux EOB3400,PRODUCT,Electrolux
+spacy,gold_purchase_order_002,purchase_order,spurious,,,LOC,Corniche Road
+spacy,gold_purchase_order_002,purchase_order,spurious,,,ORG,EGP
+spacy,gold_purchase_order_002,purchase_order,spurious,,,ORG,EGP
+crf,gold_purchase_order_002,purchase_order,boundary,ORG,Orchid Hotels Group,ORG,Hotels Group
+crf,gold_purchase_order_002,purchase_order,type_confusion,ORG,Kitchenware Direct,PER,Kitchenware Direct
+crf,gold_purchase_order_002,purchase_order,missed,PRODUCT,Electrolux EOB3400,,
+zero_shot,gold_purchase_order_002,purchase_order,missed,REF,PO-88123,,
+zero_shot,gold_purchase_order_002,purchase_order,spurious,,,LOC,Corniche Road
+zero_shot,gold_purchase_order_002,purchase_order,spurious,,,ORG,Supplier
+zero_shot,gold_purchase_order_002,purchase_order,spurious,,,PER,Buyer
+comprehend,gold_purchase_order_002,purchase_order,boundary,LOC,Aswan,LOC,"Corniche Road , Aswan"
+comprehend,gold_purchase_order_002,purchase_order,type_confusion,PRODUCT,Electrolux EOB3400,ORG,Electrolux
+comprehend,gold_purchase_order_002,purchase_order,spurious,,,PRODUCT,EOB3400
+rules,gold_purchase_order_003,purchase_order,missed,LOC,Smart Village,,
+rules,gold_purchase_order_003,purchase_order,missed,ORG,Tech Bridge Trading,,
+rules,gold_purchase_order_003,purchase_order,missed,PER,Nagwa Hamdy,,
+rules,gold_purchase_order_003,purchase_order,missed,PRODUCT,Asus Zenbook 14,,
+rules,gold_purchase_order_003,purchase_order,boundary,REF,ORD-2026 - 014,REF,ORD-2026
+spacy,gold_purchase_order_003,purchase_order,missed,ORG,Tech Bridge Trading,,
+spacy,gold_purchase_order_003,purchase_order,boundary,REF,ORD-2026 - 014,REF,ORD-2026
+crf,gold_purchase_order_003,purchase_order,type_confusion,LOC,Smart Village,PER,Smart Village
+crf,gold_purchase_order_003,purchase_order,type_confusion,ORG,Tech Bridge Trading,PER,Tech Bridge
+zero_shot,gold_purchase_order_003,purchase_order,boundary,PRODUCT,Asus Zenbook 14,PRODUCT,Asus Zenbook
+comprehend,gold_purchase_order_003,purchase_order,type_confusion,PRODUCT,Asus Zenbook 14,ORG,Asus
+comprehend,gold_purchase_order_003,purchase_order,boundary,REF,ORD-2026 - 014,REF,ORD-2026
+comprehend,gold_purchase_order_003,purchase_order,spurious,,,PRODUCT,Zenbook 14
+rules,gold_purchase_order_004,purchase_order,boundary,DATE,10 February 2026,DATE,2026
+rules,gold_purchase_order_004,purchase_order,boundary,DATE,20 March 2026,DATE,2026
+rules,gold_purchase_order_004,purchase_order,missed,LOC,Sadat City,,
+rules,gold_purchase_order_004,purchase_order,missed,ORG,Pharos Engineering,,
+rules,gold_purchase_order_004,purchase_order,missed,ORG,Alpha Steel Works,,
+rules,gold_purchase_order_004,purchase_order,missed,PER,Sherif Maher,,
+rules,gold_purchase_order_004,purchase_order,missed,REF,P/2026/055,,
+spacy,gold_purchase_order_004,purchase_order,boundary,DATE,20 March 2026,DATE,no later than 20 March 2026
+spacy,gold_purchase_order_004,purchase_order,boundary,ORG,Pharos Engineering,ORG,Pharos Engineering Order
+spacy,gold_purchase_order_004,purchase_order,missed,ORG,Alpha Steel Works,,
+spacy,gold_purchase_order_004,purchase_order,boundary,PER,Sherif Maher,PER,Maher
+spacy,gold_purchase_order_004,purchase_order,missed,REF,P/2026/055,,
+spacy,gold_purchase_order_004,purchase_order,spurious,,,ORG,EGP
+spacy,gold_purchase_order_004,purchase_order,spurious,,,ORG,EGP
+spacy,gold_purchase_order_004,purchase_order,spurious,,,PER,Schneider Altivar 320
+crf,gold_purchase_order_004,purchase_order,type_confusion,LOC,Sadat City,PER,Sadat City
+crf,gold_purchase_order_004,purchase_order,missed,ORG,Pharos Engineering,,
+crf,gold_purchase_order_004,purchase_order,type_confusion,ORG,Alpha Steel Works,PER,Alpha Steel
+crf,gold_purchase_order_004,purchase_order,spurious,,,PRODUCT,X Schneider Altivar 320
+zero_shot,gold_purchase_order_004,purchase_order,boundary,REF,P/2026/055,REF,Order P/2026/055
+zero_shot,gold_purchase_order_004,purchase_order,spurious,,,LOC,Industrial Zone 3
+comprehend,gold_purchase_order_004,purchase_order,boundary,LOC,Sadat City,LOC,"Industrial Zone 3 , Sadat City"
+comprehend,gold_purchase_order_004,purchase_order,boundary,ORG,Alpha Steel Works,ORG,Alpha Steel
+comprehend,gold_purchase_order_004,purchase_order,missed,REF,P/2026/055,,
+comprehend,gold_purchase_order_004,purchase_order,spurious,,,ORG,Schneider
+comprehend,gold_purchase_order_004,purchase_order,spurious,,,PRODUCT,Altivar
+rules,gold_purchase_order_005,purchase_order,boundary,DATE,12 February 2026,DATE,2026
+rules,gold_purchase_order_005,purchase_order,missed,LOC,Tanta,,
+rules,gold_purchase_order_005,purchase_order,missed,ORG,Delta Pharma,,
+rules,gold_purchase_order_005,purchase_order,missed,PER,Dina Lotfy,,
+rules,gold_purchase_order_005,purchase_order,missed,PRODUCT,Thermo Fisher Heratherm OGS60,,
+rules,gold_purchase_order_005,purchase_order,missed,REF,00921 - B,,
+spacy,gold_purchase_order_005,purchase_order,missed,DATE,12 February 2026,,
+spacy,gold_purchase_order_005,purchase_order,type_confusion,LOC,Tanta,ORG,Tanta Buyer
+spacy,gold_purchase_order_005,purchase_order,missed,ORG,Delta Pharma,,
+spacy,gold_purchase_order_005,purchase_order,type_confusion,PRODUCT,Thermo Fisher Heratherm OGS60,LOC,Heratherm
+spacy,gold_purchase_order_005,purchase_order,type_confusion,REF,00921 - B,DATE,00921
+spacy,gold_purchase_order_005,purchase_order,spurious,,,LOC,OGS60
+spacy,gold_purchase_order_005,purchase_order,spurious,,,PER,Ship
+crf,gold_purchase_order_005,purchase_order,type_confusion,DATE,12 February 2026,PRODUCT,B Delta Pharma 12 February 2026
+crf,gold_purchase_order_005,purchase_order,missed,ORG,Delta Pharma,,
+crf,gold_purchase_order_005,purchase_order,type_confusion,PRODUCT,Thermo Fisher Heratherm OGS60,PER,Thermo Fisher
+crf,gold_purchase_order_005,purchase_order,missed,REF,00921 - B,,
+zero_shot,gold_purchase_order_005,purchase_order,type_confusion,PRODUCT,Thermo Fisher Heratherm OGS60,ORG,Thermo Fisher
+zero_shot,gold_purchase_order_005,purchase_order,missed,REF,00921 - B,,
+zero_shot,gold_purchase_order_005,purchase_order,spurious,,,PRODUCT,Heratherm
+zero_shot,gold_purchase_order_005,purchase_order,spurious,,,PRODUCT,OGS60
+comprehend,gold_purchase_order_005,purchase_order,missed,LOC,Tanta,,
+comprehend,gold_purchase_order_005,purchase_order,type_confusion,PRODUCT,Thermo Fisher Heratherm OGS60,ORG,Thermo Fisher
+comprehend,gold_purchase_order_005,purchase_order,missed,REF,00921 - B,,
+comprehend,gold_purchase_order_005,purchase_order,spurious,,,PRODUCT,Heratherm
+comprehend,gold_purchase_order_005,purchase_order,spurious,,,PRODUCT,OGS60
+rules,gold_purchase_order_006,purchase_order,boundary,DATE,1 March 2026,DATE,2026
+rules,gold_purchase_order_006,purchase_order,boundary,DATE,25 March 2026,DATE,2026
+rules,gold_purchase_order_006,purchase_order,missed,LOC,Port Said,,
+rules,gold_purchase_order_006,purchase_order,missed,ORG,Blue Nile Telecom Services,,
+rules,gold_purchase_order_006,purchase_order,missed,ORG,Prime Networks Egypt,,
+rules,gold_purchase_order_006,purchase_order,missed,PRODUCT,Ubiquiti UniFi U6 Pro,,
+rules,gold_purchase_order_006,purchase_order,missed,REF,AB-7731,,
+spacy,gold_purchase_order_006,purchase_order,missed,DATE,1 March 2026,,
+spacy,gold_purchase_order_006,purchase_order,missed,DATE,25 March 2026,,
+spacy,gold_purchase_order_006,purchase_order,missed,LOC,Port Said,,
+spacy,gold_purchase_order_006,purchase_order,missed,ORG,Prime Networks Egypt,,
+spacy,gold_purchase_order_006,purchase_order,type_confusion,PRODUCT,Ubiquiti UniFi U6 Pro,ORG,U6 Pro Unit
+spacy,gold_purchase_order_006,purchase_order,missed,REF,AB-7731,,
+spacy,gold_purchase_order_006,purchase_order,spurious,,,ORG,EGP
+spacy,gold_purchase_order_006,purchase_order,spurious,,,ORG,EGP Delivery
+crf,gold_purchase_order_006,purchase_order,boundary,ORG,Blue Nile Telecom Services,ORG,Telecom Services
+crf,gold_purchase_order_006,purchase_order,boundary,ORG,Prime Networks Egypt,ORG,Networks Egypt
+crf,gold_purchase_order_006,purchase_order,boundary,PRODUCT,Ubiquiti UniFi U6 Pro,PRODUCT,Ubiquiti UniFi U6
+crf,gold_purchase_order_006,purchase_order,spurious,,,PER,Blue Nile
+zero_shot,gold_purchase_order_006,purchase_order,spurious,,,LOC,15 Nasr Road
+zero_shot,gold_purchase_order_006,purchase_order,spurious,,,ORG,Supplier
+zero_shot,gold_purchase_order_006,purchase_order,spurious,,,PER,Buyer
+comprehend,gold_purchase_order_006,purchase_order,boundary,LOC,Port Said,LOC,"15 Nasr Road , Port Said"
+comprehend,gold_purchase_order_006,purchase_order,type_confusion,PRODUCT,Ubiquiti UniFi U6 Pro,ORG,Ubiquiti
+comprehend,gold_purchase_order_006,purchase_order,missed,REF,AB-7731,,
+comprehend,gold_purchase_order_006,purchase_order,spurious,,,PRODUCT,UniFi U6 Pro
+rules,gold_purchase_order_007,purchase_order,boundary,DATE,18 March 2026,DATE,2026
+rules,gold_purchase_order_007,purchase_order,missed,LOC,Marsa Matrouh,,
+rules,gold_purchase_order_007,purchase_order,missed,ORG,Coastal Builders,,
+rules,gold_purchase_order_007,purchase_order,missed,PER,Karim Sabry,,
+rules,gold_purchase_order_007,purchase_order,missed,PRODUCT,Bosch Professional GSR 18V-60,,
+rules,gold_purchase_order_007,purchase_order,missed,REF,3320,,
+spacy,gold_purchase_order_007,purchase_order,type_confusion,LOC,Marsa Matrouh,ORG,Marsa Matrouh
+spacy,gold_purchase_order_007,purchase_order,type_confusion,PRODUCT,Bosch Professional GSR 18V-60,ORG,Bosch Professional GSR 18V-60
+spacy,gold_purchase_order_007,purchase_order,missed,REF,3320,,
+crf,gold_purchase_order_007,purchase_order,type_confusion,LOC,Marsa Matrouh,PER,Marsa Matrouh
+crf,gold_purchase_order_007,purchase_order,type_confusion,ORG,Coastal Builders,PER,Coastal Builders
+crf,gold_purchase_order_007,purchase_order,missed,REF,3320,,
+zero_shot,gold_purchase_order_007,purchase_order,boundary,LOC,Marsa Matrouh,LOC,Marsa Matrouh site
+zero_shot,gold_purchase_order_007,purchase_order,boundary,PRODUCT,Bosch Professional GSR 18V-60,PRODUCT,Bosch Professional
+zero_shot,gold_purchase_order_007,purchase_order,boundary,REF,3320,REF,RF 3320
+comprehend,gold_purchase_order_007,purchase_order,missed,ORG,Coastal Builders,,
+comprehend,gold_purchase_order_007,purchase_order,type_confusion,PRODUCT,Bosch Professional GSR 18V-60,ORG,Bosch
+comprehend,gold_purchase_order_007,purchase_order,missed,REF,3320,,
+comprehend,gold_purchase_order_007,purchase_order,spurious,,,PRODUCT,Professional GSR 18V-60
+rules,gold_purchase_order_008,purchase_order,boundary,DATE,2 April 2026,DATE,2026
+rules,gold_purchase_order_008,purchase_order,boundary,DATE,30 April 2026,DATE,2026
+rules,gold_purchase_order_008,purchase_order,missed,LOC,Fayoum,,
+rules,gold_purchase_order_008,purchase_order,missed,ORG,Oasis Dates Export,,
+rules,gold_purchase_order_008,purchase_order,missed,ORG,Packwell Industries,,
+rules,gold_purchase_order_008,purchase_order,missed,PRODUCT,Videojet 1280,,
+rules,gold_purchase_order_008,purchase_order,type_confusion,REF,2026 - 0099,DATE,2026
+spacy,gold_purchase_order_008,purchase_order,missed,DATE,30 April 2026,,
+spacy,gold_purchase_order_008,purchase_order,boundary,ORG,Packwell Industries,ORG,Packwell Industries 4
+spacy,gold_purchase_order_008,purchase_order,missed,PRODUCT,Videojet 1280,,
+spacy,gold_purchase_order_008,purchase_order,type_confusion,REF,2026 - 0099,ORG,PO 2026 - 0099 Issued
+spacy,gold_purchase_order_008,purchase_order,spurious,,,ORG,EGP
+spacy,gold_purchase_order_008,purchase_order,spurious,,,ORG,EGP
+crf,gold_purchase_order_008,purchase_order,boundary,DATE,30 April 2026,DATE,"Industrial Zone 2 , Fayoum , 30 April 2026"
+crf,gold_purchase_order_008,purchase_order,missed,LOC,Fayoum,,
+crf,gold_purchase_order_008,purchase_order,type_confusion,ORG,Oasis Dates Export,LOC,Export
+crf,gold_purchase_order_008,purchase_order,boundary,PRODUCT,Videojet 1280,PRODUCT,X Videojet 1280
+crf,gold_purchase_order_008,purchase_order,type_confusion,REF,2026 - 0099,DATE,0099
+crf,gold_purchase_order_008,purchase_order,spurious,,,PER,Oasis Dates
+zero_shot,gold_purchase_order_008,purchase_order,boundary,ORG,Oasis Dates Export,ORG,Oasis
+zero_shot,gold_purchase_order_008,purchase_order,missed,PRODUCT,Videojet 1280,,
+zero_shot,gold_purchase_order_008,purchase_order,missed,REF,2026 - 0099,,
+zero_shot,gold_purchase_order_008,purchase_order,spurious,,,LOC,Industrial Zone 2
+comprehend,gold_purchase_order_008,purchase_order,boundary,LOC,Fayoum,LOC,"Industrial Zone 2 , Fayoum"
+comprehend,gold_purchase_order_008,purchase_order,boundary,ORG,Oasis Dates Export,ORG,Oasis
+comprehend,gold_purchase_order_008,purchase_order,missed,PRODUCT,Videojet 1280,,
+comprehend,gold_purchase_order_008,purchase_order,missed,REF,2026 - 0099,,
+rules,gold_purchase_order_009,purchase_order,boundary,DATE,9 April 2026,DATE,2026
+rules,gold_purchase_order_009,purchase_order,missed,LOC,Cairo,,
+rules,gold_purchase_order_009,purchase_order,missed,ORG,Al Rawda Furniture,,
+rules,gold_purchase_order_009,purchase_order,missed,ORG,Nile Consulting,,
+rules,gold_purchase_order_009,purchase_order,missed,PER,Lamiaa Tawfik,,
+rules,gold_purchase_order_009,purchase_order,missed,PRODUCT,Herman Miller Aeron,,
+rules,gold_purchase_order_009,purchase_order,missed,REF,AL-5512,,
+spacy,gold_purchase_order_009,purchase_order,type_confusion,PRODUCT,Herman Miller Aeron,PER,Herman Miller Aeron
+spacy,gold_purchase_order_009,purchase_order,missed,REF,AL-5512,,
+crf,gold_purchase_order_009,purchase_order,type_confusion,ORG,Al Rawda Furniture,PER,Al Rawda
+crf,gold_purchase_order_009,purchase_order,type_confusion,ORG,Nile Consulting,PER,Nile Consulting
+crf,gold_purchase_order_009,purchase_order,type_confusion,PRODUCT,Herman Miller Aeron,PER,Miller Aeron
+zero_shot,gold_purchase_order_009,purchase_order,boundary,LOC,Cairo,LOC,Cairo office
+zero_shot,gold_purchase_order_009,purchase_order,missed,PRODUCT,Herman Miller Aeron,,
+comprehend,gold_purchase_order_009,purchase_order,type_confusion,PRODUCT,Herman Miller Aeron,ORG,Herman Miller Aeron
+comprehend,gold_purchase_order_009,purchase_order,missed,REF,AL-5512,,
+rules,gold_purchase_order_010,purchase_order,boundary,DATE,6 May 2026,DATE,2026
+rules,gold_purchase_order_010,purchase_order,boundary,DATE,20 May 2026,DATE,2026
+rules,gold_purchase_order_010,purchase_order,missed,LOC,Ain Sokhna,,
+rules,gold_purchase_order_010,purchase_order,missed,ORG,Summit Energy,,
+rules,gold_purchase_order_010,purchase_order,missed,ORG,Gearbox Parts Company,,
+rules,gold_purchase_order_010,purchase_order,missed,PER,Fady Samir,,
+rules,gold_purchase_order_010,purchase_order,missed,PRODUCT,SKF 6310 - 2RS1,,
+rules,gold_purchase_order_010,purchase_order,missed,REF,SE-10442,,
+spacy,gold_purchase_order_010,purchase_order,missed,DATE,6 May 2026,,
+spacy,gold_purchase_order_010,purchase_order,missed,DATE,20 May 2026,,
+spacy,gold_purchase_order_010,purchase_order,type_confusion,LOC,Ain Sokhna,PER,Ain Sokhna
+spacy,gold_purchase_order_010,purchase_order,missed,ORG,Summit Energy,,
+spacy,gold_purchase_order_010,purchase_order,missed,ORG,Gearbox Parts Company,,
+spacy,gold_purchase_order_010,purchase_order,boundary,PRODUCT,SKF 6310 - 2RS1,PRODUCT,6310 - 2RS1
+spacy,gold_purchase_order_010,purchase_order,missed,REF,SE-10442,,
+spacy,gold_purchase_order_010,purchase_order,spurious,,,ORG,EGP
+crf,gold_purchase_order_010,purchase_order,type_confusion,LOC,Ain Sokhna,PER,Ain Sokhna
+crf,gold_purchase_order_010,purchase_order,type_confusion,ORG,Summit Energy,PER,Summit Energy
+crf,gold_purchase_order_010,purchase_order,type_confusion,ORG,Gearbox Parts Company,PER,Gearbox Parts
+crf,gold_purchase_order_010,purchase_order,boundary,PRODUCT,SKF 6310 - 2RS1,PRODUCT,X SKF 6310 - 2RS1
+zero_shot,gold_purchase_order_010,purchase_order,missed,PRODUCT,SKF 6310 - 2RS1,,
+zero_shot,gold_purchase_order_010,purchase_order,type_confusion,REF,SE-10442,PRODUCT,SE-10442
+zero_shot,gold_purchase_order_010,purchase_order,spurious,,,LOC,Plot 7
+zero_shot,gold_purchase_order_010,purchase_order,spurious,,,ORG,Supplier
+comprehend,gold_purchase_order_010,purchase_order,type_confusion,LOC,Ain Sokhna,PER,Ain Sokhna
+comprehend,gold_purchase_order_010,purchase_order,boundary,ORG,Summit Energy,ORG,Summit Energy Supplier
+comprehend,gold_purchase_order_010,purchase_order,boundary,PRODUCT,SKF 6310 - 2RS1,PRODUCT,SKF 6310
+comprehend,gold_purchase_order_010,purchase_order,type_confusion,REF,SE-10442,PRODUCT,SE-10442
+rules,gold_purchase_order_011,purchase_order,boundary,DATE,14 May 2026,DATE,2026
+rules,gold_purchase_order_011,purchase_order,missed,ORG,Coral Bay Resorts,,
+rules,gold_purchase_order_011,purchase_order,missed,PER,Priya Nair,,
+rules,gold_purchase_order_011,purchase_order,missed,PRODUCT,Lenovo ThinkBook 15,,
+rules,gold_purchase_order_011,purchase_order,missed,REF,CS-2290,,
+spacy,gold_purchase_order_011,purchase_order,boundary,PER,Priya Nair,PER,Dear Priya Nair
+spacy,gold_purchase_order_011,purchase_order,missed,PRODUCT,Lenovo ThinkBook 15,,
+spacy,gold_purchase_order_011,purchase_order,type_confusion,REF,CS-2290,LOC,CS-2290
+spacy,gold_purchase_order_011,purchase_order,spurious,,,LOC,Sharm El Sheikh
+crf,gold_purchase_order_011,purchase_order,type_confusion,ORG,Coral Bay Resorts,PER,Coral Bay
+crf,gold_purchase_order_011,purchase_order,spurious,,,PER,El Sheikh
+zero_shot,gold_purchase_order_011,purchase_order,missed,PRODUCT,Lenovo ThinkBook 15,,
+zero_shot,gold_purchase_order_011,purchase_order,spurious,,,LOC,Sharm El Sheikh
+comprehend,gold_purchase_order_011,purchase_order,type_confusion,ORG,Coral Bay Resorts,LOC,Coral Bay
+comprehend,gold_purchase_order_011,purchase_order,type_confusion,PRODUCT,Lenovo ThinkBook 15,ORG,Lenovo
+comprehend,gold_purchase_order_011,purchase_order,missed,REF,CS-2290,,
+comprehend,gold_purchase_order_011,purchase_order,spurious,,,LOC,Sharm El Sheikh
+comprehend,gold_purchase_order_011,purchase_order,spurious,,,ORG,Resorts
+comprehend,gold_purchase_order_011,purchase_order,spurious,,,PRODUCT,ThinkBook
+rules,gold_purchase_order_012,purchase_order,boundary,DATE,1 June 2026,DATE,2026
+rules,gold_purchase_order_012,purchase_order,boundary,DATE,1 September 2026,DATE,2026
+rules,gold_purchase_order_012,purchase_order,missed,LOC,Giza,,
+rules,gold_purchase_order_012,purchase_order,missed,ORG,Eastern Tobacco Packaging,,
+rules,gold_purchase_order_012,purchase_order,missed,ORG,Mohawk Machinery,,
+rules,gold_purchase_order_012,purchase_order,missed,PER,Magdy Sabry,,
+rules,gold_purchase_order_012,purchase_order,missed,PRODUCT,Bobst Expertfold 110,,
+rules,gold_purchase_order_012,purchase_order,missed,REF,7 - 4471 - C,,
+spacy,gold_purchase_order_012,purchase_order,missed,DATE,1 June 2026,,
+spacy,gold_purchase_order_012,purchase_order,missed,DATE,1 September 2026,,
+spacy,gold_purchase_order_012,purchase_order,type_confusion,LOC,Giza,PER,Giza
+spacy,gold_purchase_order_012,purchase_order,missed,ORG,Eastern Tobacco Packaging,,
+spacy,gold_purchase_order_012,purchase_order,boundary,ORG,Mohawk Machinery,ORG,Mohawk Machinery Goods
+spacy,gold_purchase_order_012,purchase_order,boundary,PER,Magdy Sabry,PER,Sabry
+spacy,gold_purchase_order_012,purchase_order,missed,PRODUCT,Bobst Expertfold 110,,
+spacy,gold_purchase_order_012,purchase_order,missed,REF,7 - 4471 - C,,
+spacy,gold_purchase_order_012,purchase_order,spurious,,,ORG,EGP Order
+spacy,gold_purchase_order_012,purchase_order,spurious,,,ORG,EGP Delivery : Industrial Area
+crf,gold_purchase_order_012,purchase_order,missed,DATE,1 September 2026,,
+crf,gold_purchase_order_012,purchase_order,type_confusion,ORG,Eastern Tobacco Packaging,PER,Eastern Tobacco
+crf,gold_purchase_order_012,purchase_order,type_confusion,ORG,Mohawk Machinery,PER,Mohawk Machinery
+crf,gold_purchase_order_012,purchase_order,boundary,PRODUCT,Bobst Expertfold 110,PRODUCT,X Bobst Expertfold 110
+crf,gold_purchase_order_012,purchase_order,type_confusion,REF,7 - 4471 - C,DATE,7 - 4471 - C
+crf,gold_purchase_order_012,purchase_order,spurious,,,PER,Industrial Area
+zero_shot,gold_purchase_order_012,purchase_order,boundary,ORG,Mohawk Machinery,ORG,Mohawk Machinery Goods
+zero_shot,gold_purchase_order_012,purchase_order,missed,PRODUCT,Bobst Expertfold 110,,
+zero_shot,gold_purchase_order_012,purchase_order,missed,REF,7 - 4471 - C,,
+zero_shot,gold_purchase_order_012,purchase_order,spurious,,,LOC,Industrial Area
+zero_shot,gold_purchase_order_012,purchase_order,spurious,,,ORG,Supplier
+zero_shot,gold_purchase_order_012,purchase_order,spurious,,,REF,"4,800,000 EGP"
+comprehend,gold_purchase_order_012,purchase_order,missed,ORG,Eastern Tobacco Packaging,,
+comprehend,gold_purchase_order_012,purchase_order,boundary,ORG,Mohawk Machinery,ORG,Mohawk
+comprehend,gold_purchase_order_012,purchase_order,type_confusion,PRODUCT,Bobst Expertfold 110,ORG,Bobst
+comprehend,gold_purchase_order_012,purchase_order,missed,REF,7 - 4471 - C,,
+comprehend,gold_purchase_order_012,purchase_order,spurious,,,PRODUCT,Expertfold
+rules,gold_purchase_order_013,purchase_order,boundary,DATE,5 June 2026,DATE,2026
+rules,gold_purchase_order_013,purchase_order,missed,LOC,Minya,,
+rules,gold_purchase_order_013,purchase_order,missed,ORG,Greenline Landscaping,,
+rules,gold_purchase_order_013,purchase_order,missed,ORG,Heliopolis Agri Machinery,,
+rules,gold_purchase_order_013,purchase_order,missed,PRODUCT,John Deere 5075E,,
+spacy,gold_purchase_order_013,purchase_order,type_confusion,ORG,Greenline Landscaping,PER,Greenline Landscaping
+spacy,gold_purchase_order_013,purchase_order,type_confusion,PRODUCT,John Deere 5075E,PER,John Deere
+crf,gold_purchase_order_013,purchase_order,type_confusion,ORG,Greenline Landscaping,PER,Greenline Landscaping
+crf,gold_purchase_order_013,purchase_order,type_confusion,ORG,Heliopolis Agri Machinery,PER,Heliopolis Agri
+comprehend,gold_purchase_order_013,purchase_order,type_confusion,PRODUCT,John Deere 5075E,ORG,John Deere
+comprehend,gold_purchase_order_013,purchase_order,spurious,,,PRODUCT,5075E
+rules,gold_purchase_order_014,purchase_order,boundary,DATE,17 June 2026,DATE,2026
+rules,gold_purchase_order_014,purchase_order,boundary,DATE,30 June 2026,DATE,2026
+rules,gold_purchase_order_014,purchase_order,missed,LOC,Zagazig,,
+rules,gold_purchase_order_014,purchase_order,missed,ORG,Zenith Pharmacies,,
+rules,gold_purchase_order_014,purchase_order,missed,ORG,MedLine Distribution,,
+rules,gold_purchase_order_014,purchase_order,missed,PER,Noha Mostafa,,
+rules,gold_purchase_order_014,purchase_order,missed,PRODUCT,Omron M3 Comfort,,
+rules,gold_purchase_order_014,purchase_order,missed,REF,RQ-8081,,
+spacy,gold_purchase_order_014,purchase_order,missed,ORG,Zenith Pharmacies,,
+spacy,gold_purchase_order_014,purchase_order,type_confusion,PRODUCT,Omron M3 Comfort,PER,Omron M3 Comfort
+spacy,gold_purchase_order_014,purchase_order,missed,REF,RQ-8081,,
+spacy,gold_purchase_order_014,purchase_order,spurious,,,LOC,Ramses Street
+spacy,gold_purchase_order_014,purchase_order,spurious,,,ORG,EGP
+spacy,gold_purchase_order_014,purchase_order,spurious,,,ORG,EGP
+crf,gold_purchase_order_014,purchase_order,missed,DATE,17 June 2026,,
+crf,gold_purchase_order_014,purchase_order,type_confusion,ORG,Zenith Pharmacies,PER,Buyer Zenith
+crf,gold_purchase_order_014,purchase_order,type_confusion,ORG,MedLine Distribution,PER,MedLine Distribution
+crf,gold_purchase_order_014,purchase_order,boundary,PRODUCT,Omron M3 Comfort,PRODUCT,X Omron M3
+zero_shot,gold_purchase_order_014,purchase_order,missed,PRODUCT,Omron M3 Comfort,,
+zero_shot,gold_purchase_order_014,purchase_order,missed,REF,RQ-8081,,
+zero_shot,gold_purchase_order_014,purchase_order,spurious,,,LOC,9 Ramses Street
+comprehend,gold_purchase_order_014,purchase_order,boundary,DATE,17 June 2026,DATE,17 June 2026 : 50
+comprehend,gold_purchase_order_014,purchase_order,boundary,LOC,Zagazig,LOC,"9 Ramses Street , Zagazig"
+comprehend,gold_purchase_order_014,purchase_order,type_confusion,PRODUCT,Omron M3 Comfort,ORG,Omron
+comprehend,gold_purchase_order_014,purchase_order,missed,REF,RQ-8081,,
+comprehend,gold_purchase_order_014,purchase_order,spurious,,,PRODUCT,M3 Comfort
+rules,gold_purchase_order_015,purchase_order,boundary,DATE,3 July 2026,DATE,2026
+rules,gold_purchase_order_015,purchase_order,missed,LOC,Hurghada,,
+rules,gold_purchase_order_015,purchase_order,missed,ORG,Rapid Courier Services,,
+rules,gold_purchase_order_015,purchase_order,missed,PER,Basem Fawzy,,
+rules,gold_purchase_order_015,purchase_order,missed,PRODUCT,Toyota Hiace,,
+rules,gold_purchase_order_015,purchase_order,missed,REF,RC-2026 - 77,,
+spacy,gold_purchase_order_015,purchase_order,missed,DATE,3 July 2026,,
+spacy,gold_purchase_order_015,purchase_order,missed,LOC,Hurghada,,
+spacy,gold_purchase_order_015,purchase_order,missed,ORG,Rapid Courier Services,,
+spacy,gold_purchase_order_015,purchase_order,type_confusion,PRODUCT,Toyota Hiace,ORG,Toyota
+spacy,gold_purchase_order_015,purchase_order,missed,REF,RC-2026 - 77,,
+spacy,gold_purchase_order_015,purchase_order,spurious,,,PER,Hiace Location
+crf,gold_purchase_order_015,purchase_order,type_confusion,ORG,Rapid Courier Services,PER,Rapid Courier
+crf,gold_purchase_order_015,purchase_order,type_confusion,PRODUCT,Toyota Hiace,PER,Toyota Hiace
+zero_shot,gold_purchase_order_015,purchase_order,boundary,PRODUCT,Toyota Hiace,PRODUCT,4 X Toyota Hiace
+zero_shot,gold_purchase_order_015,purchase_order,spurious,,,PER,Buyer
+comprehend,gold_purchase_order_015,purchase_order,boundary,PER,Basem Fawzy,PER,Fawzy
+comprehend,gold_purchase_order_015,purchase_order,type_confusion,PRODUCT,Toyota Hiace,ORG,Toyota
+comprehend,gold_purchase_order_015,purchase_order,missed,REF,RC-2026 - 77,,
+comprehend,gold_purchase_order_015,purchase_order,spurious,,,PRODUCT,Hiace
+rules,gold_purchase_order_016,purchase_order,boundary,DATE,10 July 2026,DATE,2026
+rules,gold_purchase_order_016,purchase_order,boundary,DATE,1 August 2026,DATE,2026
+rules,gold_purchase_order_016,purchase_order,missed,LOC,Safaga,,
+rules,gold_purchase_order_016,purchase_order,missed,ORG,Atlas Hospitality,,
+rules,gold_purchase_order_016,purchase_order,missed,ORG,Linen World,,
+rules,gold_purchase_order_016,purchase_order,missed,PRODUCT,Dunlopillo Royal Queen,,
+spacy,gold_purchase_order_016,purchase_order,missed,DATE,10 July 2026,,
+spacy,gold_purchase_order_016,purchase_order,missed,DATE,1 August 2026,,
+spacy,gold_purchase_order_016,purchase_order,type_confusion,LOC,Safaga,PER,Safaga
+spacy,gold_purchase_order_016,purchase_order,missed,ORG,Atlas Hospitality,,
+spacy,gold_purchase_order_016,purchase_order,missed,ORG,Linen World,,
+spacy,gold_purchase_order_016,purchase_order,missed,PRODUCT,Dunlopillo Royal Queen,,
+spacy,gold_purchase_order_016,purchase_order,spurious,,,LOC,Salah Salem Road
+spacy,gold_purchase_order_016,purchase_order,spurious,,,ORG,EGP
+spacy,gold_purchase_order_016,purchase_order,spurious,,,ORG,EGP Deliver
+crf,gold_purchase_order_016,purchase_order,type_confusion,ORG,Atlas Hospitality,PER,Atlas Hospitality
+crf,gold_purchase_order_016,purchase_order,type_confusion,ORG,Linen World,PER,Linen World
+crf,gold_purchase_order_016,purchase_order,type_confusion,PRODUCT,Dunlopillo Royal Queen,PER,Royal Queen
+crf,gold_purchase_order_016,purchase_order,missed,REF,PO-61230,,
+zero_shot,gold_purchase_order_016,purchase_order,boundary,PRODUCT,Dunlopillo Royal Queen,PRODUCT,200 X Dunlopillo Royal Queen mattresses
+zero_shot,gold_purchase_order_016,purchase_order,missed,REF,PO-61230,,
+zero_shot,gold_purchase_order_016,purchase_order,spurious,,,LOC,12 Salah Salem Road
+zero_shot,gold_purchase_order_016,purchase_order,spurious,,,ORG,Supplier
+zero_shot,gold_purchase_order_016,purchase_order,spurious,,,PER,Buyer
+comprehend,gold_purchase_order_016,purchase_order,boundary,LOC,Safaga,LOC,"12 Salah Salem Road , Safaga"
+comprehend,gold_purchase_order_016,purchase_order,boundary,ORG,Atlas Hospitality,ORG,Atlas Hospitality Supplier
+comprehend,gold_purchase_order_016,purchase_order,type_confusion,PRODUCT,Dunlopillo Royal Queen,ORG,Dunlopillo
+comprehend,gold_purchase_order_016,purchase_order,spurious,,,PRODUCT,Royal Queen
+rules,gold_purchase_order_017,purchase_order,boundary,DATE,15 August 2026,DATE,2026
+rules,gold_purchase_order_017,purchase_order,missed,LOC,Assiut,,
+rules,gold_purchase_order_017,purchase_order,missed,ORG,Delta Insurance,,
+rules,gold_purchase_order_017,purchase_order,missed,PER,Hanan Kamel,,
+rules,gold_purchase_order_017,purchase_order,missed,PRODUCT,Epson WorkForce Pro WF - C5790,,
+rules,gold_purchase_order_017,purchase_order,missed,REF,REO-0412,,
+spacy,gold_purchase_order_017,purchase_order,type_confusion,LOC,Assiut,ORG,Assiut
+spacy,gold_purchase_order_017,purchase_order,type_confusion,PRODUCT,Epson WorkForce Pro WF - C5790,ORG,Epson WorkForce Pro
+spacy,gold_purchase_order_017,purchase_order,missed,REF,REO-0412,,
+spacy,gold_purchase_order_017,purchase_order,spurious,,,ORG,WF
+crf,gold_purchase_order_017,purchase_order,type_confusion,ORG,Delta Insurance,PER,Delta Insurance
+zero_shot,gold_purchase_order_017,purchase_order,boundary,LOC,Assiut,LOC,Assiut branch
+zero_shot,gold_purchase_order_017,purchase_order,type_confusion,REF,REO-0412,PRODUCT,REO-0412
+comprehend,gold_purchase_order_017,purchase_order,missed,LOC,Assiut,,
+comprehend,gold_purchase_order_017,purchase_order,type_confusion,PRODUCT,Epson WorkForce Pro WF - C5790,ORG,Epson
+comprehend,gold_purchase_order_017,purchase_order,missed,REF,REO-0412,,
+comprehend,gold_purchase_order_017,purchase_order,spurious,,,PRODUCT,WorkForce Pro WF - C5790
+rules,gold_purchase_order_018,purchase_order,boundary,DATE,1 September 2026,DATE,2026
+rules,gold_purchase_order_018,purchase_order,boundary,DATE,1 November 2026,DATE,2026
+rules,gold_purchase_order_018,purchase_order,missed,LOC,Cairo,,
+rules,gold_purchase_order_018,purchase_order,missed,ORG,Mega Mart Egypt,,
+rules,gold_purchase_order_018,purchase_order,missed,ORG,Cold Chain Solutions,,
+rules,gold_purchase_order_018,purchase_order,missed,PER,Reem Alaa,,
+rules,gold_purchase_order_018,purchase_order,missed,PRODUCT,Carrier Transicold Vector 8500,,
+rules,gold_purchase_order_018,purchase_order,missed,REF,M-3304,,
+spacy,gold_purchase_order_018,purchase_order,missed,DATE,1 September 2026,,
+spacy,gold_purchase_order_018,purchase_order,type_confusion,ORG,Mega Mart Egypt,LOC,Egypt
+spacy,gold_purchase_order_018,purchase_order,missed,ORG,Cold Chain Solutions,,
+spacy,gold_purchase_order_018,purchase_order,missed,PRODUCT,Carrier Transicold Vector 8500,,
+spacy,gold_purchase_order_018,purchase_order,missed,REF,M-3304,,
+spacy,gold_purchase_order_018,purchase_order,spurious,,,LOC,Ring Road
+spacy,gold_purchase_order_018,purchase_order,spurious,,,ORG,Mega Mart
+spacy,gold_purchase_order_018,purchase_order,spurious,,,ORG,EGP
+spacy,gold_purchase_order_018,purchase_order,spurious,,,ORG,EGP Delivery
+crf,gold_purchase_order_018,purchase_order,missed,DATE,1 September 2026,,
+crf,gold_purchase_order_018,purchase_order,boundary,ORG,Mega Mart Egypt,ORG,Mart Egypt
+crf,gold_purchase_order_018,purchase_order,boundary,ORG,Cold Chain Solutions,ORG,Chain Solutions
+crf,gold_purchase_order_018,purchase_order,boundary,PRODUCT,Carrier Transicold Vector 8500,PRODUCT,X Carrier Transicold Vector 8500
+zero_shot,gold_purchase_order_018,purchase_order,missed,PRODUCT,Carrier Transicold Vector 8500,,
+zero_shot,gold_purchase_order_018,purchase_order,spurious,,,LOC,Ring Road
+comprehend,gold_purchase_order_018,purchase_order,boundary,LOC,Cairo,LOC,"Ring Road , Cairo"
+comprehend,gold_purchase_order_018,purchase_order,boundary,PRODUCT,Carrier Transicold Vector 8500,PRODUCT,Carrier
+comprehend,gold_purchase_order_018,purchase_order,missed,REF,M-3304,,
+comprehend,gold_purchase_order_018,purchase_order,spurious,,,PRODUCT,X
+comprehend,gold_purchase_order_018,purchase_order,spurious,,,PRODUCT,Transicold Vector
+rules,gold_purchase_order_019,purchase_order,boundary,DATE,8 September 2026,DATE,2026
+rules,gold_purchase_order_019,purchase_order,missed,LOC,Giza,,
+rules,gold_purchase_order_019,purchase_order,missed,ORG,Cairo Metro Operations,,
+rules,gold_purchase_order_019,purchase_order,missed,PER,Yasser Gad,,
+rules,gold_purchase_order_019,purchase_order,missed,PRODUCT,Hikvision DS-2CD2143,,
+rules,gold_purchase_order_019,purchase_order,missed,REF,PR-2026 - 18,,
+spacy,gold_purchase_order_019,purchase_order,type_confusion,LOC,Giza,PER,Giza
+spacy,gold_purchase_order_019,purchase_order,boundary,ORG,Cairo Metro Operations,ORG,Cairo Metro Operations for
+spacy,gold_purchase_order_019,purchase_order,type_confusion,PRODUCT,Hikvision DS-2CD2143,ORG,Hikvision
+spacy,gold_purchase_order_019,purchase_order,type_confusion,REF,PR-2026 - 18,DATE,PR-2026 - 18
+crf,gold_purchase_order_019,purchase_order,type_confusion,ORG,Cairo Metro Operations,PER,Cairo Metro
+crf,gold_purchase_order_019,purchase_order,missed,PRODUCT,Hikvision DS-2CD2143,,
+zero_shot,gold_purchase_order_019,purchase_order,boundary,LOC,Giza,LOC,Giza station
+zero_shot,gold_purchase_order_019,purchase_order,type_confusion,PRODUCT,Hikvision DS-2CD2143,ORG,Hikvision
+comprehend,gold_purchase_order_019,purchase_order,type_confusion,PRODUCT,Hikvision DS-2CD2143,ORG,Hikvision
+comprehend,gold_purchase_order_019,purchase_order,missed,REF,PR-2026 - 18,,
+rules,gold_purchase_order_020,purchase_order,boundary,DATE,20 September 2026,DATE,2026
+rules,gold_purchase_order_020,purchase_order,boundary,DATE,20 October 2026,DATE,2026
+rules,gold_purchase_order_020,purchase_order,missed,LOC,Giza,,
+rules,gold_purchase_order_020,purchase_order,missed,ORG,Nubia Bank,,
+rules,gold_purchase_order_020,purchase_order,missed,ORG,Datacore Systems,,
+rules,gold_purchase_order_020,purchase_order,missed,PER,Rasha Dawood,,
+rules,gold_purchase_order_020,purchase_order,missed,PRODUCT,Dell PowerEdge R750,,
+rules,gold_purchase_order_020,purchase_order,type_confusion,REF,2026 / FIN/090,DATE,2026
+spacy,gold_purchase_order_020,purchase_order,missed,DATE,20 September 2026,,
+spacy,gold_purchase_order_020,purchase_order,missed,DATE,20 October 2026,,
+spacy,gold_purchase_order_020,purchase_order,type_confusion,LOC,Giza,PER,Giza
+spacy,gold_purchase_order_020,purchase_order,boundary,ORG,Nubia Bank,ORG,Nubia Bank Supplier
+spacy,gold_purchase_order_020,purchase_order,type_confusion,REF,2026 / FIN/090,ORG,PO 2026
+spacy,gold_purchase_order_020,purchase_order,spurious,,,LOC,Smart Village Building B14
+spacy,gold_purchase_order_020,purchase_order,spurious,,,ORG,EGP
+spacy,gold_purchase_order_020,purchase_order,spurious,,,ORG,EGP Deliver
+crf,gold_purchase_order_020,purchase_order,type_confusion,ORG,Nubia Bank,PER,Nubia Bank
+crf,gold_purchase_order_020,purchase_order,boundary,REF,2026 / FIN/090,REF,FIN/090
+crf,gold_purchase_order_020,purchase_order,spurious,,,PRODUCT,Smart Village Building B14
+zero_shot,gold_purchase_order_020,purchase_order,missed,PRODUCT,Dell PowerEdge R750,,
+zero_shot,gold_purchase_order_020,purchase_order,missed,REF,2026 / FIN/090,,
+zero_shot,gold_purchase_order_020,purchase_order,spurious,,,LOC,Smart Village Building B14
+zero_shot,gold_purchase_order_020,purchase_order,spurious,,,ORG,Supplier
+zero_shot,gold_purchase_order_020,purchase_order,spurious,,,REF,"820,000 EGP"
+comprehend,gold_purchase_order_020,purchase_order,boundary,LOC,Giza,LOC,"Smart Village Building B14 , Giza"
+comprehend,gold_purchase_order_020,purchase_order,type_confusion,PRODUCT,Dell PowerEdge R750,ORG,Dell
+comprehend,gold_purchase_order_020,purchase_order,missed,REF,2026 / FIN/090,,
+comprehend,gold_purchase_order_020,purchase_order,spurious,,,PRODUCT,PowerEdge R750
+rules,gold_email_001,email,boundary,DATE,14 December 2025,DATE,2025
+rules,gold_email_001,email,boundary,DATE,10 December 2025,DATE,2025
+rules,gold_email_001,email,missed,LOC,Alexandria,,
+rules,gold_email_001,email,missed,ORG,Delta Glass Group,,
+rules,gold_email_001,email,missed,PER,Hesham Barakat,,
+rules,gold_email_001,email,missed,PER,Mona Zaki,,
+rules,gold_email_001,email,missed,PER,Mona Zaki,,
+rules,gold_email_001,email,missed,PER,Hesham Barakat,,
+rules,gold_email_001,email,missed,PRODUCT,Cisco Meraki MX68,,
+rules,gold_email_001,email,missed,REF,SHP-88213,,
+spacy,gold_email_001,email,missed,ORG,Delta Glass Group,,
+spacy,gold_email_001,email,type_confusion,PRODUCT,Cisco Meraki MX68,ORG,Cisco Meraki
+spacy,gold_email_001,email,type_confusion,REF,SHP-88213,PER,SHP-88213
+crf,gold_email_001,email,boundary,DATE,14 December 2025,DATE,14 December 2025 instead of 10 December 2025
+crf,gold_email_001,email,missed,DATE,10 December 2025,,
+crf,gold_email_001,email,boundary,ORG,Delta Glass Group,ORG,Glass Group
+crf,gold_email_001,email,boundary,PER,Mona Zaki,PER,Ms. Mona
+zero_shot,gold_email_001,email,boundary,LOC,Alexandria,LOC,Alexandria branch
+zero_shot,gold_email_001,email,boundary,ORG,Delta Glass Group,ORG,Delta Glass
+zero_shot,gold_email_001,email,missed,PRODUCT,Cisco Meraki MX68,,
+zero_shot,gold_email_001,email,missed,REF,SHP-88213,,
+zero_shot,gold_email_001,email,spurious,,,ORG,customs
+zero_shot,gold_email_001,email,spurious,,,REF,+20 100 555 0142
+comprehend,gold_email_001,email,type_confusion,PRODUCT,Cisco Meraki MX68,ORG,Cisco
+comprehend,gold_email_001,email,missed,REF,SHP-88213,,
+comprehend,gold_email_001,email,spurious,,,PRODUCT,Meraki
+comprehend,gold_email_001,email,spurious,,,PRODUCT,MX68
+rules,gold_email_002,email,missed,ORG,BrightCell Mobile,,
+rules,gold_email_002,email,missed,PER,Sondos Adel,,
+rules,gold_email_002,email,missed,PER,Karim Abdelhamid,,
+rules,gold_email_002,email,missed,PER,Karim Abdelhamid,,
+rules,gold_email_002,email,missed,PRODUCT,Apple iPhone 14,,
+rules,gold_email_002,email,missed,REF,QT-5521,,
+rules,gold_email_002,email,spurious,,,DATE,2025
+spacy,gold_email_002,email,type_confusion,PRODUCT,Apple iPhone 14,ORG,Apple iPhone
+spacy,gold_email_002,email,missed,REF,QT-5521,,
+spacy,gold_email_002,email,spurious,,,DATE,31 December 2025
+crf,gold_email_002,email,missed,ORG,BrightCell Mobile,,
+crf,gold_email_002,email,spurious,,,DATE,31 December 2025
+zero_shot,gold_email_002,email,boundary,PER,Sondos Adel,PER,Sondos
+zero_shot,gold_email_002,email,type_confusion,PRODUCT,Apple iPhone 14,ORG,Apple
+zero_shot,gold_email_002,email,missed,REF,QT-5521,,
+zero_shot,gold_email_002,email,spurious,,,DATE,31 December 2025
+zero_shot,gold_email_002,email,spurious,,,PER,Adel
+zero_shot,gold_email_002,email,spurious,,,REF,+20 122 555 0177
+comprehend,gold_email_002,email,boundary,PER,Sondos Adel,PER,Sondos
+comprehend,gold_email_002,email,type_confusion,PRODUCT,Apple iPhone 14,ORG,Apple
+comprehend,gold_email_002,email,missed,REF,QT-5521,,
+comprehend,gold_email_002,email,spurious,,,DATE,31 December 2025
+comprehend,gold_email_002,email,spurious,,,PER,Adel
+comprehend,gold_email_002,email,spurious,,,PRODUCT,iPhone 14
+rules,gold_email_003,email,boundary,DATE,19 January 2026,DATE,2026
+rules,gold_email_003,email,missed,LOC,Nile Hotel,,
+rules,gold_email_003,email,missed,LOC,Cairo,,
+rules,gold_email_003,email,missed,PER,Lotfy Ibrahim,,
+rules,gold_email_003,email,missed,REF,BM-2026 - 01,,
+spacy,gold_email_003,email,boundary,LOC,Nile Hotel,LOC,the Nile Hotel
+spacy,gold_email_003,email,missed,REF,BM-2026 - 01,,
+crf,gold_email_003,email,type_confusion,LOC,Nile Hotel,PER,Nile Hotel
+zero_shot,gold_email_003,email,spurious,,,ORG,team
+comprehend,gold_email_003,email,missed,REF,BM-2026 - 01,,
+rules,gold_email_004,email,boundary,DATE,8 February 2026,DATE,2026
+rules,gold_email_004,email,missed,LOC,Sharm El Sheikh,,
+rules,gold_email_004,email,missed,ORG,Coral Bay Resorts,,
+rules,gold_email_004,email,missed,PER,Priya Nair,,
+rules,gold_email_004,email,missed,PER,Hanan Kamel,,
+rules,gold_email_004,email,missed,PRODUCT,Lenovo ThinkBook 15,,
+spacy,gold_email_004,email,missed,ORG,Coral Bay Resorts,,
+spacy,gold_email_004,email,missed,PRODUCT,Lenovo ThinkBook 15,,
+crf,gold_email_004,email,type_confusion,LOC,Sharm El Sheikh,PER,El Sheikh
+crf,gold_email_004,email,type_confusion,ORG,Coral Bay Resorts,PER,Bay Resorts
+zero_shot,gold_email_004,email,missed,PRODUCT,Lenovo ThinkBook 15,,
+zero_shot,gold_email_004,email,missed,REF,ORD-77310,,
+zero_shot,gold_email_004,email,spurious,,,PER,Hanan
+comprehend,gold_email_004,email,type_confusion,ORG,Coral Bay Resorts,LOC,Coral Bay Resorts
+comprehend,gold_email_004,email,type_confusion,PRODUCT,Lenovo ThinkBook 15,ORG,Lenovo
+comprehend,gold_email_004,email,spurious,,,PER,Hanan
+comprehend,gold_email_004,email,spurious,,,PRODUCT,ThinkBook 15
+rules,gold_email_005,email,boundary,DATE,3 February 2026,DATE,2026
+rules,gold_email_005,email,missed,LOC,Mansoura,,
+rules,gold_email_005,email,missed,ORG,Medico Labs,,
+rules,gold_email_005,email,missed,PER,Mahmoud Elwan,,
+rules,gold_email_005,email,missed,PER,Rana Wahid,,
+rules,gold_email_005,email,missed,REF,2231,,
+spacy,gold_email_005,email,type_confusion,ORG,Medico Labs,PER,Medico Labs
+spacy,gold_email_005,email,missed,REF,2231,,
+crf,gold_email_005,email,type_confusion,ORG,Medico Labs,PER,Medico Labs
+crf,gold_email_005,email,missed,REF,2231,,
+zero_shot,gold_email_005,email,boundary,PER,Mahmoud Elwan,PER,Dr. Mahmoud Elwan
+zero_shot,gold_email_005,email,boundary,REF,2231,REF,MS- 2231
+comprehend,gold_email_005,email,missed,REF,2231,,
+comprehend,gold_email_005,email,spurious,,,PER,Dr.
+rules,gold_email_006,email,boundary,DATE,28 February 2026,DATE,2026
+rules,gold_email_006,email,missed,LOC,Amman,,
+rules,gold_email_006,email,missed,ORG,Eastern Tobacco Packaging,,
+rules,gold_email_006,email,missed,PER,Magdy Sabry,,
+rules,gold_email_006,email,missed,PER,Lina Haddad,,
+rules,gold_email_006,email,missed,PER,Magdy Sabry,,
+rules,gold_email_006,email,missed,REF,CN-4410,,
+spacy,gold_email_006,email,missed,DATE,28 February 2026,,
+spacy,gold_email_006,email,boundary,PER,Magdy Sabry,PER,Sabry
+spacy,gold_email_006,email,boundary,PER,Lina Haddad,PER,Lina Haddad Hi Lina
+spacy,gold_email_006,email,missed,REF,CN-4410,,
+crf,gold_email_006,email,type_confusion,ORG,Eastern Tobacco Packaging,PER,Eastern Tobacco
+crf,gold_email_006,email,spurious,,,PER,Hi Lina
+comprehend,gold_email_006,email,missed,ORG,Eastern Tobacco Packaging,,
+comprehend,gold_email_006,email,missed,REF,CN-4410,,
+comprehend,gold_email_006,email,spurious,,,PER,Lina
+rules,gold_email_007,email,boundary,DATE,2 March 2026,DATE,2026
+rules,gold_email_007,email,boundary,DATE,6 March 2026,DATE,2026
+rules,gold_email_007,email,missed,LOC,Cairo,,
+rules,gold_email_007,email,missed,ORG,Lagos Trade Partners,,
+rules,gold_email_007,email,missed,PER,Daniel Okafor,,
+rules,gold_email_007,email,missed,REF,LT-1120,,
+spacy,gold_email_007,email,boundary,DATE,2 March 2026,DATE,2 March 2026 to 6 March 2026
+spacy,gold_email_007,email,missed,DATE,6 March 2026,,
+spacy,gold_email_007,email,type_confusion,PER,Daniel Okafor,ORG,FYI - Daniel Okafor
+spacy,gold_email_007,email,missed,REF,LT-1120,,
+crf,gold_email_007,email,type_confusion,ORG,Lagos Trade Partners,PER,Lagos Trade
+comprehend,gold_email_007,email,missed,REF,LT-1120,,
+rules,gold_email_008,email,missed,LOC,Mansoura,,
+rules,gold_email_008,email,missed,PER,Ramy Galal,,
+rules,gold_email_008,email,missed,PER,Aya Mostafa,,
+rules,gold_email_008,email,missed,PRODUCT,Makita DHP453,,
+rules,gold_email_008,email,missed,REF,KH-41007,,
+rules,gold_email_008,email,spurious,,,DATE,2026
+spacy,gold_email_008,email,type_confusion,LOC,Mansoura,PER,Mansoura
+spacy,gold_email_008,email,type_confusion,PRODUCT,Makita DHP453,PER,Makita DHP453
+spacy,gold_email_008,email,missed,REF,KH-41007,,
+spacy,gold_email_008,email,spurious,,,PER,Ramy
+crf,gold_email_008,email,missed,PRODUCT,Makita DHP453,,
+crf,gold_email_008,email,spurious,,,DATE,10 September 2026
+zero_shot,gold_email_008,email,boundary,LOC,Mansoura,LOC,Mansoura campus
+zero_shot,gold_email_008,email,missed,PRODUCT,Makita DHP453,,
+zero_shot,gold_email_008,email,missed,REF,KH-41007,,
+zero_shot,gold_email_008,email,spurious,,,DATE,10 September 2026
+zero_shot,gold_email_008,email,spurious,,,PER,Ramy
+comprehend,gold_email_008,email,type_confusion,PRODUCT,Makita DHP453,ORG,Makita
+comprehend,gold_email_008,email,missed,REF,KH-41007,,
+comprehend,gold_email_008,email,spurious,,,DATE,10 September 2026
+comprehend,gold_email_008,email,spurious,,,PER,Ramy
+comprehend,gold_email_008,email,spurious,,,PRODUCT,DHP453
+rules,gold_email_009,email,boundary,DATE,5 April 2026,DATE,2026
+rules,gold_email_009,email,missed,LOC,Cairo,,
+rules,gold_email_009,email,missed,LOC,London,,
+rules,gold_email_009,email,missed,ORG,Horizon Travel,,
+rules,gold_email_009,email,missed,PER,Sarah Lutfi,,
+rules,gold_email_009,email,missed,REF,BK-77219,,
+spacy,gold_email_009,email,missed,DATE,5 April 2026,,
+spacy,gold_email_009,email,missed,ORG,Horizon Travel,,
+spacy,gold_email_009,email,missed,REF,BK-77219,,
+crf,gold_email_009,email,missed,LOC,London,,
+crf,gold_email_009,email,type_confusion,ORG,Horizon Travel,PER,Horizon Travel
+crf,gold_email_009,email,spurious,,,DATE,08:40
+zero_shot,gold_email_009,email,missed,REF,BK-77219,,
+comprehend,gold_email_009,email,boundary,DATE,5 April 2026,DATE,5 April 2026 at 08:40
+comprehend,gold_email_009,email,missed,REF,BK-77219,,
+rules,gold_email_010,email,boundary,DATE,9 February 2026,DATE,2026
+rules,gold_email_010,email,missed,LOC,Hurghada,,
+rules,gold_email_010,email,missed,ORG,Red Sea Marine Parts,,
+rules,gold_email_010,email,missed,PER,Tamer Wahba,,
+rules,gold_email_010,email,missed,PER,Mona Rashed,,
+rules,gold_email_010,email,missed,PER,Tamer Wahba,,
+rules,gold_email_010,email,missed,PRODUCT,Bosch GBH 2 - 26,,
+rules,gold_email_010,email,missed,REF,WC-6612,,
+spacy,gold_email_010,email,missed,DATE,9 February 2026,,
+spacy,gold_email_010,email,boundary,ORG,Red Sea Marine Parts,ORG,Tamer Wahba - Red Sea Marine Parts
+spacy,gold_email_010,email,missed,PER,Tamer Wahba,,
+spacy,gold_email_010,email,missed,PER,Tamer Wahba,,
+spacy,gold_email_010,email,type_confusion,PRODUCT,Bosch GBH 2 - 26,ORG,Bosch GBH 2 - 26
+spacy,gold_email_010,email,missed,REF,WC-6612,,
+crf,gold_email_010,email,type_confusion,ORG,Red Sea Marine Parts,PER,Red Sea
+crf,gold_email_010,email,type_confusion,PRODUCT,Bosch GBH 2 - 26,DATE,26
+crf,gold_email_010,email,spurious,,,PER,Marine Parts
+crf,gold_email_010,email,spurious,,,PRODUCT,Bosch GBH 2
+zero_shot,gold_email_010,email,missed,PRODUCT,Bosch GBH 2 - 26,,
+zero_shot,gold_email_010,email,missed,REF,WC-6612,,
+zero_shot,gold_email_010,email,spurious,,,PER,Mona
+zero_shot,gold_email_010,email,spurious,,,REF,+20 100 555 0166
+comprehend,gold_email_010,email,type_confusion,ORG,Red Sea Marine Parts,PRODUCT,Red Sea Marine Parts
+comprehend,gold_email_010,email,type_confusion,PER,Tamer Wahba,ORG,Tamer
+comprehend,gold_email_010,email,type_confusion,PRODUCT,Bosch GBH 2 - 26,ORG,Bosch
+comprehend,gold_email_010,email,missed,REF,WC-6612,,
+comprehend,gold_email_010,email,spurious,,,PER,Mona
+comprehend,gold_email_010,email,spurious,,,PER,Wahba
+comprehend,gold_email_010,email,spurious,,,PRODUCT,GBH
+rules,gold_email_011,email,missed,LOC,Alexandria,,
+rules,gold_email_011,email,missed,ORG,Nordic Quality Auditors,,
+rules,gold_email_011,email,missed,PER,Emily Carter,,
+rules,gold_email_011,email,missed,REF,AU-2026 - 31,,
+rules,gold_email_011,email,spurious,,,DATE,2026
+spacy,gold_email_011,email,type_confusion,REF,AU-2026 - 31,DATE,AU-2026 - 31
+crf,gold_email_011,email,type_confusion,ORG,Nordic Quality Auditors,PER,Nordic Quality
+crf,gold_email_011,email,spurious,,,DATE,12 May 2026
+zero_shot,gold_email_011,email,spurious,,,DATE,12 May 2026
+zero_shot,gold_email_011,email,spurious,,,ORG,Team
+comprehend,gold_email_011,email,missed,REF,AU-2026 - 31,,
+comprehend,gold_email_011,email,spurious,,,DATE,12 May 2026
+rules,gold_email_012,email,boundary,DATE,1 June 2026,DATE,2026
+rules,gold_email_012,email,missed,LOC,Amman,,
+rules,gold_email_012,email,missed,ORG,Cedar Software House,,
+rules,gold_email_012,email,missed,PER,Nadia Sharaf,,
+rules,gold_email_012,email,missed,PER,Fady Samir,,
+rules,gold_email_012,email,missed,REF,CSH-1204,,
+spacy,gold_email_012,email,missed,DATE,1 June 2026,,
+spacy,gold_email_012,email,missed,REF,CSH-1204,,
+spacy,gold_email_012,email,spurious,,,PER,Fady
+crf,gold_email_012,email,missed,DATE,1 June 2026,,
+crf,gold_email_012,email,type_confusion,ORG,Cedar Software House,PER,Cedar Software
+crf,gold_email_012,email,spurious,,,DATE,+962 78 555 0190
+zero_shot,gold_email_012,email,missed,REF,CSH-1204,,
+zero_shot,gold_email_012,email,spurious,,,PER,Fady
+comprehend,gold_email_012,email,missed,REF,CSH-1204,,
+comprehend,gold_email_012,email,spurious,,,PER,Fady
+rules,gold_email_013,email,boundary,DATE,14 June 2026,DATE,2026
+rules,gold_email_013,email,missed,LOC,Smart Village,,
+rules,gold_email_013,email,missed,PRODUCT,John Deere,,
+spacy,gold_email_013,email,type_confusion,PRODUCT,John Deere,ORG,the John Deere
+spacy,gold_email_013,email,spurious,,,PER,Maher
+crf,gold_email_013,email,type_confusion,LOC,Smart Village,ORG,Smart Village
+crf,gold_email_013,email,boundary,PRODUCT,John Deere,PRODUCT,John Deere 5075E. Sherif Maher
+zero_shot,gold_email_013,email,type_confusion,PRODUCT,John Deere,ORG,John Deere
+zero_shot,gold_email_013,email,spurious,,,PER,Sherif Maher
+comprehend,gold_email_013,email,type_confusion,PRODUCT,John Deere,ORG,John Deere
+comprehend,gold_email_013,email,spurious,,,PER,Sherif Maher
+comprehend,gold_email_013,email,spurious,,,PRODUCT,5075E.
+rules,gold_email_014,email,boundary,DATE,20 July 2026,DATE,2026
+rules,gold_email_014,email,missed,LOC,Osaka,,
+rules,gold_email_014,email,missed,LOC,Cairo,,
+rules,gold_email_014,email,missed,ORG,Fuji Auto Parts,,
+rules,gold_email_014,email,missed,PER,Yuki Tanaka,,
+rules,gold_email_014,email,missed,PER,Ibrahim Nassar,,
+rules,gold_email_014,email,missed,PER,Ibrahim Nassar,,
+rules,gold_email_014,email,missed,PER,Yuki Tanaka,,
+rules,gold_email_014,email,missed,PRODUCT,Toyota Hiace,,
+spacy,gold_email_014,email,missed,ORG,Fuji Auto Parts,,
+spacy,gold_email_014,email,type_confusion,PRODUCT,Toyota Hiace,ORG,Toyota
+spacy,gold_email_014,email,spurious,,,DATE,+20 109
+spacy,gold_email_014,email,spurious,,,ORG,Hiace
+crf,gold_email_014,email,type_confusion,LOC,Osaka,ORG,Osaka
+crf,gold_email_014,email,type_confusion,ORG,Fuji Auto Parts,PER,Fuji Auto
+crf,gold_email_014,email,boundary,PER,Ibrahim Nassar,PER,Mr. Ibrahim
+crf,gold_email_014,email,type_confusion,PRODUCT,Toyota Hiace,PER,Toyota Hiace
+zero_shot,gold_email_014,email,type_confusion,PRODUCT,Toyota Hiace,ORG,Toyota Hiace
+zero_shot,gold_email_014,email,spurious,,,REF,+20 109 555 0155
+comprehend,gold_email_014,email,boundary,ORG,Fuji Auto Parts,ORG,Fuji Auto
+comprehend,gold_email_014,email,type_confusion,PRODUCT,Toyota Hiace,ORG,Toyota
+comprehend,gold_email_014,email,spurious,,,PRODUCT,Hiace
+rules,gold_email_015,email,boundary,DATE,1 August 2026,DATE,2026
+rules,gold_email_015,email,missed,LOC,Rotterdam,,
+rules,gold_email_015,email,missed,ORG,Delta Construction,,
+rules,gold_email_015,email,missed,PER,Hoda Farid,,
+rules,gold_email_015,email,missed,PER,Pieter Jansen,,
+rules,gold_email_015,email,missed,PRODUCT,Caterpillar 320 GC,,
+rules,gold_email_015,email,missed,REF,SHP-40117,,
+spacy,gold_email_015,email,type_confusion,LOC,Rotterdam,PER,Rotterdam
+spacy,gold_email_015,email,type_confusion,PRODUCT,Caterpillar 320 GC,ORG,Caterpillar
+spacy,gold_email_015,email,missed,REF,SHP-40117,,
+spacy,gold_email_015,email,spurious,,,ORG,GC
+crf,gold_email_015,email,missed,LOC,Rotterdam,,
+crf,gold_email_015,email,type_confusion,ORG,Delta Construction,PER,Delta Construction
+crf,gold_email_015,email,missed,PRODUCT,Caterpillar 320 GC,,
+zero_shot,gold_email_015,email,type_confusion,PRODUCT,Caterpillar 320 GC,ORG,Caterpillar
+zero_shot,gold_email_015,email,missed,REF,SHP-40117,,
+zero_shot,gold_email_015,email,spurious,,,PER,Best
+comprehend,gold_email_015,email,type_confusion,REF,SHP-40117,PRODUCT,SHP-40117
+rules,gold_email_016,email,boundary,DATE,20 October 2026,DATE,2026
+rules,gold_email_016,email,missed,LOC,Giza,,
+rules,gold_email_016,email,missed,ORG,Nubia Bank,,
+rules,gold_email_016,email,missed,PER,Reem Said,,
+rules,gold_email_016,email,missed,PER,Rasha Dawood,,
+rules,gold_email_016,email,missed,PRODUCT,Dell PowerEdge R750,,
+rules,gold_email_016,email,type_confusion,REF,2026 / FIN/090,DATE,2026
+spacy,gold_email_016,email,type_confusion,LOC,Giza,PER,Giza
+spacy,gold_email_016,email,boundary,PER,Rasha Dawood,PER,Rasha Dawood Subject
+spacy,gold_email_016,email,type_confusion,PRODUCT,Dell PowerEdge R750,ORG,Dell PowerEdge
+spacy,gold_email_016,email,missed,REF,2026 / FIN/090,,
+crf,gold_email_016,email,type_confusion,ORG,Nubia Bank,PER,Nubia Bank
+crf,gold_email_016,email,boundary,REF,2026 / FIN/090,REF,FIN/090
+zero_shot,gold_email_016,email,missed,PRODUCT,Dell PowerEdge R750,,
+zero_shot,gold_email_016,email,boundary,REF,2026 / FIN/090,REF,FIN/090
+zero_shot,gold_email_016,email,spurious,,,PER,Rasha
+comprehend,gold_email_016,email,type_confusion,PRODUCT,Dell PowerEdge R750,ORG,Dell
+comprehend,gold_email_016,email,missed,REF,2026 / FIN/090,,
+comprehend,gold_email_016,email,spurious,,,PER,Rasha
+comprehend,gold_email_016,email,spurious,,,PRODUCT,PowerEdge R750
+rules,gold_email_017,email,missed,LOC,Dusit Thani Hotel,,
+rules,gold_email_017,email,missed,LOC,Dubai,,
+rules,gold_email_017,email,missed,ORG,Alpine Events,,
+rules,gold_email_017,email,missed,PER,Marco Bellini,,
+rules,gold_email_017,email,missed,REF,CONF-2026 - 77,,
+rules,gold_email_017,email,spurious,,,DATE,2026
+spacy,gold_email_017,email,type_confusion,LOC,Dusit Thani Hotel,ORG,the Dusit Thani Hotel
+spacy,gold_email_017,email,missed,REF,CONF-2026 - 77,,
+spacy,gold_email_017,email,spurious,,,DATE,annual
+spacy,gold_email_017,email,spurious,,,DATE,3 November 2026
+crf,gold_email_017,email,type_confusion,LOC,Dusit Thani Hotel,PER,Dusit Thani
+crf,gold_email_017,email,type_confusion,ORG,Alpine Events,PER,Alpine Events
+crf,gold_email_017,email,spurious,,,DATE,3 November 2026
+zero_shot,gold_email_017,email,missed,REF,CONF-2026 - 77,,
+zero_shot,gold_email_017,email,spurious,,,DATE,3 November 2026
+comprehend,gold_email_017,email,missed,REF,CONF-2026 - 77,,
+comprehend,gold_email_017,email,spurious,,,DATE,3 November 2026
+rules,gold_email_018,email,boundary,DATE,12 October 2026,DATE,2026
+rules,gold_email_018,email,missed,LOC,Jeddah,,
+rules,gold_email_018,email,missed,ORG,Rosetta Cables,,
+rules,gold_email_018,email,missed,PER,Osama Rashed,,
+rules,gold_email_018,email,missed,PER,Laura Fischer,,
+rules,gold_email_018,email,missed,PRODUCT,Siemens S7 - 1200,,
+rules,gold_email_018,email,missed,REF,RC-3071,,
+spacy,gold_email_018,email,missed,DATE,12 October 2026,,
+spacy,gold_email_018,email,boundary,PRODUCT,Siemens S7 - 1200,PRODUCT,S7 - 1200
+spacy,gold_email_018,email,missed,REF,RC-3071,,
+spacy,gold_email_018,email,spurious,,,PER,Laura
+crf,gold_email_018,email,missed,LOC,Jeddah,,
+crf,gold_email_018,email,missed,ORG,Rosetta Cables,,
+crf,gold_email_018,email,type_confusion,PRODUCT,Siemens S7 - 1200,ORG,Siemens S7
+crf,gold_email_018,email,spurious,,,PER,Hello Laura
+zero_shot,gold_email_018,email,missed,PRODUCT,Siemens S7 - 1200,,
+zero_shot,gold_email_018,email,missed,REF,RC-3071,,
+comprehend,gold_email_018,email,type_confusion,PRODUCT,Siemens S7 - 1200,ORG,Siemens
+comprehend,gold_email_018,email,missed,REF,RC-3071,,
+comprehend,gold_email_018,email,spurious,,,PER,Laura
+comprehend,gold_email_018,email,spurious,,,PRODUCT,S7 - 1200
+rules,gold_email_019,email,boundary,DATE,22 October 2026,DATE,2026
+rules,gold_email_019,email,missed,LOC,Doha,,
+rules,gold_email_019,email,missed,ORG,Ocean Pearl Trading,,
+rules,gold_email_019,email,missed,PER,Ahmad Qasem,,
+spacy,gold_email_019,email,missed,DATE,22 October 2026,,
+spacy,gold_email_019,email,boundary,ORG,Ocean Pearl Trading,ORG,Ocean Pearl
+crf,gold_email_019,email,boundary,ORG,Ocean Pearl Trading,ORG,Pearl Trading
+rules,gold_email_020,email,missed,LOC,Giza,,
+rules,gold_email_020,email,missed,ORG,Cairo University,,
+rules,gold_email_020,email,missed,PER,Gaby Hanna,,
+rules,gold_email_020,email,missed,PER,Mervat Zaki,,
+rules,gold_email_020,email,missed,REF,VP-5521,,
+rules,gold_email_020,email,spurious,,,DATE,2026
+spacy,gold_email_020,email,type_confusion,LOC,Giza,PER,Giza
+spacy,gold_email_020,email,boundary,PER,Gaby Hanna,PER,Dear Gaby Hanna
+spacy,gold_email_020,email,missed,REF,VP-5521,,
+crf,gold_email_020,email,spurious,,,DATE,25 November 2026
+zero_shot,gold_email_020,email,boundary,LOC,Giza,LOC,Giza campus
+zero_shot,gold_email_020,email,spurious,,,DATE,25 November 2026
+comprehend,gold_email_020,email,missed,REF,VP-5521,,
+comprehend,gold_email_020,email,spurious,,,DATE,25 November 2026
+rules,gold_cv_001,cv,missed,LOC,Maadi,,
+rules,gold_cv_001,cv,missed,LOC,Cairo,,
+rules,gold_cv_001,cv,missed,ORG,Pyramid Soft,,
+rules,gold_cv_001,cv,missed,ORG,Nile Pay,,
+rules,gold_cv_001,cv,missed,ORG,Alexandria University,,
+rules,gold_cv_001,cv,missed,PER,Karim Abdelhamid,,
+spacy,gold_cv_001,cv,missed,DATE,2021,,
+spacy,gold_cv_001,cv,boundary,DATE,2018,DATE,2018 - 2021
+spacy,gold_cv_001,cv,missed,DATE,2021,,
+spacy,gold_cv_001,cv,type_confusion,ORG,Pyramid Soft,PER,Pyramid Soft
+spacy,gold_cv_001,cv,missed,ORG,Nile Pay,,
+spacy,gold_cv_001,cv,boundary,PER,Karim Abdelhamid,PER,Karim Abdelhamid Backend
+spacy,gold_cv_001,cv,spurious,,,ORG,Education BSc Computer Engineering
+crf,gold_cv_001,cv,missed,LOC,Maadi,,
+crf,gold_cv_001,cv,type_confusion,ORG,Pyramid Soft,PER,Pyramid Soft
+crf,gold_cv_001,cv,type_confusion,ORG,Nile Pay,PER,Nile Pay
+zero_shot,gold_cv_001,cv,boundary,LOC,Cairo,LOC,Cairo Experience
+zero_shot,gold_cv_001,cv,spurious,,,ORG,Backend developer
+comprehend,gold_cv_001,cv,type_confusion,LOC,Maadi,PER,Maadi
+comprehend,gold_cv_001,cv,type_confusion,LOC,Cairo,ORG,Cairo Experience Pyramid Soft
+comprehend,gold_cv_001,cv,missed,ORG,Pyramid Soft,,
+comprehend,gold_cv_001,cv,type_confusion,ORG,Nile Pay,PRODUCT,Nile Pay
+rules,gold_cv_002,cv,missed,LOC,Giza,,
+rules,gold_cv_002,cv,missed,ORG,Delta Pharma,,
+rules,gold_cv_002,cv,missed,ORG,Cairo University,,
+rules,gold_cv_002,cv,missed,PER,Salma Rizk,,
+spacy,gold_cv_002,cv,missed,DATE,2022,,
+spacy,gold_cv_002,cv,missed,DATE,2021,,
+spacy,gold_cv_002,cv,missed,LOC,Giza,,
+spacy,gold_cv_002,cv,boundary,PER,Salma Rizk,PER,Salma Rizk Data
+spacy,gold_cv_002,cv,spurious,,,ORG,SQL
+spacy,gold_cv_002,cv,spurious,,,ORG,Power BI
+crf,gold_cv_002,cv,missed,LOC,Giza,,
+crf,gold_cv_002,cv,type_confusion,ORG,Delta Pharma,PER,Delta Pharma
+crf,gold_cv_002,cv,spurious,,,PER,Power BI
+comprehend,gold_cv_002,cv,boundary,DATE,2022,DATE,2022 - Present
+comprehend,gold_cv_002,cv,type_confusion,LOC,Giza,ORG,Giza
+rules,gold_cv_003,cv,missed,LOC,Tanta,,
+rules,gold_cv_003,cv,missed,ORG,Nile Cotton Co,,
+rules,gold_cv_003,cv,missed,ORG,Tanta University,,
+rules,gold_cv_003,cv,missed,PER,Marwa Gamal,,
+spacy,gold_cv_003,cv,type_confusion,DATE,2019,ORG,Tanta 2019 - 2024
+spacy,gold_cv_003,cv,missed,DATE,2024,,
+spacy,gold_cv_003,cv,missed,DATE,2015,,
+spacy,gold_cv_003,cv,missed,DATE,2019,,
+spacy,gold_cv_003,cv,missed,LOC,Tanta,,
+spacy,gold_cv_003,cv,boundary,PER,Marwa Gamal,PER,Marwa Gamal Accountant
+crf,gold_cv_003,cv,missed,DATE,2024,,
+crf,gold_cv_003,cv,missed,DATE,2019,,
+crf,gold_cv_003,cv,type_confusion,ORG,Nile Cotton Co,PER,Cotton Co
+zero_shot,gold_cv_003,cv,boundary,DATE,2019,DATE,2019 - 2024
+zero_shot,gold_cv_003,cv,missed,DATE,2024,,
+zero_shot,gold_cv_003,cv,boundary,DATE,2015,DATE,2015 - 2019
+zero_shot,gold_cv_003,cv,missed,DATE,2019,,
+zero_shot,gold_cv_003,cv,spurious,,,PER,Accountant
+comprehend,gold_cv_003,cv,boundary,DATE,2019,DATE,2019 - 2024
+comprehend,gold_cv_003,cv,missed,DATE,2024,,
+comprehend,gold_cv_003,cv,type_confusion,LOC,Tanta,ORG,Tanta
+rules,gold_cv_004,cv,missed,ORG,Telecom Egypt,,
+rules,gold_cv_004,cv,missed,ORG,Vodafone,,
+rules,gold_cv_004,cv,missed,ORG,Ain Shams University,,
+rules,gold_cv_004,cv,missed,PER,Mostafa Elshazly,,
+spacy,gold_cv_004,cv,boundary,DATE,2020,DATE,2020 - 2024
+spacy,gold_cv_004,cv,missed,DATE,2024,,
+spacy,gold_cv_004,cv,missed,DATE,2017,,
+spacy,gold_cv_004,cv,missed,DATE,2020,,
+spacy,gold_cv_004,cv,missed,DATE,2016,,
+spacy,gold_cv_004,cv,type_confusion,ORG,Telecom Egypt,LOC,Egypt
+spacy,gold_cv_004,cv,missed,ORG,Vodafone,,
+spacy,gold_cv_004,cv,boundary,PER,Mostafa Elshazly,PER,Mostafa Elshazly - Network
+spacy,gold_cv_004,cv,spurious,,,ORG,Network Engineer
+spacy,gold_cv_004,cv,spurious,,,ORG,Electronics and Communications
+spacy,gold_cv_004,cv,spurious,,,PER,Linux
+crf,gold_cv_004,cv,spurious,,,DATE,"Cisco , Networking , Linux"
+zero_shot,gold_cv_004,cv,boundary,DATE,2020,DATE,2020 - 2024
+zero_shot,gold_cv_004,cv,missed,DATE,2024,,
+zero_shot,gold_cv_004,cv,boundary,DATE,2017,DATE,2017 - 2020
+zero_shot,gold_cv_004,cv,missed,DATE,2020,,
+zero_shot,gold_cv_004,cv,spurious,,,ORG,Cisco
+comprehend,gold_cv_004,cv,boundary,DATE,2020,DATE,2020 - 2024
+comprehend,gold_cv_004,cv,missed,DATE,2024,,
+comprehend,gold_cv_004,cv,boundary,DATE,2017,DATE,2017 - 2020
+comprehend,gold_cv_004,cv,missed,DATE,2020,,
+comprehend,gold_cv_004,cv,spurious,,,ORG,BSc
+comprehend,gold_cv_004,cv,spurious,,,ORG,Cisco
+rules,gold_cv_005,cv,missed,LOC,Alexandria,,
+rules,gold_cv_005,cv,missed,ORG,Zahra Cosmetics,,
+rules,gold_cv_005,cv,missed,ORG,Pixel Agency,,
+rules,gold_cv_005,cv,missed,ORG,Alexandria University,,
+rules,gold_cv_005,cv,missed,PER,Layla Hosny,,
+spacy,gold_cv_005,cv,missed,DATE,2021,,
+spacy,gold_cv_005,cv,boundary,DATE,2018,DATE,2018 - 2021
+spacy,gold_cv_005,cv,missed,DATE,2021,,
+spacy,gold_cv_005,cv,missed,DATE,2017,,
+spacy,gold_cv_005,cv,type_confusion,LOC,Alexandria,PER,Alexandria
+spacy,gold_cv_005,cv,type_confusion,ORG,Zahra Cosmetics,PER,Zahra Cosmetics
+spacy,gold_cv_005,cv,boundary,PER,Layla Hosny,PER,Layla Hosny Marketing
+crf,gold_cv_005,cv,missed,DATE,2017,,
+crf,gold_cv_005,cv,missed,LOC,Alexandria,,
+crf,gold_cv_005,cv,type_confusion,ORG,Zahra Cosmetics,PER,Zahra Cosmetics
+crf,gold_cv_005,cv,type_confusion,ORG,Pixel Agency,PER,Pixel Agency
+zero_shot,gold_cv_005,cv,boundary,DATE,2021,DATE,2021 - Present
+zero_shot,gold_cv_005,cv,boundary,DATE,2018,DATE,2018 - 2021
+zero_shot,gold_cv_005,cv,missed,DATE,2021,,
+comprehend,gold_cv_005,cv,type_confusion,LOC,Alexandria,ORG,Alexandria
+comprehend,gold_cv_005,cv,type_confusion,ORG,Alexandria University,LOC,Alexandria
+comprehend,gold_cv_005,cv,spurious,,,DATE,Present
+comprehend,gold_cv_005,cv,spurious,,,ORG,University
+rules,gold_cv_006,cv,missed,LOC,Nasr City,,
+rules,gold_cv_006,cv,missed,LOC,Cairo,,
+rules,gold_cv_006,cv,missed,ORG,Pyramid Soft,,
+rules,gold_cv_006,cv,missed,ORG,Alexandria University,,
+rules,gold_cv_006,cv,missed,PER,Omar Fawzy,,
+spacy,gold_cv_006,cv,missed,DATE,2019,,
+spacy,gold_cv_006,cv,missed,DATE,2023,,
+spacy,gold_cv_006,cv,type_confusion,LOC,Cairo,ORG,Cairo Mobile
+spacy,gold_cv_006,cv,missed,ORG,Pyramid Soft,,
+spacy,gold_cv_006,cv,spurious,,,ORG,Software Engineer
+spacy,gold_cv_006,cv,spurious,,,ORG,Computer Engineering
+spacy,gold_cv_006,cv,spurious,,,PER,Java
+spacy,gold_cv_006,cv,spurious,,,PER,Docker
+crf,gold_cv_006,cv,boundary,DATE,2019,DATE,2019 - 2023
+crf,gold_cv_006,cv,missed,DATE,2023,,
+crf,gold_cv_006,cv,type_confusion,LOC,Nasr City,PER,Nasr City
+crf,gold_cv_006,cv,type_confusion,ORG,Pyramid Soft,PER,Pyramid Soft
+crf,gold_cv_006,cv,spurious,,,DATE,omar.fawzy@mail.example
+crf,gold_cv_006,cv,spurious,,,PER,Spring Boot
+zero_shot,gold_cv_006,cv,boundary,DATE,2019,DATE,2019 - 2023
+zero_shot,gold_cv_006,cv,missed,DATE,2023,,
+comprehend,gold_cv_006,cv,boundary,DATE,2019,DATE,2019 - 2023
+comprehend,gold_cv_006,cv,missed,DATE,2023,,
+comprehend,gold_cv_006,cv,boundary,LOC,Nasr City,LOC,"Nasr City , Cairo"
+comprehend,gold_cv_006,cv,missed,LOC,Cairo,,
+comprehend,gold_cv_006,cv,spurious,,,ORG,AWS
+rules,gold_cv_007,cv,missed,LOC,Mansoura,,
+rules,gold_cv_007,cv,missed,ORG,Nile Foods,,
+rules,gold_cv_007,cv,missed,ORG,Mansoura University,,
+rules,gold_cv_007,cv,missed,PER,Nour Elsayed,,
+spacy,gold_cv_007,cv,boundary,DATE,2017,DATE,2017 - 2019
+spacy,gold_cv_007,cv,missed,DATE,2019,,
+spacy,gold_cv_007,cv,type_confusion,LOC,Mansoura,ORG,Mansoura Nile Foods
+spacy,gold_cv_007,cv,missed,ORG,Nile Foods,,
+spacy,gold_cv_007,cv,spurious,,,ORG,Diploma in Human Resources
+crf,gold_cv_007,cv,boundary,DATE,2017,DATE,2017 - 2019
+crf,gold_cv_007,cv,missed,DATE,2019,,
+crf,gold_cv_007,cv,type_confusion,ORG,Nile Foods,PER,Nile Foods
+crf,gold_cv_007,cv,spurious,,,PER,Human Resources
+zero_shot,gold_cv_007,cv,boundary,DATE,2017,DATE,2017 - 2019
+zero_shot,gold_cv_007,cv,missed,DATE,2019,,
+zero_shot,gold_cv_007,cv,type_confusion,LOC,Mansoura,ORG,Mansoura Nile Foods
+zero_shot,gold_cv_007,cv,missed,ORG,Nile Foods,,
+comprehend,gold_cv_007,cv,boundary,DATE,2017,DATE,2017 -
+comprehend,gold_cv_007,cv,type_confusion,LOC,Mansoura,ORG,Mansoura Nile Foods
+comprehend,gold_cv_007,cv,missed,ORG,Nile Foods,,
+rules,gold_cv_008,cv,missed,LOC,Dubai,,
+rules,gold_cv_008,cv,missed,ORG,Marina Developments,,
+rules,gold_cv_008,cv,missed,ORG,Cairo Contracting,,
+rules,gold_cv_008,cv,missed,ORG,American University in Cairo,,
+rules,gold_cv_008,cv,missed,PER,Heba Magdy,,
+spacy,gold_cv_008,cv,boundary,DATE,2018,DATE,2018 - Present
+spacy,gold_cv_008,cv,boundary,DATE,2012,DATE,2012 - 2018
+spacy,gold_cv_008,cv,missed,DATE,2018,,
+spacy,gold_cv_008,cv,missed,DATE,2016,,
+spacy,gold_cv_008,cv,missed,ORG,Marina Developments,,
+spacy,gold_cv_008,cv,type_confusion,ORG,Cairo Contracting,LOC,Cairo
+spacy,gold_cv_008,cv,type_confusion,ORG,American University in Cairo,LOC,Cairo
+spacy,gold_cv_008,cv,boundary,PER,Heba Magdy,PER,Heba Magdy Project
+spacy,gold_cv_008,cv,spurious,,,ORG,MSc Construction Management
+spacy,gold_cv_008,cv,spurious,,,ORG,American University
+spacy,gold_cv_008,cv,spurious,,,ORG,"Primavera , Project Management"
+crf,gold_cv_008,cv,missed,LOC,Dubai,,
+crf,gold_cv_008,cv,missed,ORG,Marina Developments,,
+crf,gold_cv_008,cv,missed,ORG,Cairo Contracting,,
+zero_shot,gold_cv_008,cv,boundary,DATE,2018,DATE,2018 - Present
+zero_shot,gold_cv_008,cv,boundary,DATE,2012,DATE,2012 - 2018
+zero_shot,gold_cv_008,cv,missed,DATE,2018,,
+zero_shot,gold_cv_008,cv,type_confusion,ORG,American University in Cairo,LOC,Cairo
+zero_shot,gold_cv_008,cv,spurious,,,ORG,American University
+comprehend,gold_cv_008,cv,boundary,DATE,2018,DATE,2018 - Present
+comprehend,gold_cv_008,cv,type_confusion,ORG,Marina Developments,PER,Marina
+comprehend,gold_cv_008,cv,type_confusion,ORG,Cairo Contracting,LOC,Cairo
+comprehend,gold_cv_008,cv,type_confusion,ORG,American University in Cairo,LOC,Cairo
+comprehend,gold_cv_008,cv,spurious,,,ORG,MSc Construction Management
+comprehend,gold_cv_008,cv,spurious,,,ORG,American University
+rules,gold_cv_009,cv,missed,LOC,Suez,,
+rules,gold_cv_009,cv,missed,ORG,Canal Shipyards,,
+rules,gold_cv_009,cv,missed,ORG,Suez Canal University,,
+rules,gold_cv_009,cv,missed,PER,Seif Raafat,,
+spacy,gold_cv_009,cv,boundary,DATE,2016,DATE,2016 - 2024
+spacy,gold_cv_009,cv,missed,DATE,2024,,
+spacy,gold_cv_009,cv,missed,DATE,2015,,
+spacy,gold_cv_009,cv,boundary,PER,Seif Raafat,PER,Seif Raafat Mechanical
+spacy,gold_cv_009,cv,spurious,,,DATE,8 years
+spacy,gold_cv_009,cv,spurious,,,ORG,Mechanical Engineering
+crf,gold_cv_009,cv,type_confusion,ORG,Suez Canal University,LOC,Suez
+crf,gold_cv_009,cv,spurious,,,ORG,Canal University
+zero_shot,gold_cv_009,cv,boundary,DATE,2016,DATE,2016 - 2024
+zero_shot,gold_cv_009,cv,missed,DATE,2024,,
+zero_shot,gold_cv_009,cv,type_confusion,ORG,Suez Canal University,LOC,Suez
+zero_shot,gold_cv_009,cv,spurious,,,ORG,Canal University
+comprehend,gold_cv_009,cv,boundary,DATE,2016,DATE,2016 - 2024
+comprehend,gold_cv_009,cv,missed,DATE,2024,,
+rules,gold_cv_010,cv,missed,LOC,Riyadh,,
+rules,gold_cv_010,cv,missed,ORG,Gulf Appliances,,
+rules,gold_cv_010,cv,missed,ORG,Cairo Electronics Store,,
+rules,gold_cv_010,cv,missed,ORG,Helwan University,,
+rules,gold_cv_010,cv,missed,PER,Dalia Fathy,,
+spacy,gold_cv_010,cv,missed,DATE,2025,,
+spacy,gold_cv_010,cv,missed,DATE,2019,,
+spacy,gold_cv_010,cv,missed,DATE,2013,,
+spacy,gold_cv_010,cv,boundary,LOC,Riyadh,LOC,Riyadh Gulf Appliances - Sales
+spacy,gold_cv_010,cv,missed,ORG,Gulf Appliances,,
+spacy,gold_cv_010,cv,boundary,ORG,Cairo Electronics Store,ORG,Cairo Electronics Store - Sales Representative
+spacy,gold_cv_010,cv,spurious,,,ORG,BA Business Administration
+spacy,gold_cv_010,cv,spurious,,,ORG,Communication
+spacy,gold_cv_010,cv,spurious,,,PRODUCT,Excel
+crf,gold_cv_010,cv,boundary,DATE,2025,DATE,"2025 Cairo Electronics Store - Sales Representative , 2014"
+crf,gold_cv_010,cv,missed,DATE,2014,,
+crf,gold_cv_010,cv,missed,DATE,2019,,
+crf,gold_cv_010,cv,boundary,DATE,2013,DATE,"2013 Negotiation , Excel , Communication"
+crf,gold_cv_010,cv,missed,LOC,Riyadh,,
+crf,gold_cv_010,cv,type_confusion,ORG,Gulf Appliances,PER,Gulf Appliances
+crf,gold_cv_010,cv,missed,ORG,Cairo Electronics Store,,
+zero_shot,gold_cv_010,cv,boundary,DATE,2019,DATE,2019 to 2025
+zero_shot,gold_cv_010,cv,missed,DATE,2025,,
+zero_shot,gold_cv_010,cv,boundary,DATE,2014,DATE,2014 to 2019
+zero_shot,gold_cv_010,cv,missed,DATE,2019,,
+zero_shot,gold_cv_010,cv,type_confusion,LOC,Riyadh,ORG,Riyadh Gulf Appliances
+zero_shot,gold_cv_010,cv,missed,ORG,Gulf Appliances,,
+zero_shot,gold_cv_010,cv,spurious,,,ORG,BA Business Administration
+comprehend,gold_cv_010,cv,type_confusion,LOC,Riyadh,ORG,Riyadh Gulf Appliances
+comprehend,gold_cv_010,cv,missed,ORG,Gulf Appliances,,
+comprehend,gold_cv_010,cv,type_confusion,ORG,Cairo Electronics Store,LOC,Cairo
+comprehend,gold_cv_010,cv,spurious,,,ORG,Electronics Store
+comprehend,gold_cv_010,cv,spurious,,,ORG,BA
+comprehend,gold_cv_010,cv,spurious,,,ORG,Administration
+rules,gold_cv_011,cv,missed,LOC,Assiut,,
+rules,gold_cv_011,cv,missed,LOC,Cairo,,
+rules,gold_cv_011,cv,missed,ORG,Assiut University,,
+rules,gold_cv_011,cv,missed,PER,Youssef Maher,,
+spacy,gold_cv_011,cv,missed,DATE,2024,,
+spacy,gold_cv_011,cv,missed,DATE,2023,,
+spacy,gold_cv_011,cv,type_confusion,LOC,Assiut,ORG,Assiut
+spacy,gold_cv_011,cv,boundary,PER,Youssef Maher,PER,Youssef Maher Graduate
+spacy,gold_cv_011,cv,spurious,,,ORG,Upper Egypt Bank
+crf,gold_cv_011,cv,spurious,,,ORG,Upper Egypt
+zero_shot,gold_cv_011,cv,spurious,,,ORG,Upper Egypt Bank
+comprehend,gold_cv_011,cv,spurious,,,ORG,Upper Egypt Bank
+rules,gold_cv_012,cv,missed,LOC,Giza,,
+rules,gold_cv_012,cv,missed,ORG,Pixel Agency,,
+rules,gold_cv_012,cv,missed,ORG,Studio Nile,,
+rules,gold_cv_012,cv,missed,ORG,Helwan University,,
+rules,gold_cv_012,cv,missed,PER,Mai Zakaria,,
+spacy,gold_cv_012,cv,missed,DATE,2021,,
+spacy,gold_cv_012,cv,boundary,DATE,2018,DATE,2018 - 2021
+spacy,gold_cv_012,cv,missed,DATE,2021,,
+spacy,gold_cv_012,cv,missed,DATE,2017,,
+spacy,gold_cv_012,cv,missed,LOC,Giza,,
+spacy,gold_cv_012,cv,missed,ORG,Pixel Agency,,
+spacy,gold_cv_012,cv,missed,ORG,Studio Nile,,
+spacy,gold_cv_012,cv,boundary,PER,Mai Zakaria,PER,Mai Zakaria Graphic Designer
+spacy,gold_cv_012,cv,spurious,,,ORG,Graphic Designer
+spacy,gold_cv_012,cv,spurious,,,ORG,Education BA Applied Arts
+spacy,gold_cv_012,cv,spurious,,,ORG,Illustrator
+spacy,gold_cv_012,cv,spurious,,,ORG,Figma
+crf,gold_cv_012,cv,missed,LOC,Giza,,
+crf,gold_cv_012,cv,type_confusion,ORG,Pixel Agency,PER,Pixel Agency
+crf,gold_cv_012,cv,type_confusion,ORG,Studio Nile,PER,Studio Nile
+crf,gold_cv_012,cv,spurious,,,DATE,"Photoshop , Illustrator , Figma"
+crf,gold_cv_012,cv,spurious,,,PER,Graphic Designer
+crf,gold_cv_012,cv,spurious,,,PER,Junior Designer
+crf,gold_cv_012,cv,spurious,,,PER,Applied Arts
+zero_shot,gold_cv_012,cv,boundary,DATE,2018,DATE,2018 - 2021
+zero_shot,gold_cv_012,cv,missed,DATE,2021,,
+zero_shot,gold_cv_012,cv,type_confusion,LOC,Giza,ORG,Giza Experience Pixel Agency
+zero_shot,gold_cv_012,cv,missed,ORG,Pixel Agency,,
+comprehend,gold_cv_012,cv,boundary,DATE,2018,DATE,2018 - 2021
+comprehend,gold_cv_012,cv,missed,DATE,2021,,
+comprehend,gold_cv_012,cv,type_confusion,LOC,Giza,ORG,Giza Experience Pixel Agency
+comprehend,gold_cv_012,cv,missed,ORG,Pixel Agency,,
+comprehend,gold_cv_012,cv,boundary,ORG,Studio Nile,ORG,Nile
+comprehend,gold_cv_012,cv,spurious,,,DATE,Present
+comprehend,gold_cv_012,cv,spurious,,,ORG,BA
+comprehend,gold_cv_012,cv,spurious,,,ORG,Figma
+rules,gold_cv_013,cv,missed,LOC,Minya,,
+rules,gold_cv_013,cv,missed,ORG,El Shifa Pharmacies,,
+rules,gold_cv_013,cv,missed,ORG,Minya University,,
+rules,gold_cv_013,cv,missed,PER,Hossam Anwar,,
+spacy,gold_cv_013,cv,missed,DATE,2015,,
+spacy,gold_cv_013,cv,missed,DATE,2022,,
+spacy,gold_cv_013,cv,type_confusion,ORG,El Shifa Pharmacies,LOC,El Shifa Pharmacies
+spacy,gold_cv_013,cv,missed,ORG,Minya University,,
+crf,gold_cv_013,cv,missed,DATE,2015,,
+crf,gold_cv_013,cv,missed,DATE,2022,,
+crf,gold_cv_013,cv,boundary,DATE,2014,DATE,"Bachelor of Pharmacy , Minya University , 2014"
+crf,gold_cv_013,cv,missed,LOC,Minya,,
+crf,gold_cv_013,cv,type_confusion,ORG,El Shifa Pharmacies,PER,El Shifa
+crf,gold_cv_013,cv,missed,ORG,Minya University,,
+zero_shot,gold_cv_013,cv,type_confusion,ORG,Minya University,LOC,Minya
+rules,gold_cv_014,cv,missed,LOC,London,,
+rules,gold_cv_014,cv,missed,ORG,Brightwave Analytics,,
+rules,gold_cv_014,cv,missed,ORG,Thames Bank,,
+rules,gold_cv_014,cv,missed,ORG,University of Manchester,,
+rules,gold_cv_014,cv,missed,PER,Lara Mitchell,,
+spacy,gold_cv_014,cv,missed,DATE,2020,,
+spacy,gold_cv_014,cv,boundary,DATE,2016,DATE,2016 - 2020
+spacy,gold_cv_014,cv,missed,DATE,2020,,
+spacy,gold_cv_014,cv,missed,DATE,2016,,
+spacy,gold_cv_014,cv,boundary,ORG,Thames Bank,ORG,Present Thames Bank
+spacy,gold_cv_014,cv,type_confusion,PER,Lara Mitchell,ORG,Lara Mitchell Data Scientist
+spacy,gold_cv_014,cv,spurious,,,DATE,0188
+spacy,gold_cv_014,cv,spurious,,,ORG,Data Scientist
+spacy,gold_cv_014,cv,spurious,,,ORG,Data Science
+spacy,gold_cv_014,cv,spurious,,,ORG,Machine Learning
+spacy,gold_cv_014,cv,spurious,,,ORG,SQL
+crf,gold_cv_014,cv,boundary,DATE,2016,DATE,"University of Manchester , 2016"
+crf,gold_cv_014,cv,missed,LOC,London,,
+crf,gold_cv_014,cv,missed,ORG,Brightwave Analytics,,
+crf,gold_cv_014,cv,type_confusion,ORG,Thames Bank,PER,Thames Bank
+crf,gold_cv_014,cv,missed,ORG,University of Manchester,,
+zero_shot,gold_cv_014,cv,boundary,DATE,2016,DATE,2016 - 2020
+zero_shot,gold_cv_014,cv,missed,DATE,2020,,
+zero_shot,gold_cv_014,cv,spurious,,,ORG,AWS
+comprehend,gold_cv_014,cv,spurious,,,DATE,Present
+comprehend,gold_cv_014,cv,spurious,,,ORG,Data
+comprehend,gold_cv_014,cv,spurious,,,ORG,Data Scientist
+comprehend,gold_cv_014,cv,spurious,,,ORG,Analyst
+comprehend,gold_cv_014,cv,spurious,,,ORG,MSc Data Science
+comprehend,gold_cv_014,cv,spurious,,,ORG,AWS
+rules,gold_cv_015,cv,missed,LOC,Port Said,,
+rules,gold_cv_015,cv,missed,ORG,Suez Canal Power,,
+rules,gold_cv_015,cv,missed,ORG,Delta Electric Contracting,,
+rules,gold_cv_015,cv,missed,ORG,Port Said Technical School,,
+rules,gold_cv_015,cv,missed,PER,Karim Selim,,
+spacy,gold_cv_015,cv,boundary,DATE,2012,DATE,2012 - 2020
+spacy,gold_cv_015,cv,missed,DATE,2020,,
+spacy,gold_cv_015,cv,missed,DATE,2020,,
+spacy,gold_cv_015,cv,missed,LOC,Port Said,,
+spacy,gold_cv_015,cv,missed,ORG,Suez Canal Power,,
+spacy,gold_cv_015,cv,boundary,PER,Karim Selim,PER,Karim Selim Electrician
+crf,gold_cv_015,cv,type_confusion,ORG,Suez Canal Power,LOC,Suez
+crf,gold_cv_015,cv,boundary,ORG,Delta Electric Contracting,ORG,Delta Electric
+crf,gold_cv_015,cv,type_confusion,ORG,Port Said Technical School,LOC,Port Said
+crf,gold_cv_015,cv,spurious,,,PER,Canal Power
+crf,gold_cv_015,cv,spurious,,,PER,Technical School
+comprehend,gold_cv_015,cv,type_confusion,LOC,Port Said,ORG,Port Said Suez Canal Power
+comprehend,gold_cv_015,cv,missed,ORG,Suez Canal Power,,
+comprehend,gold_cv_015,cv,spurious,,,ORG,Electrician
+rules,gold_cv_016,cv,missed,LOC,Zagazig,,
+rules,gold_cv_016,cv,missed,ORG,Al Sharqia Dairy,,
+rules,gold_cv_016,cv,missed,ORG,Zagazig University,,
+rules,gold_cv_016,cv,missed,PER,Nesma Yehia,,
+spacy,gold_cv_016,cv,missed,DATE,2016,,
+spacy,gold_cv_016,cv,missed,DATE,2015,,
+spacy,gold_cv_016,cv,missed,LOC,Zagazig,,
+spacy,gold_cv_016,cv,type_confusion,ORG,Al Sharqia Dairy,PER,Al Sharqia Dairy
+spacy,gold_cv_016,cv,boundary,PER,Nesma Yehia,PER,Nesma Yehia - Accountant Contact
+spacy,gold_cv_016,cv,spurious,,,ORG,Communication
+spacy,gold_cv_016,cv,spurious,,,PER,nesma.yehia@mail.example
+spacy,gold_cv_016,cv,spurious,,,PRODUCT,Excel
+crf,gold_cv_016,cv,missed,LOC,Zagazig,,
+crf,gold_cv_016,cv,type_confusion,ORG,Al Sharqia Dairy,PER,Al Sharqia
+crf,gold_cv_016,cv,spurious,,,PER,BCom Accounting
+zero_shot,gold_cv_016,cv,type_confusion,ORG,Zagazig University,LOC,Zagazig
+zero_shot,gold_cv_016,cv,spurious,,,DATE,Present
+comprehend,gold_cv_016,cv,boundary,ORG,Al Sharqia Dairy,ORG,Al
+comprehend,gold_cv_016,cv,spurious,,,ORG,BCom Accounting
+comprehend,gold_cv_016,cv,spurious,,,PER,Sharqia
+rules,gold_cv_017,cv,missed,LOC,Casablanca,,
+rules,gold_cv_017,cv,missed,ORG,Hassan II University,,
+rules,gold_cv_017,cv,missed,PER,Ali Berkani,,
+spacy,gold_cv_017,cv,boundary,DATE,2013,DATE,2013 - 2017
+spacy,gold_cv_017,cv,missed,DATE,2017,,
+spacy,gold_cv_017,cv,boundary,PER,Ali Berkani,PER,Ali Berkani Based
+crf,gold_cv_017,cv,missed,DATE,2018,,
+crf,gold_cv_017,cv,missed,LOC,Casablanca,,
+rules,gold_cv_018,cv,missed,LOC,Alexandria,,
+rules,gold_cv_018,cv,missed,ORG,Etisalat,,
+rules,gold_cv_018,cv,missed,ORG,Alexandria University,,
+rules,gold_cv_018,cv,missed,PER,Mariam Boules,,
+spacy,gold_cv_018,cv,boundary,DATE,2019,DATE,2019 - 2025
+spacy,gold_cv_018,cv,missed,DATE,2025,,
+spacy,gold_cv_018,cv,missed,DATE,2018,,
+spacy,gold_cv_018,cv,missed,LOC,Alexandria,,
+spacy,gold_cv_018,cv,type_confusion,ORG,Etisalat,LOC,Etisalat
+spacy,gold_cv_018,cv,spurious,,,LOC,Cisco
+spacy,gold_cv_018,cv,spurious,,,ORG,Information Technology
+spacy,gold_cv_018,cv,spurious,,,PER,Linux
+crf,gold_cv_018,cv,boundary,DATE,2018,DATE,"2018 Networking , Cisco , Linux"
+crf,gold_cv_018,cv,type_confusion,LOC,Alexandria,PER,Alexandria Phone
+zero_shot,gold_cv_018,cv,boundary,DATE,2019,DATE,2019 - 2025
+zero_shot,gold_cv_018,cv,missed,DATE,2025,,
+zero_shot,gold_cv_018,cv,spurious,,,ORG,Cisco
+comprehend,gold_cv_018,cv,boundary,DATE,2019,DATE,2019 - 2025
+comprehend,gold_cv_018,cv,missed,DATE,2025,,
+comprehend,gold_cv_018,cv,spurious,,,ORG,BSc
+comprehend,gold_cv_018,cv,spurious,,,ORG,Cisco
+rules,gold_cv_019,cv,missed,LOC,Tanta,,
+rules,gold_cv_019,cv,missed,ORG,Smile Care Clinic,,
+rules,gold_cv_019,cv,missed,ORG,Tanta University,,
+rules,gold_cv_019,cv,missed,PER,Waleed Mansy,,
+spacy,gold_cv_019,cv,boundary,DATE,2018,DATE,2018 - Present
+spacy,gold_cv_019,cv,missed,DATE,2017,,
+spacy,gold_cv_019,cv,boundary,PER,Waleed Mansy,PER,Waleed Mansy Dentist
+spacy,gold_cv_019,cv,spurious,,,ORG,Dental Surgery
+crf,gold_cv_019,cv,type_confusion,ORG,Smile Care Clinic,PER,Care Clinic
+crf,gold_cv_019,cv,spurious,,,PER,Dental Surgery
+zero_shot,gold_cv_019,cv,type_confusion,ORG,Tanta University,LOC,Tanta
+zero_shot,gold_cv_019,cv,spurious,,,ORG,Doctor of Dental Surgery
+zero_shot,gold_cv_019,cv,spurious,,,PER,Dentist
+comprehend,gold_cv_019,cv,type_confusion,LOC,Tanta,ORG,Tanta
+comprehend,gold_cv_019,cv,spurious,,,DATE,Present
+rules,gold_cv_020,cv,missed,LOC,Cairo,,
+rules,gold_cv_020,cv,missed,ORG,Nile Logistics,,
+rules,gold_cv_020,cv,missed,ORG,Pearl Logistics,,
+rules,gold_cv_020,cv,missed,ORG,Arab Academy for Science and Technology,,
+rules,gold_cv_020,cv,missed,PER,Rana Selim,,
+spacy,gold_cv_020,cv,missed,DATE,2021,,
+spacy,gold_cv_020,cv,missed,DATE,2015,,
+spacy,gold_cv_020,cv,missed,DATE,2021,,
+spacy,gold_cv_020,cv,missed,DATE,2014,,
+spacy,gold_cv_020,cv,missed,ORG,Nile Logistics,,
+spacy,gold_cv_020,cv,missed,ORG,Pearl Logistics,,
+spacy,gold_cv_020,cv,boundary,PER,Rana Selim,PER,Rana Selim Operations
+spacy,gold_cv_020,cv,spurious,,,ORG,+20
+spacy,gold_cv_020,cv,spurious,,,PRODUCT,Excel
+crf,gold_cv_020,cv,boundary,DATE,2015,DATE,Supervisor - 2015 - 2021
+crf,gold_cv_020,cv,missed,DATE,2021,,
+crf,gold_cv_020,cv,boundary,DATE,2014,DATE,"2014 Supply Chain , Excel , Negotiation"
+crf,gold_cv_020,cv,missed,LOC,Cairo,,
+crf,gold_cv_020,cv,type_confusion,ORG,Arab Academy for Science and Technology,PER,Arab Academy
+zero_shot,gold_cv_020,cv,boundary,DATE,2015,DATE,2015 - 2021
+zero_shot,gold_cv_020,cv,missed,DATE,2021,,
+zero_shot,gold_cv_020,cv,type_confusion,LOC,Cairo,ORG,Cairo Nile Logistics
+zero_shot,gold_cv_020,cv,missed,ORG,Nile Logistics,,
+comprehend,gold_cv_020,cv,boundary,DATE,2015,DATE,2015 - 2021
+comprehend,gold_cv_020,cv,missed,DATE,2021,,

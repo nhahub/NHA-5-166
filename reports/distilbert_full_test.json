@@ -1,0 +1,64 @@
+{
+  "model_dir": "outputs\\distilbert-full\\model",
+  "split": "test",
+  "samples": 80,
+  "precision": 0.705685618729097,
+  "recall": 0.7576301615798923,
+  "f1": 0.7307359307359308,
+  "per_label": {
+    "DATE": {
+      "precision": 0.9430379746835443,
+      "recall": 1.0,
+      "f1-score": 0.9706840390879479,
+      "support": 149
+    },
+    "LOC": {
+      "precision": 0.6756756756756757,
+      "recall": 0.5952380952380952,
+      "f1-score": 0.6329113924050633,
+      "support": 84
+    },
+    "ORG": {
+      "precision": 0.423728813559322,
+      "recall": 0.5769230769230769,
+      "f1-score": 0.4885993485342019,
+      "support": 130
+    },
+    "PER": {
+      "precision": 0.797979797979798,
+      "recall": 0.8777777777777778,
+      "f1-score": 0.835978835978836,
+      "support": 90
+    },
+    "PRODUCT": {
+      "precision": 0.7352941176470589,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.6329113924050633,
+      "support": 45
+    },
+    "REF": {
+      "precision": 0.7857142857142857,
+      "recall": 0.7457627118644068,
+      "f1-score": 0.7652173913043477,
+      "support": 59
+    },
+    "micro avg": {
+      "precision": 0.705685618729097,
+      "recall": 0.7576301615798923,
+      "f1-score": 0.7307359307359308,
+      "support": 557
+    },
+    "macro avg": {
+      "precision": 0.7269051108766141,
+      "recall": 0.7252095362264854,
+      "f1-score": 0.7210503999525767,
+      "support": 557
+    },
+    "weighted avg": {
+      "precision": 0.7246278648415782,
+      "recall": 0.7576301615798923,
+      "f1-score": 0.7364117200697584,
+      "support": 557
+    }
+  }
+}

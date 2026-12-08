@@ -1,0 +1,14 @@
+{
+  "policy_name": "hybrid_v1",
+  "evaluation_components": "distilbert_aug_v2 + regex",
+  "core_6_labels_policy": "DistilBERT-aug-v2 base spans; Regex overrides overlapping REF/DATE patterns; GLiNER and AnalyzeExpense are not included in this evaluation",
+  "gliner_included": false,
+  "analyze_expense_included": false,
+  "training_constraint": "AWS SageMaker GPU quota rejected; trained and evaluated locally",
+  "clean_test_f1": 0.7387687188019968,
+  "clean_test_precision": 0.6883720930232559,
+  "clean_test_recall": 0.7971274685816876,
+  "ocr_test_f1": 0.7190635451505016,
+  "ocr_test_precision": 0.662557781201849,
+  "ocr_test_recall": 0.7861060329067642
+}

@@ -1,0 +1,166 @@
+@@ gold_cv_001
+[[Karim Abdelhamid::PER]]
+Backend developer
+[[Maadi::LOC]], [[Cairo::LOC]]
+
+Experience
+[[Pyramid Soft::ORG]] ([[2021::DATE]] - present)
+[[Nile Pay::ORG]] ([[2018::DATE]] - [[2021::DATE]])
+
+Education
+BSc Computer Engineering, [[Alexandria University::ORG]], class of [[2018::DATE]]
+
+@@ gold_cv_002 extras
+[[Salma Rizk::PER]]
+{{Data Analyst::JOB_TITLE}}
+{{salma.rizk@mail.example::EMAIL_ADDRESS}} | {{+20 100 555 0101::PHONE}}
+[[Giza::LOC]]
+
+Experience
+{{Data Analyst::JOB_TITLE}}, [[Delta Pharma::ORG]] ([[2022::DATE]] - Present)
+Education
+{{BSc Statistics::DEGREE}}, {{[[Cairo University::ORG]]::UNIVERSITY}}, [[2021::DATE]]
+Skills: {{SQL::SKILL}}, {{Power BI::SKILL}}, {{Python::SKILL}}
+
+@@ gold_cv_003
+[[Marwa Gamal::PER]]
+Accountant based in [[Tanta::LOC]]
+[[2019::DATE]] - [[2024::DATE]]: [[Nile Cotton Co::ORG]], senior accountant
+[[2015::DATE]] - [[2019::DATE]]: [[Tanta University::ORG]], teaching assistant
+Graduated [[2014::DATE]]
+
+@@ gold_cv_004 extras
+[[Mostafa Elshazly::PER]] - {{Network Engineer::JOB_TITLE}}
+Email: {{m.elshazly@mail.example::EMAIL_ADDRESS}}
+Phone: {{+20 111 555 0120::PHONE}}
+Work history:
+[[Telecom Egypt::ORG]], {{Network Engineer::JOB_TITLE}}, [[2020::DATE]] - [[2024::DATE]]
+[[Vodafone::ORG]], {{Support Engineer::JOB_TITLE}}, [[2017::DATE]] - [[2020::DATE]]
+Education: {{BSc Electronics and Communications::DEGREE}} from {{[[Ain Shams University::ORG]]::UNIVERSITY}} ([[2016::DATE]])
+Skills: {{Cisco::SKILL}}, {{Networking::SKILL}}, {{Linux::SKILL}}
+
+@@ gold_cv_005
+[[Layla Hosny::PER]]
+Marketing specialist | [[Alexandria::LOC]]
+Experience: [[Zahra Cosmetics::ORG]] ([[2021::DATE]] - Present), [[Pixel Agency::ORG]] ([[2018::DATE]] - [[2021::DATE]])
+Studied at [[Alexandria University::ORG]], graduated [[2017::DATE]]
+Fluent in Arabic and English.
+
+@@ gold_cv_006 extras
+CURRICULUM VITAE
+[[Omar Fawzy::PER]]
+Address: [[Nasr City::LOC]], [[Cairo::LOC]]
+Mobile: {{+20 102 555 0145::PHONE}}
+E-mail: {{omar.fawzy@mail.example::EMAIL_ADDRESS}}
+
+Objective: seeking a position as {{Software Engineer::JOB_TITLE}}.
+Experience: {{Software Engineer::JOB_TITLE}} at [[Pyramid Soft::ORG]], [[2019::DATE]] - [[2023::DATE]]
+Education: {{BSc Computer Engineering::DEGREE}}, {{[[Alexandria University::ORG]]::UNIVERSITY}}, [[2018::DATE]]
+Skills: {{Java::SKILL}}; {{Docker::SKILL}}; {{AWS::SKILL}}; {{Spring Boot::SKILL}}
+
+@@ gold_cv_007
+[[Nour Elsayed::PER]]
+HR officer - [[Mansoura::LOC]]
+[[Nile Foods::ORG]], [[2020::DATE]] to date
+[[Mansoura University::ORG]], [[2017::DATE]] - [[2019::DATE]], Diploma in Human Resources
+
+@@ gold_cv_008 extras
+[[Heba Magdy::PER]]
+{{Project Manager::JOB_TITLE}} | [[Dubai::LOC]]
+{{heba.magdy@mail.example::EMAIL_ADDRESS}}
+
+[[Marina Developments::ORG]]: {{Project Manager::JOB_TITLE}} ([[2018::DATE]] - Present)
+[[Cairo Contracting::ORG]]: {{Site Engineer::JOB_TITLE}} ([[2012::DATE]] - [[2018::DATE]])
+{{MSc Construction Management::DEGREE}}, {{[[American University in Cairo::ORG]]::UNIVERSITY}}, [[2016::DATE]]
+Skills: {{Primavera::SKILL}}, {{Project Management::SKILL}}, {{AutoCAD::SKILL}}
+
+@@ gold_cv_009
+Profile
+[[Seif Raafat::PER]]
+Mechanical engineer from [[Suez::LOC]] with 8 years at [[Canal Shipyards::ORG]] ([[2016::DATE]] - [[2024::DATE]]).
+BSc Mechanical Engineering, [[Suez Canal University::ORG]], [[2015::DATE]]
+
+@@ gold_cv_010 extras
+[[Dalia Fathy::PER]], {{Sales Manager::JOB_TITLE}}
+{{dalia.fathy@mail.example::EMAIL_ADDRESS}}
+{{+20 100 555 0177::PHONE}}
+[[Riyadh::LOC]]
+
+[[Gulf Appliances::ORG]] - {{Sales Manager::JOB_TITLE}}, [[2019::DATE]] to [[2025::DATE]]
+[[Cairo Electronics Store::ORG]] - {{Sales Representative::JOB_TITLE}}, [[2014::DATE]] to [[2019::DATE]]
+{{BA Business Administration::DEGREE}}, {{[[Helwan University::ORG]]::UNIVERSITY}}, [[2013::DATE]]
+{{Negotiation::SKILL}}, {{Excel::SKILL}}, {{Communication::SKILL}}
+
+@@ gold_cv_011
+[[Youssef Maher::PER]]
+Graduate of [[Assiut University::ORG]] ([[2024::DATE]]), looking for junior roles in [[Assiut::LOC]] or [[Cairo::LOC]]. Internship at [[Upper Egypt Bank::ORG]] in [[2023::DATE]].
+
+@@ gold_cv_012 extras
+[[Mai Zakaria::PER]]
+{{Graphic Designer::JOB_TITLE}}
+{{mai.zakaria@mail.example::EMAIL_ADDRESS}} | {{01055550123::PHONE}}
+[[Giza::LOC]]
+
+Experience
+[[Pixel Agency::ORG]], {{Graphic Designer::JOB_TITLE}}, [[2021::DATE]] - Present
+[[Studio Nile::ORG]], {{Junior Designer::JOB_TITLE}}, [[2018::DATE]] - [[2021::DATE]]
+Education
+{{BA Applied Arts::DEGREE}}, {{[[Helwan University::ORG]]::UNIVERSITY}}, [[2017::DATE]]
+Skills: {{Photoshop::SKILL}}, {{Illustrator::SKILL}}, {{Figma::SKILL}}
+
+@@ gold_cv_013
+Curriculum vitae of [[Hossam Anwar::PER]], pharmacist. Worked at [[El Shifa Pharmacies::ORG]] in [[Minya::LOC]] between [[2015::DATE]] and [[2022::DATE]]. Bachelor of Pharmacy, [[Minya University::ORG]], [[2014::DATE]].
+
+@@ gold_cv_014 extras
+[[Lara Mitchell::PER]]
+{{Data Scientist::JOB_TITLE}}, [[London::LOC]]
+{{lara.mitchell@mail.example::EMAIL_ADDRESS}}
+{{+44 20 5550 0188::PHONE}}
+
+[[Brightwave Analytics::ORG]], {{Data Scientist::JOB_TITLE}}, [[2020::DATE]] - Present
+[[Thames Bank::ORG]], {{Analyst::JOB_TITLE}}, [[2016::DATE]] - [[2020::DATE]]
+{{MSc Data Science::DEGREE}}, {{[[University of Manchester::ORG]]::UNIVERSITY}}, [[2016::DATE]]
+{{Python::SKILL}}, {{Machine Learning::SKILL}}, {{SQL::SKILL}}, {{AWS::SKILL}}
+
+@@ gold_cv_015
+[[Karim Selim::PER]]
+Electrician
+[[Port Said::LOC]]
+[[Suez Canal Power::ORG]], [[2012::DATE]] - [[2020::DATE]]
+[[Delta Electric Contracting::ORG]], [[2020::DATE]] - Present
+Technical diploma, [[Port Said Technical School::ORG]], [[2011::DATE]]
+
+@@ gold_cv_016 extras
+[[Nesma Yehia::PER]] - {{Accountant::JOB_TITLE}}
+Contact: {{nesma.yehia@mail.example::EMAIL_ADDRESS}}, {{+20 120 555 0111::PHONE}}
+Based in [[Zagazig::LOC]]
+Employment: [[Al Sharqia Dairy::ORG]], {{Accountant::JOB_TITLE}}, [[2016::DATE]] - Present
+Qualification: {{BCom Accounting::DEGREE}}, {{[[Zagazig University::ORG]]::UNIVERSITY}}, [[2015::DATE]]
+Tools: {{Excel::SKILL}}, {{SAP::SKILL}}, {{Communication::SKILL}}
+
+@@ gold_cv_017
+[[Ali Berkani::PER]]
+Based in [[Casablanca::LOC]]. Freelance translator since [[2018::DATE]]. Studied at [[Hassan II University::ORG]] ([[2013::DATE]] - [[2017::DATE]]).
+
+@@ gold_cv_018 extras
+RESUME
+[[Mariam Boules::PER]]
+{{Network Engineer::JOB_TITLE}} - [[Alexandria::LOC]]
+Phone {{+20 103 555 0166::PHONE}}, email {{mariam.boules@mail.example::EMAIL_ADDRESS}}
+[[Etisalat::ORG]] ([[2019::DATE]] - [[2025::DATE]])
+{{BSc Information Technology::DEGREE}}, {{[[Alexandria University::ORG]]::UNIVERSITY}}, [[2018::DATE]]
+{{Networking::SKILL}}, {{Cisco::SKILL}}, {{Linux::SKILL}}
+
+@@ gold_cv_019
+[[Waleed Mansy::PER]]
+Dentist at [[Smile Care Clinic::ORG]], [[Tanta::LOC]] ([[2018::DATE]] - Present)
+Doctor of Dental Surgery, [[Tanta University::ORG]], [[2017::DATE]]
+
+@@ gold_cv_020 extras
+[[Rana Selim::PER]]
+{{Operations Manager::JOB_TITLE}}
+{{rana.selim@mail.example::EMAIL_ADDRESS}} | {{+20 100 555 0199::PHONE}} | [[Cairo::LOC]]
+[[Nile Logistics::ORG]] - {{Operations Manager::JOB_TITLE}} - [[2021::DATE]] - Present
+[[Pearl Logistics::ORG]] - {{Supervisor::JOB_TITLE}} - [[2015::DATE]] - [[2021::DATE]]
+{{MBA::DEGREE}}, {{[[Arab Academy for Science and Technology::ORG]]::UNIVERSITY}}, [[2014::DATE]]
+{{Supply Chain::SKILL}}, {{Excel::SKILL}}, {{Negotiation::SKILL}}

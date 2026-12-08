@@ -1,0 +1,104 @@
+{
+  "file": "email_00002.pdf",
+  "input": "pdf_text_layer",
+  "mode": "hybrid",
+  "doc_type": "email",
+  "entities": [
+    {
+      "text": "Jared Andersen",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 6,
+      "end": 20,
+      "conflict": false
+    },
+    {
+      "text": "jared.andersen@rayaholding.com",
+      "label": "EMAIL_ADDRESS",
+      "source": "regex",
+      "start": 22,
+      "end": 52,
+      "conflict": false
+    },
+    {
+      "text": "TKT#2088",
+      "label": "REF",
+      "source": "distilbert_aug_v2",
+      "start": 69,
+      "end": 77,
+      "conflict": false
+    },
+    {
+      "text": "Sara Ibrahim",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 104,
+      "end": 116,
+      "conflict": false
+    },
+    {
+      "text": "Stevens Industries",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 142,
+      "end": 160,
+      "conflict": false
+    },
+    {
+      "text": "Riyadh",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 173,
+      "end": 179,
+      "conflict": false
+    },
+    {
+      "text": "28-Nov-2023",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 183,
+      "end": 194,
+      "conflict": false
+    },
+    {
+      "text": "TKT#2088",
+      "label": "REF",
+      "source": "distilbert_aug_v2",
+      "start": 206,
+      "end": 214,
+      "conflict": false
+    },
+    {
+      "text": "jared.andersen@rayaholding.com",
+      "label": "EMAIL_ADDRESS",
+      "source": "regex",
+      "start": 232,
+      "end": 262,
+      "conflict": false
+    },
+    {
+      "text": "+20 11 3687 1824",
+      "label": "PHONE",
+      "source": "regex",
+      "start": 271,
+      "end": 287,
+      "conflict": false
+    },
+    {
+      "text": "Jared Andersen",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 303,
+      "end": 317,
+      "conflict": false
+    },
+    {
+      "text": "Raya Holding",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 319,
+      "end": 331,
+      "conflict": false
+    }
+  ]
+}

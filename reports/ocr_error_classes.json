@@ -1,0 +1,27 @@
+{
+  "totals": {
+    "case_change": 22,
+    "deleted_character": 4,
+    "other": 1,
+    "split_word": 1,
+    "l_vs_1": 4
+  },
+  "by_doc_type": {
+    "invoice": {
+      "case_change": 10
+    },
+    "purchase_order": {
+      "case_change": 12,
+      "deleted_character": 2,
+      "other": 1
+    },
+    "email": {
+      "split_word": 1
+    },
+    "cv": {
+      "l_vs_1": 4,
+      "deleted_character": 2
+    }
+  },
+  "missing_ocr_records": 0
+}

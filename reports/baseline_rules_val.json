@@ -1,0 +1,60 @@
+{
+  "overall": {
+    "precision": 0.5749,
+    "recall": 0.1687,
+    "f1": 0.2609,
+    "tp": 637,
+    "fp": 471,
+    "fn": 3139
+  },
+  "per_entity": {
+    "DATE": {
+      "precision": 0.567,
+      "recall": 0.5281,
+      "f1": 0.5469,
+      "tp": 554,
+      "fp": 423,
+      "fn": 495
+    },
+    "LOC": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 465
+    },
+    "ORG": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 869
+    },
+    "PER": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 635
+    },
+    "PRODUCT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 434
+    },
+    "REF": {
+      "precision": 0.6336,
+      "recall": 0.2562,
+      "f1": 0.3648,
+      "tp": 83,
+      "fp": 48,
+      "fn": 241
+    }
+  }
+}
