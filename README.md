@@ -114,3 +114,6 @@ Notes:
 ## 11. Examples
 
 `examples/` contains 8 input/output JSON files (2 per document type).
+## Model
+1. Download model.tar.gz from https://github.com/nhahub/NHA-5-166/releases/tag/v1.0
+2. Extract it into outputs/distilbert-aug-v2/model/
