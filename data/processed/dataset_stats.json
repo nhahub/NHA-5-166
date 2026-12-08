@@ -1,0 +1,68 @@
+{
+  "train": {
+    "split": "train",
+    "docs": 1600,
+    "by_type": {
+      "invoice": 400,
+      "purchase_order": 400,
+      "email": 400,
+      "cv": 400
+    },
+    "core_entities": {
+      "REF": 1406,
+      "DATE": 3502,
+      "ORG": 3516,
+      "LOC": 1768,
+      "PER": 2469,
+      "PRODUCT": 1339
+    },
+    "tokens_mean": 74.2,
+    "tokens_max": 118,
+    "over_128": 0,
+    "over_256": 0
+  },
+  "val": {
+    "split": "val",
+    "docs": 400,
+    "by_type": {
+      "email": 100,
+      "cv": 100,
+      "purchase_order": 100,
+      "invoice": 100
+    },
+    "core_entities": {
+      "ORG": 869,
+      "REF": 324,
+      "PRODUCT": 434,
+      "LOC": 465,
+      "DATE": 1049,
+      "PER": 635
+    },
+    "tokens_mean": 81.2,
+    "tokens_max": 129,
+    "over_128": 1,
+    "over_256": 0
+  },
+  "test": {
+    "split": "test",
+    "docs": 80,
+    "by_type": {
+      "invoice": 20,
+      "purchase_order": 20,
+      "email": 20,
+      "cv": 20
+    },
+    "core_entities": {
+      "ORG": 130,
+      "LOC": 84,
+      "REF": 59,
+      "DATE": 149,
+      "PER": 90,
+      "PRODUCT": 45
+    },
+    "tokens_mean": 38.7,
+    "tokens_max": 79,
+    "over_128": 0,
+    "over_256": 0
+  }
+}

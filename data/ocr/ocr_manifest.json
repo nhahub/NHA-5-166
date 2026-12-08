@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "gold_invoice_001",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_001.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_001.png"
+  },
+  {
+    "id": "gold_invoice_002",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_002.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_002.png"
+  },
+  {
+    "id": "gold_invoice_003",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_003.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_003.png"
+  },
+  {
+    "id": "gold_invoice_004",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_004.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_004.png"
+  },
+  {
+    "id": "gold_invoice_005",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_005.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_005.png"
+  },
+  {
+    "id": "gold_invoice_006",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_006.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_006.png"
+  },
+  {
+    "id": "gold_invoice_007",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_007.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_007.png"
+  },
+  {
+    "id": "gold_invoice_008",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_008.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_008.png"
+  },
+  {
+    "id": "gold_invoice_009",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_009.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_009.png"
+  },
+  {
+    "id": "gold_invoice_010",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_010.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_010.png"
+  },
+  {
+    "id": "gold_invoice_011",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_011.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_011.png"
+  },
+  {
+    "id": "gold_invoice_012",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_012.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_012.png"
+  },
+  {
+    "id": "gold_invoice_013",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_013.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_013.png"
+  },
+  {
+    "id": "gold_invoice_014",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_014.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_014.png"
+  },
+  {
+    "id": "gold_invoice_015",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_015.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_015.png"
+  },
+  {
+    "id": "gold_invoice_016",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_016.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_016.png"
+  },
+  {
+    "id": "gold_invoice_017",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_017.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_017.png"
+  },
+  {
+    "id": "gold_invoice_018",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_018.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_018.png"
+  },
+  {
+    "id": "gold_invoice_019",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_019.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_019.png"
+  },
+  {
+    "id": "gold_invoice_020",
+    "source": "gold",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_invoice_020.pdf",
+    "png_path": "data/images/ocr_png\\gold_invoice_020.png"
+  },
+  {
+    "id": "gold_purchase_order_001",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_001.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_001.png"
+  },
+  {
+    "id": "gold_purchase_order_002",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_002.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_002.png"
+  },
+  {
+    "id": "gold_purchase_order_003",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_003.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_003.png"
+  },
+  {
+    "id": "gold_purchase_order_004",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_004.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_004.png"
+  },
+  {
+    "id": "gold_purchase_order_005",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_005.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_005.png"
+  },
+  {
+    "id": "gold_purchase_order_006",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_006.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_006.png"
+  },
+  {
+    "id": "gold_purchase_order_007",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_007.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_007.png"
+  },
+  {
+    "id": "gold_purchase_order_008",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_008.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_008.png"
+  },
+  {
+    "id": "gold_purchase_order_009",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_009.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_009.png"
+  },
+  {
+    "id": "gold_purchase_order_010",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_010.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_010.png"
+  },
+  {
+    "id": "gold_purchase_order_011",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_011.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_011.png"
+  },
+  {
+    "id": "gold_purchase_order_012",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_012.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_012.png"
+  },
+  {
+    "id": "gold_purchase_order_013",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_013.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_013.png"
+  },
+  {
+    "id": "gold_purchase_order_014",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_014.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_014.png"
+  },
+  {
+    "id": "gold_purchase_order_015",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_015.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_015.png"
+  },
+  {
+    "id": "gold_purchase_order_016",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_016.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_016.png"
+  },
+  {
+    "id": "gold_purchase_order_017",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_017.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_017.png"
+  },
+  {
+    "id": "gold_purchase_order_018",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_018.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_018.png"
+  },
+  {
+    "id": "gold_purchase_order_019",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_019.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_019.png"
+  },
+  {
+    "id": "gold_purchase_order_020",
+    "source": "gold",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_purchase_order_020.pdf",
+    "png_path": "data/images/ocr_png\\gold_purchase_order_020.png"
+  },
+  {
+    "id": "gold_email_001",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_001.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_001.png"
+  },
+  {
+    "id": "gold_email_002",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_002.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_002.png"
+  },
+  {
+    "id": "gold_email_003",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_003.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_003.png"
+  },
+  {
+    "id": "gold_email_004",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_004.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_004.png"
+  },
+  {
+    "id": "gold_email_005",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_005.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_005.png"
+  },
+  {
+    "id": "gold_email_006",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_006.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_006.png"
+  },
+  {
+    "id": "gold_email_007",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_007.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_007.png"
+  },
+  {
+    "id": "gold_email_008",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_008.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_008.png"
+  },
+  {
+    "id": "gold_email_009",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_009.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_009.png"
+  },
+  {
+    "id": "gold_email_010",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_010.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_010.png"
+  },
+  {
+    "id": "gold_email_011",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_011.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_011.png"
+  },
+  {
+    "id": "gold_email_012",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_012.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_012.png"
+  },
+  {
+    "id": "gold_email_013",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_013.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_013.png"
+  },
+  {
+    "id": "gold_email_014",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_014.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_014.png"
+  },
+  {
+    "id": "gold_email_015",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_015.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_015.png"
+  },
+  {
+    "id": "gold_email_016",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_016.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_016.png"
+  },
+  {
+    "id": "gold_email_017",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_017.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_017.png"
+  },
+  {
+    "id": "gold_email_018",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_018.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_018.png"
+  },
+  {
+    "id": "gold_email_019",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_019.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_019.png"
+  },
+  {
+    "id": "gold_email_020",
+    "source": "gold",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_email_020.pdf",
+    "png_path": "data/images/ocr_png\\gold_email_020.png"
+  },
+  {
+    "id": "gold_cv_001",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_001.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_001.png"
+  },
+  {
+    "id": "gold_cv_002",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_002.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_002.png"
+  },
+  {
+    "id": "gold_cv_003",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_003.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_003.png"
+  },
+  {
+    "id": "gold_cv_004",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_004.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_004.png"
+  },
+  {
+    "id": "gold_cv_005",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_005.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_005.png"
+  },
+  {
+    "id": "gold_cv_006",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_006.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_006.png"
+  },
+  {
+    "id": "gold_cv_007",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_007.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_007.png"
+  },
+  {
+    "id": "gold_cv_008",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_008.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_008.png"
+  },
+  {
+    "id": "gold_cv_009",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_009.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_009.png"
+  },
+  {
+    "id": "gold_cv_010",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_010.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_010.png"
+  },
+  {
+    "id": "gold_cv_011",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_011.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_011.png"
+  },
+  {
+    "id": "gold_cv_012",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_012.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_012.png"
+  },
+  {
+    "id": "gold_cv_013",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_013.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_013.png"
+  },
+  {
+    "id": "gold_cv_014",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_014.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_014.png"
+  },
+  {
+    "id": "gold_cv_015",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_015.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_015.png"
+  },
+  {
+    "id": "gold_cv_016",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_016.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_016.png"
+  },
+  {
+    "id": "gold_cv_017",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_017.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_017.png"
+  },
+  {
+    "id": "gold_cv_018",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_018.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_018.png"
+  },
+  {
+    "id": "gold_cv_019",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_019.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_019.png"
+  },
+  {
+    "id": "gold_cv_020",
+    "source": "gold",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\gold_cv_020.pdf",
+    "png_path": "data/images/ocr_png\\gold_cv_020.png"
+  },
+  {
+    "id": "invoice_val_00087",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00087.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00087.png"
+  },
+  {
+    "id": "invoice_val_00002",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00002.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00002.png"
+  },
+  {
+    "id": "invoice_val_00062",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00062.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00062.png"
+  },
+  {
+    "id": "invoice_val_00086",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00086.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00086.png"
+  },
+  {
+    "id": "invoice_val_00071",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00071.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00071.png"
+  },
+  {
+    "id": "invoice_val_00076",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00076.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00076.png"
+  },
+  {
+    "id": "invoice_val_00066",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00066.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00066.png"
+  },
+  {
+    "id": "invoice_val_00095",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00095.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00095.png"
+  },
+  {
+    "id": "invoice_val_00024",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00024.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00024.png"
+  },
+  {
+    "id": "invoice_val_00013",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00013.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00013.png"
+  },
+  {
+    "id": "invoice_val_00068",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00068.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00068.png"
+  },
+  {
+    "id": "invoice_val_00073",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00073.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00073.png"
+  },
+  {
+    "id": "invoice_val_00030",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00030.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00030.png"
+  },
+  {
+    "id": "invoice_val_00070",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00070.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00070.png"
+  },
+  {
+    "id": "invoice_val_00006",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00006.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00006.png"
+  },
+  {
+    "id": "invoice_val_00004",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00004.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00004.png"
+  },
+  {
+    "id": "invoice_val_00029",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00029.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00029.png"
+  },
+  {
+    "id": "invoice_val_00014",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00014.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00014.png"
+  },
+  {
+    "id": "invoice_val_00016",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00016.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00016.png"
+  },
+  {
+    "id": "invoice_val_00064",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00064.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00064.png"
+  },
+  {
+    "id": "invoice_val_00089",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00089.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00089.png"
+  },
+  {
+    "id": "invoice_val_00049",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00049.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00049.png"
+  },
+  {
+    "id": "invoice_val_00017",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00017.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00017.png"
+  },
+  {
+    "id": "invoice_val_00040",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00040.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00040.png"
+  },
+  {
+    "id": "invoice_val_00045",
+    "source": "synthetic",
+    "doc_type": "invoice",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\invoice_val_00045.pdf",
+    "png_path": "data/images/ocr_png\\invoice_val_00045.png"
+  },
+  {
+    "id": "purchase_order_val_00070",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00070.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00070.png"
+  },
+  {
+    "id": "purchase_order_val_00002",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00002.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00002.png"
+  },
+  {
+    "id": "purchase_order_val_00058",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00058.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00058.png"
+  },
+  {
+    "id": "purchase_order_val_00086",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00086.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00086.png"
+  },
+  {
+    "id": "purchase_order_val_00097",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00097.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00097.png"
+  },
+  {
+    "id": "purchase_order_val_00079",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00079.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00079.png"
+  },
+  {
+    "id": "purchase_order_val_00020",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00020.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00020.png"
+  },
+  {
+    "id": "purchase_order_val_00019",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00019.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00019.png"
+  },
+  {
+    "id": "purchase_order_val_00077",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00077.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00077.png"
+  },
+  {
+    "id": "purchase_order_val_00067",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00067.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00067.png"
+  },
+  {
+    "id": "purchase_order_val_00040",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00040.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00040.png"
+  },
+  {
+    "id": "purchase_order_val_00083",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00083.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00083.png"
+  },
+  {
+    "id": "purchase_order_val_00082",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00082.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00082.png"
+  },
+  {
+    "id": "purchase_order_val_00095",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00095.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00095.png"
+  },
+  {
+    "id": "purchase_order_val_00053",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00053.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00053.png"
+  },
+  {
+    "id": "purchase_order_val_00073",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00073.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00073.png"
+  },
+  {
+    "id": "purchase_order_val_00080",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00080.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00080.png"
+  },
+  {
+    "id": "purchase_order_val_00010",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00010.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00010.png"
+  },
+  {
+    "id": "purchase_order_val_00062",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00062.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00062.png"
+  },
+  {
+    "id": "purchase_order_val_00045",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00045.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00045.png"
+  },
+  {
+    "id": "purchase_order_val_00098",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00098.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00098.png"
+  },
+  {
+    "id": "purchase_order_val_00026",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00026.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00026.png"
+  },
+  {
+    "id": "purchase_order_val_00091",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00091.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00091.png"
+  },
+  {
+    "id": "purchase_order_val_00015",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00015.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00015.png"
+  },
+  {
+    "id": "purchase_order_val_00069",
+    "source": "synthetic",
+    "doc_type": "purchase_order",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\purchase_order_val_00069.pdf",
+    "png_path": "data/images/ocr_png\\purchase_order_val_00069.png"
+  },
+  {
+    "id": "email_val_00032",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00032.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00032.png"
+  },
+  {
+    "id": "email_val_00013",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00013.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00013.png"
+  },
+  {
+    "id": "email_val_00003",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00003.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00003.png"
+  },
+  {
+    "id": "email_val_00045",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00045.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00045.png"
+  },
+  {
+    "id": "email_val_00021",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00021.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00021.png"
+  },
+  {
+    "id": "email_val_00082",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00082.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00082.png"
+  },
+  {
+    "id": "email_val_00014",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00014.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00014.png"
+  },
+  {
+    "id": "email_val_00066",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00066.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00066.png"
+  },
+  {
+    "id": "email_val_00093",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00093.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00093.png"
+  },
+  {
+    "id": "email_val_00024",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00024.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00024.png"
+  },
+  {
+    "id": "email_val_00007",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00007.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00007.png"
+  },
+  {
+    "id": "email_val_00031",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00031.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00031.png"
+  },
+  {
+    "id": "email_val_00073",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00073.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00073.png"
+  },
+  {
+    "id": "email_val_00017",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00017.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00017.png"
+  },
+  {
+    "id": "email_val_00000",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00000.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00000.png"
+  },
+  {
+    "id": "email_val_00036",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00036.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00036.png"
+  },
+  {
+    "id": "email_val_00060",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00060.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00060.png"
+  },
+  {
+    "id": "email_val_00090",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00090.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00090.png"
+  },
+  {
+    "id": "email_val_00089",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00089.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00089.png"
+  },
+  {
+    "id": "email_val_00011",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00011.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00011.png"
+  },
+  {
+    "id": "email_val_00039",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00039.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00039.png"
+  },
+  {
+    "id": "email_val_00099",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00099.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00099.png"
+  },
+  {
+    "id": "email_val_00041",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00041.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00041.png"
+  },
+  {
+    "id": "email_val_00047",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00047.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00047.png"
+  },
+  {
+    "id": "email_val_00033",
+    "source": "synthetic",
+    "doc_type": "email",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\email_val_00033.pdf",
+    "png_path": "data/images/ocr_png\\email_val_00033.png"
+  },
+  {
+    "id": "cv_val_00020",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00020.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00020.png"
+  },
+  {
+    "id": "cv_val_00043",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00043.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00043.png"
+  },
+  {
+    "id": "cv_val_00062",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00062.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00062.png"
+  },
+  {
+    "id": "cv_val_00027",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00027.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00027.png"
+  },
+  {
+    "id": "cv_val_00033",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00033.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00033.png"
+  },
+  {
+    "id": "cv_val_00038",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00038.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00038.png"
+  },
+  {
+    "id": "cv_val_00084",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00084.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00084.png"
+  },
+  {
+    "id": "cv_val_00057",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00057.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00057.png"
+  },
+  {
+    "id": "cv_val_00024",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00024.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00024.png"
+  },
+  {
+    "id": "cv_val_00031",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00031.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00031.png"
+  },
+  {
+    "id": "cv_val_00012",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00012.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00012.png"
+  },
+  {
+    "id": "cv_val_00018",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00018.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00018.png"
+  },
+  {
+    "id": "cv_val_00075",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00075.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00075.png"
+  },
+  {
+    "id": "cv_val_00000",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00000.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00000.png"
+  },
+  {
+    "id": "cv_val_00001",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00001.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00001.png"
+  },
+  {
+    "id": "cv_val_00047",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00047.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00047.png"
+  },
+  {
+    "id": "cv_val_00022",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00022.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00022.png"
+  },
+  {
+    "id": "cv_val_00088",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00088.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00088.png"
+  },
+  {
+    "id": "cv_val_00046",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00046.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00046.png"
+  },
+  {
+    "id": "cv_val_00032",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00032.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00032.png"
+  },
+  {
+    "id": "cv_val_00002",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00002.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00002.png"
+  },
+  {
+    "id": "cv_val_00074",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00074.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00074.png"
+  },
+  {
+    "id": "cv_val_00049",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "clean",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00049.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00049.png"
+  },
+  {
+    "id": "cv_val_00039",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "serif",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00039.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00039.png"
+  },
+  {
+    "id": "cv_val_00055",
+    "source": "synthetic",
+    "doc_type": "cv",
+    "layout": "mono",
+    "pages": 1,
+    "pdf_path": "data/images/ocr_pdf\\cv_val_00055.pdf",
+    "png_path": "data/images/ocr_png\\cv_val_00055.png"
+  }
+]

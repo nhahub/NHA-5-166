@@ -1,0 +1,72 @@
+{
+  "file": "invoice_00000.pdf",
+  "input": "pdf_text_layer",
+  "mode": "zeroshot",
+  "doc_type": "invoice",
+  "entities": [
+    {
+      "text": "Telecom Egypt",
+      "label": "ORG",
+      "source": "zero_shot",
+      "start": 36,
+      "end": 49,
+      "conflict": false
+    },
+    {
+      "text": "02-Apr-2024",
+      "label": "DATE",
+      "source": "zero_shot",
+      "start": 53,
+      "end": 64,
+      "conflict": false
+    },
+    {
+      "text": "Wilson Systems",
+      "label": "ORG",
+      "source": "zero_shot",
+      "start": 68,
+      "end": 82,
+      "conflict": false
+    },
+    {
+      "text": "Wayne\nHunt",
+      "label": "PER",
+      "source": "zero_shot",
+      "start": 84,
+      "end": 94,
+      "conflict": false
+    },
+    {
+      "text": "Amman",
+      "label": "LOC",
+      "source": "zero_shot",
+      "start": 97,
+      "end": 102,
+      "conflict": false
+    },
+    {
+      "text": "Lenovo ThinkPad T14",
+      "label": "PRODUCT",
+      "source": "zero_shot",
+      "start": 118,
+      "end": 137,
+      "conflict": false
+    },
+    {
+      "text": "Apr 17, 2024",
+      "label": "DATE",
+      "source": "zero_shot",
+      "start": 194,
+      "end": 206,
+      "conflict": false
+    },
+    {
+      "text": "invoice number",
+      "label": "REF",
+      "source": "zero_shot",
+      "start": 275,
+      "end": 289,
+      "conflict": false
+    }
+  ]
+}

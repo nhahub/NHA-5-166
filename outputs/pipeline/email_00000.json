@@ -1,0 +1,103 @@
+{
+  "file": "email_00000.pdf",
+  "input": "pdf_text_layer",
+  "doc_type": "email",
+  "entities": [
+    {
+      "text": "TKT-20733",
+      "label": "REF",
+      "source": "distilbert_aug_v2",
+      "start": 15,
+      "end": 24,
+      "conflict": false
+    },
+    {
+      "text": "Thomas Martinez",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 44,
+      "end": 59,
+      "conflict": false
+    },
+    {
+      "text": "Atkins Industries",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 84,
+      "end": 101,
+      "conflict": false
+    },
+    {
+      "text": "TKT-20733",
+      "label": "REF",
+      "source": "distilbert_aug_v2",
+      "start": 115,
+      "end": 124,
+      "conflict": false
+    },
+    {
+      "text": "HP ProDesk 400",
+      "label": "PRODUCT",
+      "source": "distilbert_aug_v2",
+      "start": 133,
+      "end": 147,
+      "conflict": false
+    },
+    {
+      "text": "Luxor",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 160,
+      "end": 165,
+      "conflict": false
+    },
+    {
+      "text": "Mar 2, 2026",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 169,
+      "end": 180,
+      "conflict": false
+    },
+    {
+      "text": "Thomas Dillon",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 191,
+      "end": 204,
+      "conflict": false
+    },
+    {
+      "text": "01069255810",
+      "label": "PHONE",
+      "source": "regex",
+      "start": 205,
+      "end": 216,
+      "conflict": false
+    },
+    {
+      "text": "2026-02-20",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 220,
+      "end": 230,
+      "conflict": false
+    },
+    {
+      "text": "Thomas Martinez",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 232,
+      "end": 247,
+      "conflict": false
+    },
+    {
+      "text": "thomas@atkinsindustries.com",
+      "label": "EMAIL_ADDRESS",
+      "source": "regex",
+      "start": 249,
+      "end": 276,
+      "conflict": false
+    }
+  ]
+}

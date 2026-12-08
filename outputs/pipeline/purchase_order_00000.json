@@ -1,0 +1,87 @@
+{
+  "file": "purchase_order_00000.pdf",
+  "input": "pdf_text_layer",
+  "doc_type": "purchase_order",
+  "entities": [
+    {
+      "text": "Siemens",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 0,
+      "end": 7,
+      "conflict": false
+    },
+    {
+      "text": "PO/2018/08716",
+      "label": "REF",
+      "source": "distilbert_aug_v2",
+      "start": 25,
+      "end": 38,
+      "conflict": false
+    },
+    {
+      "text": "12/10/2025",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 45,
+      "end": 55,
+      "conflict": false
+    },
+    {
+      "text": "Schneider Electric",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 60,
+      "end": 78,
+      "conflict": false
+    },
+    {
+      "text": "Cairo",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 80,
+      "end": 85,
+      "conflict": false
+    },
+    {
+      "text": "Samsung Galaxy S23",
+      "label": "PRODUCT",
+      "source": "distilbert_aug_v2",
+      "start": 89,
+      "end": 107,
+      "conflict": false
+    },
+    {
+      "text": "Canon imageRUNNER 2630",
+      "label": "PRODUCT",
+      "source": "distilbert_aug_v2",
+      "start": 130,
+      "end": 152,
+      "conflict": true
+    },
+    {
+      "text": "250 Ramses Street",
+      "label": "LOC",
+      "source": "zero_shot",
+      "start": 209,
+      "end": 226,
+      "conflict": false
+    },
+    {
+      "text": "Tanta",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 228,
+      "end": 233,
+      "conflict": false
+    },
+    {
+      "text": "19 October 2025",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 253,
+      "end": 268,
+      "conflict": false
+    }
+  ]
+}

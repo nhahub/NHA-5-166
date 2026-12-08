@@ -1,0 +1,32 @@
+{
+  "label2id": {
+    "B-DATE": 0,
+    "B-LOC": 1,
+    "B-ORG": 2,
+    "B-PER": 3,
+    "B-PRODUCT": 4,
+    "B-REF": 5,
+    "I-DATE": 6,
+    "I-LOC": 7,
+    "I-ORG": 8,
+    "I-PER": 9,
+    "I-PRODUCT": 10,
+    "I-REF": 11,
+    "O": 12
+  },
+  "id2label": {
+    "0": "B-DATE",
+    "1": "B-LOC",
+    "2": "B-ORG",
+    "3": "B-PER",
+    "4": "B-PRODUCT",
+    "5": "B-REF",
+    "6": "I-DATE",
+    "7": "I-LOC",
+    "8": "I-ORG",
+    "9": "I-PER",
+    "10": "I-PRODUCT",
+    "11": "I-REF",
+    "12": "O"
+  }
+}

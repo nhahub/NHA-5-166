@@ -1,0 +1,11 @@
+{
+  "policy_name": "hybrid_v1",
+  "core_6_labels_policy": "DistilBERT-aug-v2 base spans; Regex wins on REF/DATE patterns; GLiNER/AnalyzeExpense assist on invoices/special entities with conflict_flag",
+  "training_constraint": "AWS SageMaker GPU quota rejected; trained and evaluated locally in venv",
+  "clean_test_f1": 0.7788546255506608,
+  "clean_test_precision": 0.7647058823529411,
+  "clean_test_recall": 0.7935368043087971,
+  "ocr_test_f1": 0.7589285714285714,
+  "ocr_test_precision": 0.7417102966841187,
+  "ocr_test_recall": 0.7769652650822669
+}

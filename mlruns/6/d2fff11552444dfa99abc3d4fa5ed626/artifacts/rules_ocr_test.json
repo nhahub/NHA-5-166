@@ -1,0 +1,58 @@
+{
+  "per_label": {
+    "DATE": {
+      "precision": 0.45751633986928103,
+      "recall": 0.48951048951048953,
+      "f1-score": 0.472972972972973,
+      "support": 143
+    },
+    "LOC": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 82
+    },
+    "ORG": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 129
+    },
+    "PER": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 89
+    },
+    "PRODUCT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 45
+    },
+    "REF": {
+      "precision": 0.7272727272727273,
+      "recall": 0.13559322033898305,
+      "f1-score": 0.2285714285714286,
+      "support": 59
+    },
+    "micro avg": {
+      "precision": 0.47560975609756095,
+      "recall": 0.1425959780621572,
+      "f1-score": 0.21940928270042195,
+      "support": 547
+    },
+    "macro avg": {
+      "precision": 0.19746484452366805,
+      "recall": 0.10418395164157877,
+      "f1-score": 0.11692406692406694,
+      "support": 547
+    },
+    "weighted avg": {
+      "precision": 0.19805105577769305,
+      "recall": 0.1425959780621572,
+      "f1-score": 0.14830137005639749,
+      "support": 547
+    }
+  }
+}

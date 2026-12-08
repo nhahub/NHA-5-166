@@ -1,0 +1,4 @@
+{"id": "pub_sample_01", "doc_type": "invoice", "source": "public_synthetic_demo", "license": "CC0 / synthetic test fixture", "mean_match": 100.0}
+{"id": "pub_sample_02", "doc_type": "purchase_order", "source": "public_synthetic_demo", "license": "CC0 / synthetic test fixture", "mean_match": 100.0}
+{"id": "pub_sample_03", "doc_type": "email", "source": "public_synthetic_demo", "license": "CC0 / synthetic test fixture", "mean_match": 100.0}
+{"id": "pub_sample_04", "doc_type": "cv", "source": "public_synthetic_demo", "license": "CC0 / synthetic test fixture", "mean_match": 100.0}

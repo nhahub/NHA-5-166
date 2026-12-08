@@ -1,0 +1,52 @@
+{
+  "model_name": "distilbert-base-cased",
+  "max_length": 256,
+  "stride": 64,
+  "label_list": [
+    "O",
+    "B-DATE",
+    "I-DATE",
+    "B-LOC",
+    "I-LOC",
+    "B-ORG",
+    "I-ORG",
+    "B-PER",
+    "I-PER",
+    "B-PRODUCT",
+    "I-PRODUCT",
+    "B-REF",
+    "I-REF"
+  ],
+  "label2id": {
+    "O": 0,
+    "B-DATE": 1,
+    "I-DATE": 2,
+    "B-LOC": 3,
+    "I-LOC": 4,
+    "B-ORG": 5,
+    "I-ORG": 6,
+    "B-PER": 7,
+    "I-PER": 8,
+    "B-PRODUCT": 9,
+    "I-PRODUCT": 10,
+    "B-REF": 11,
+    "I-REF": 12
+  },
+  "id2label": {
+    "0": "O",
+    "1": "B-DATE",
+    "2": "I-DATE",
+    "3": "B-LOC",
+    "4": "I-LOC",
+    "5": "B-ORG",
+    "6": "I-ORG",
+    "7": "B-PER",
+    "8": "I-PER",
+    "9": "B-PRODUCT",
+    "10": "I-PRODUCT",
+    "11": "B-REF",
+    "12": "I-REF"
+  },
+  "train_chunks": 1600,
+  "validation_chunks": 400
+}

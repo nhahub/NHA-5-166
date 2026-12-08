@@ -1,0 +1,219 @@
+email_00004
+From: [Hassan Ali | PER] <hali@zimmermantrading.com>
+To: [Sara Hassan | PER] <sara.hassan@delltechnologies.com.eg>
+Date: [13/05/2025 | DATE]
+Subject: Follow-up on [REF/2022/89813 | REF]
+
+Dear Mr. [Sara Hassan | PER],
+
+Thank you for your message. We confirm that [Dell Latitude 5440 | PRODUCT] for [Dell Technologies | ORG] will be dispatched from [Tanta | LOC] on [16th of May 2025 | DATE]. Our reference is [REF/2022/89813 | REF]. For any questions call me on +20 2 3299 6627.
+
+Best regards,
+[Hassan Ali | PER]
+[Zimmerman Trading | ORG]
+------------------------------------------------------------
+invoice_00000
+Invoice [INV/2016/18586 | REF] was issued by [Siemens | ORG] on [14/07/2025 | DATE] to [Chavez Industries | ORG] ([Karim Mansour | PER]), [Assiut | LOC]. Charges: 58 x [Canon imageRUNNER 2630 | PRODUCT] at EGP 537.30 each, total 86,035 SAR. Payment is due by [29 July 2025 | DATE].
+------------------------------------------------------------
+purchase_order_00004
+[Smith Industries | ORG] - Purchase Order [ORD-2013-6726 | REF]
+Date: [Feb 13, 2024 | DATE]
+To: [Rice Trading | ORG], [Luxor | LOC]
+1) [HP ProDesk 400 | PRODUCT] x81 @ USD 860
+2) [Cisco Meraki MR36 | PRODUCT] x1 @ 1,797.49 EGP
+Total: 141,259 EUR
+Delivery address: 139 El Gomhoria Street, [Ismailia | LOC]
+Expected delivery: [2024-03-14 | DATE]
+------------------------------------------------------------
+cv_00002
+CURRICULUM VITAE
+Name: [Omar Mahmoud | PER]
+Location: [Aswan | LOC]
+Email: omar@jonessystems.com
+Phone: +20 2 2103 4202
+Current role: Data Analyst at [Jones Systems | ORG]
+Education: BSc in Information Technology, [Sohag University | ORG], [2014 | DATE]
+Skills: Data Analysis | Networking | Communication
+------------------------------------------------------------
+invoice_00003
+Invoice No: [INV-89997 | REF]
+Date: [May 17, 2026 | DATE]
+From: [Fawry | ORG], [Riyadh | LOC]
+Bill to: [Matthews LLC | ORG]
+Attention: [Youssef Ibrahim | PER]
+
+Item: [Logitech C920 Webcam | PRODUCT]  Qty: 10  Unit price: EUR 3,762.75
+Total: $227,654.80
+Due date: [1 July 2026 | DATE]
+------------------------------------------------------------
+purchase_order_00003
+[Moore Trading | ORG] - Purchase Order [ORD143503 | REF]
+Date: [December 13th, 2023 | DATE]
+To: [Schneider Electric | ORG], [Riyadh | LOC]
+1) [Canon PIXMA G3420 | PRODUCT] x73 @ $252
+2) [Samsung Galaxy S23 | PRODUCT] x3 @ $434
+Total: EGP 165,641
+Delivery address: 20 Tahrir Street, [Suez | LOC]
+Expected delivery: [Jan 3, 2024 | DATE]
+------------------------------------------------------------
+email_00003
+Hi [Omar Soliman | PER],
+
+Quick update on [TKT/2025/69383 | REF] from [Forbes Trading | ORG]: the [Canon imageRUNNER 2630 | PRODUCT] is ready in [Hurghada | LOC] and can ship by [24 February 2023 | DATE]. Call me on +20 11 9677 4541 or write to jbright@forbestrading.com.eg.
+
+Thanks,
+[Joshua Bright | PER]
+------------------------------------------------------------
+cv_00000
+CURRICULUM VITAE
+Name: [Omar Ibrahim | PER]
+Location: [Riyadh | LOC]
+Email: oibrahim@stewartlogistics.com
+Phone: +20 15 9442 6809
+Current role: Data Analyst at [Stewart Logistics | ORG]
+Education: BA in Business Administration, [Ain Shams University | ORG], [2011 | DATE]
+Skills: SQL | AWS | Docker | Project Management
+------------------------------------------------------------
+email_00002
+Hi [Elaine Ellis | PER],
+
+Quick update on [CASE432623 | REF] from [Edita | ORG]: the [HP ProDesk 400 | PRODUCT] is ready in [Dubai | LOC] and can ship by [29 November 2024 | DATE]. Call me on +20 10 5263 3121 or write to danielle.porter@edita.com.
+
+Thanks,
+[Danielle Porter | PER]
+------------------------------------------------------------
+cv_00004
+[Melanie Hughes | PER]
+Accountant
+[Amman | LOC] | +20 12 4992 1744 | melanie.hughes@rubiosolutions.com
+
+EXPERIENCE
+Accountant, [Rubio Solutions | ORG] ([2022 | DATE] - Present)
+Software Engineer, [Banque Misr | ORG] ([2018 | DATE] - [2022 | DATE])
+
+EDUCATION
+BSc in Information Technology, [American University in Cairo | ORG] ([2014 | DATE] - [2018 | DATE])
+
+SKILLS
+Excel, AWS, Docker
+------------------------------------------------------------
+email_00000
+Subject: Quotation request for [Logitech MX Keys | PRODUCT]
+
+Hi [John Johnson | PER],
+
+Thanks for the update. [Banque Misr | ORG] has approved [CASE/2026/03724 | REF] and the [Logitech MX Keys | PRODUCT] delivery to [Dubai | LOC] on [8th of February 2026 | DATE].
+
+Regards,
+[Brian Lee | PER]
+01581554419
+
+On [2026-02-01 | DATE], [John Johnson | PER] <john@banquemisr.com> wrote:
+> Please confirm the order.
+------------------------------------------------------------
+invoice_00002
+Dear [Ahmed Nasser | PER],
+
+Please find invoice [INV-2023-1656 | REF] dated [14 October 2026 | DATE] for 23 [Dell Inspiron 3520 | PRODUCT]. The total amount of $110,398 (including tax of SAR 6,995.75) is payable to [Juhayna | ORG] by [29/10/2026 | DATE].
+
+Regards,
+[Juhayna | ORG] Accounts, [Mansoura | LOC]
+------------------------------------------------------------
+purchase_order_00002
+We received an order from [Tina Oconnell | PER] of [Williams Solutions | ORG] in [Suez | LOC] on [8th of September 2024 | DATE] for 28 [Samsung Galaxy Tab A8 | PRODUCT], ref: [ORD/2022/32847 | REF]. Supplier: [Juhayna | ORG]. Delivery to 229 Salah Salem Road, [Amman | LOC] by [22nd of September 2024 | DATE]. Order value: 92,445 SAR.
+------------------------------------------------------------
+purchase_order_00000
+PURCHASE ORDER
+PO Number: [ORD712830 | REF]
+Order date: [July 1, 2025 | DATE]
+Buyer: [Dell Technologies | ORG]
+Supplier: [Orange Egypt | ORG]
+Deliver to: 36 Port Said Street, [Ismailia | LOC]
+Delivery date: [July 15th, 2025 | DATE]
+
+Item: [Canon imageRUNNER 2630 | PRODUCT]  Qty: 46  Unit price: EGP 2,598.09
+Order total: 193,701.94 EUR
+Approved by: [Layla Fahmy | PER]
+------------------------------------------------------------
+cv_00003
+[Katie Morales | PER]
+Software Engineer
+[Amman | LOC] | 01563494853 | kmorales@orascom.com.eg
+
+EXPERIENCE
+Software Engineer, [Orascom | ORG] ([2022 | DATE] - Present)
+Project Manager, [Orange Egypt | ORG] ([2018 | DATE] - [2022 | DATE])
+
+EDUCATION
+BSc in Engineering, [Ain Shams University | ORG] ([2013 | DATE] - [2018 | DATE])
+
+SKILLS
+Communication, Data Analysis, React, Networking, Excel, Python
+------------------------------------------------------------
+invoice_00004
+[Lopez Industries | ORG]
+[Hurghada | LOC]
+
+TAX INVOICE
+Invoice #: [INV182310 | REF]
+Invoice date: [24-Jan-2024 | DATE]
+Payment due: [March 24th, 2024 | DATE]
+
+Customer: [Juhayna | ORG]
+Contact: [William Soto | PER]
+
+Description | Qty | Unit price
+[Dell XPS 15 | PRODUCT] | 66 | 4,310.92 EUR
+
+Tax: USD 7,504
+Total due: 73,957.26 EGP
+------------------------------------------------------------
+cv_00001
+CURRICULUM VITAE
+Name: [Hassan Salem | PER]
+Location: [Luxor | LOC]
+Email: hsalem@hallsystems.com.eg
+Phone: +20 2 2272 6405
+Current role: Network Engineer at [Hall Systems | ORG]
+Education: BSc in Engineering, [Cairo University | ORG], [2011 | DATE]
+Skills: SQL | AWS | Machine Learning | Networking | Java | Communication
+------------------------------------------------------------
+email_00001
+[Kirby Trading | ORG]
+[Amman | LOC]
+[March 19, 2026 | DATE]
+
+Dr. [Steven Alexander | PER]
+[Stone Trading | ORG]
+
+Subject: Follow-up on [REF/2020/14979 | REF]
+
+Dear Dr. [Steven Alexander | PER],
+
+We write regarding reference [REF/2020/14979 | REF]. Your order of [Canon PIXMA G3420 | PRODUCT] has been processed and delivery is scheduled for [22-Mar-2026 | DATE]. Please contact [Fatma Soliman | PER] on +20 2 3878 7563 or at fsoliman@kirbytrading.com.
+
+Yours sincerely,
+[Fatma Soliman | PER]
+[Kirby Trading | ORG]
+------------------------------------------------------------
+invoice_00001
+Invoice No: [INV#6165 | REF]
+Date: [2023-01-10 | DATE]
+From: [Castro Logistics | ORG], [Dubai | LOC]
+Bill to: [Glass Logistics | ORG]
+Attention: [Steven Romero | PER]
+
+Item: [Canon PIXMA G3420 | PRODUCT]  Qty: 73  Unit price: 597 SAR
+Total: EGP 56,468.06
+Due date: [09-Feb-2023 | DATE]
+------------------------------------------------------------
+purchase_order_00001
+[Banque Misr | ORG] - Purchase Order [ORD/2021/01632 | REF]
+Date: [December 21st, 2024 | DATE]
+To: [Schneider Electric | ORG], [Cairo | LOC]
+1) [Dell XPS 15 | PRODUCT] x33 @ SAR 3,839
+2) [Samsung Galaxy Tab A8 | PRODUCT] x54 @ EGP 2,591
+Total: 183,564.99 USD
+Delivery address: 147 Tahrir Street, [Amman | LOC]
+Expected delivery: [2024-12-28 | DATE]
+------------------------------------------------------------

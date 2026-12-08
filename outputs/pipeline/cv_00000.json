@@ -1,0 +1,103 @@
+{
+  "file": "cv_00000.pdf",
+  "input": "pdf_text_layer",
+  "doc_type": "cv",
+  "entities": [
+    {
+      "text": "Youssef Farouk",
+      "label": "PER",
+      "source": "distilbert_aug_v2",
+      "start": 8,
+      "end": 22,
+      "conflict": false
+    },
+    {
+      "text": "Ismailia",
+      "label": "LOC",
+      "source": "distilbert_aug_v2",
+      "start": 23,
+      "end": 31,
+      "conflict": false
+    },
+    {
+      "text": "youssef.farouk@banquemisr.com.eg",
+      "label": "EMAIL_ADDRESS",
+      "source": "regex",
+      "start": 32,
+      "end": 64,
+      "conflict": false
+    },
+    {
+      "text": "American University in Cairo",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 75,
+      "end": 103,
+      "conflict": false
+    },
+    {
+      "text": "2014",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 137,
+      "end": 141,
+      "conflict": false
+    },
+    {
+      "text": "2019",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 144,
+      "end": 148,
+      "conflict": false
+    },
+    {
+      "text": "Banque Misr",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 197,
+      "end": 208,
+      "conflict": false
+    },
+    {
+      "text": "2020",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 210,
+      "end": 214,
+      "conflict": false
+    },
+    {
+      "text": "Raya Holding",
+      "label": "ORG",
+      "source": "distilbert_aug_v2",
+      "start": 239,
+      "end": 251,
+      "conflict": false
+    },
+    {
+      "text": "2019",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 253,
+      "end": 257,
+      "conflict": false
+    },
+    {
+      "text": "2020",
+      "label": "DATE",
+      "source": "distilbert_aug_v2",
+      "start": 260,
+      "end": 264,
+      "conflict": false
+    },
+    {
+      "text": "01234634040",
+      "label": "PHONE",
+      "source": "regex",
+      "start": 320,
+      "end": 331,
+      "conflict": false
+    }
+  ]
+}

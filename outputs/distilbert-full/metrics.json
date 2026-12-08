@@ -1,0 +1,12 @@
+{
+  "loss": 0.03042166866362095,
+  "precision": 0.9606905710491368,
+  "recall": 0.9578919491525424,
+  "f1": 0.9592892189364806,
+  "runtime": 58.0635,
+  "samples_per_second": 6.889,
+  "steps_per_second": 0.431,
+  "epoch": 2.0,
+  "train_samples": 1600,
+  "val_samples": 400
+}

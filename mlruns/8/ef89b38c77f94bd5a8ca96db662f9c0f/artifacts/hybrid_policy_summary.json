@@ -1,0 +1,127 @@
+{
+  "policy_name": "hybrid_v1",
+  "evaluated_end_to_end": true,
+  "evaluation_components": "distilbert_aug_v2 + regex (without gliner)",
+  "core_6_labels_policy": "DistilBERT-aug-v2 base spans; Regex wins on REF/DATE patterns; GLiNER/AnalyzeExpense assist on invoices/special entities with conflict_flag",
+  "training_constraint": "AWS SageMaker GPU quota rejected; trained and evaluated locally in venv",
+  "clean_test_f1": 0.7387687188019968,
+  "clean_test_precision": 0.6883720930232559,
+  "clean_test_recall": 0.7971274685816876,
+  "clean_test_conflicts": 6,
+  "ocr_test_f1": 0.7190635451505016,
+  "ocr_test_precision": 0.662557781201849,
+  "ocr_test_recall": 0.7861060329067642,
+  "ocr_test_conflicts": 5,
+  "clean_per_label": {
+    "DATE": {
+      "precision": 0.925,
+      "recall": 0.9932885906040269,
+      "f1-score": 0.9579288025889967,
+      "support": 149
+    },
+    "LOC": {
+      "precision": 0.7763157894736842,
+      "recall": 0.7023809523809523,
+      "f1-score": 0.7374999999999999,
+      "support": 84
+    },
+    "ORG": {
+      "precision": 0.43455497382198954,
+      "recall": 0.6384615384615384,
+      "f1-score": 0.5171339563862928,
+      "support": 130
+    },
+    "PER": {
+      "precision": 0.7289719626168224,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.7918781725888325,
+      "support": 90
+    },
+    "PRODUCT": {
+      "precision": 0.6326530612244898,
+      "recall": 0.6888888888888889,
+      "f1-score": 0.6595744680851063,
+      "support": 45
+    },
+    "REF": {
+      "precision": 0.7258064516129032,
+      "recall": 0.7627118644067796,
+      "f1-score": 0.743801652892562,
+      "support": 59
+    },
+    "micro avg": {
+      "precision": 0.6883720930232559,
+      "recall": 0.7971274685816876,
+      "f1-score": 0.7387687188019968,
+      "support": 557
+    },
+    "macro avg": {
+      "precision": 0.7038837064583149,
+      "recall": 0.7753997502348088,
+      "f1-score": 0.7346361754236317,
+      "support": 557
+    },
+    "weighted avg": {
+      "precision": 0.7117183446111767,
+      "recall": 0.7971274685816876,
+      "f1-score": 0.7481920826453581,
+      "support": 557
+    }
+  },
+  "ocr_per_label": {
+    "DATE": {
+      "precision": 0.8875,
+      "recall": 0.993006993006993,
+      "f1-score": 0.9372937293729372,
+      "support": 143
+    },
+    "LOC": {
+      "precision": 0.7763157894736842,
+      "recall": 0.7195121951219512,
+      "f1-score": 0.7468354430379746,
+      "support": 82
+    },
+    "ORG": {
+      "precision": 0.4270833333333333,
+      "recall": 0.6356589147286822,
+      "f1-score": 0.5109034267912773,
+      "support": 129
+    },
+    "PER": {
+      "precision": 0.7129629629629629,
+      "recall": 0.8651685393258427,
+      "f1-score": 0.781725888324873,
+      "support": 89
+    },
+    "PRODUCT": {
+      "precision": 0.54,
+      "recall": 0.6,
+      "f1-score": 0.5684210526315789,
+      "support": 45
+    },
+    "REF": {
+      "precision": 0.6825396825396826,
+      "recall": 0.7288135593220338,
+      "f1-score": 0.7049180327868851,
+      "support": 59
+    },
+    "micro avg": {
+      "precision": 0.662557781201849,
+      "recall": 0.7861060329067642,
+      "f1-score": 0.7190635451505016,
+      "support": 547
+    },
+    "macro avg": {
+      "precision": 0.6710669613849438,
+      "recall": 0.7570267002509171,
+      "f1-score": 0.708349595490921,
+      "support": 547
+    },
+    "weighted avg": {
+      "precision": 0.6831584821030843,
+      "recall": 0.7861060329067642,
+      "f1-score": 0.7274639251357947,
+      "support": 547
+    }
+  }
+}
